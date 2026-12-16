@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot/releases/latest/download/SyndicateWars2-Windows-x64.zip"><strong>↓ Download for Windows x64</strong></a>
   &nbsp; · &nbsp; <a href="#gameplay">Gameplay</a>
+  &nbsp; · &nbsp; <a href="#arsenal">Arsenal</a>
   &nbsp; · &nbsp; <a href="#first-mission">First mission</a>
   &nbsp; · &nbsp; <a href="#build-from-source">Build from source</a>
   &nbsp; · &nbsp; <a href="README.de.md">Deutsch</a>
@@ -30,6 +31,55 @@
 | [▶ Watch Tokyo · 12s](docs/media/tokyo.mp4) | [▶ Watch Seoul · 12s](docs/media/seoul.mp4) |
 
 [▶ Watch New York · 12s](docs/media/nyc.mp4) &nbsp; · &nbsp; All three clips show the Windows build at 720p and 30 fps. A capture script directs the squad and camera. The clips have no audio.
+
+## Arsenal
+
+**One agent against five NPCs on Drop Yard.** Select a preview to open its 720p video. Each clip runs for four seconds without sound.
+
+| [▶ Pulse Laser](docs/media/arsenal/pulse_laser.mp4) | [▶ Minigun](docs/media/arsenal/minigun.mp4) |
+|:---:|:---:|
+| [![Pulse Laser against five NPCs on Drop Yard](docs/media/arsenal/pulse_laser.gif)](docs/media/arsenal/pulse_laser.mp4) | [![Minigun against five NPCs on Drop Yard](docs/media/arsenal/minigun.gif)](docs/media/arsenal/minigun.mp4) |
+
+<details>
+<summary><strong>Uzi · Long Range Rifle · Repulsor Rifle · Launcher</strong></summary>
+
+| [▶ Uzi](docs/media/arsenal/uzi.mp4) | [▶ Long Range Rifle](docs/media/arsenal/long_range_rifle.mp4) |
+|:---:|:---:|
+| [![Uzi against five NPCs on Drop Yard](docs/media/arsenal/uzi.gif)](docs/media/arsenal/uzi.mp4) | [![Long Range Rifle against five NPCs on Drop Yard](docs/media/arsenal/long_range_rifle.gif)](docs/media/arsenal/long_range_rifle.mp4) |
+
+| [▶ Repulsor Rifle](docs/media/arsenal/repulsor_rifle.mp4) | [▶ Launcher](docs/media/arsenal/launcher.mp4) |
+|:---:|:---:|
+| [![Repulsor Rifle against five NPCs on Drop Yard](docs/media/arsenal/repulsor_rifle.gif)](docs/media/arsenal/repulsor_rifle.mp4) | [![Launcher against five NPCs on Drop Yard](docs/media/arsenal/launcher.gif)](docs/media/arsenal/launcher.mp4) |
+
+</details>
+
+<details>
+<summary><strong>Electron Mace · Plasma Lance · Flamer · Graviton Gun</strong></summary>
+
+| [▶ Electron Mace](docs/media/arsenal/electron_mace.mp4) | [▶ Plasma Lance](docs/media/arsenal/plasma_lance.mp4) |
+|:---:|:---:|
+| [![Electron Mace against five NPCs on Drop Yard](docs/media/arsenal/electron_mace.gif)](docs/media/arsenal/electron_mace.mp4) | [![Plasma Lance against five NPCs on Drop Yard](docs/media/arsenal/plasma_lance.gif)](docs/media/arsenal/plasma_lance.mp4) |
+
+| [▶ Flamer](docs/media/arsenal/flamer.mp4) | [▶ Graviton Gun](docs/media/arsenal/graviton_gun.mp4) |
+|:---:|:---:|
+| [![Flamer against five NPCs on Drop Yard](docs/media/arsenal/flamer.gif)](docs/media/arsenal/flamer.mp4) | [![Graviton Gun against five NPCs on Drop Yard](docs/media/arsenal/graviton_gun.gif)](docs/media/arsenal/graviton_gun.mp4) |
+
+</details>
+
+<details>
+<summary><strong>Special effects · Disrupter, Chromotap, Stasis Field and Displacertron</strong></summary>
+
+| [▶ Disrupter](docs/media/arsenal/disrupter.mp4) | [▶ Chromotap](docs/media/arsenal/chromotap.mp4) |
+|:---:|:---:|
+| [![Disrupter against five NPCs on Drop Yard](docs/media/arsenal/disrupter.gif)](docs/media/arsenal/disrupter.mp4) | [![Chromotap against five NPCs on Drop Yard](docs/media/arsenal/chromotap.gif)](docs/media/arsenal/chromotap.mp4) |
+
+| [▶ Stasis Field](docs/media/arsenal/stasis_field.mp4) | [▶ Displacertron](docs/media/arsenal/displacertron.mp4) |
+|:---:|:---:|
+| [![Stasis Field against five NPCs on Drop Yard](docs/media/arsenal/stasis_field.gif)](docs/media/arsenal/stasis_field.mp4) | [![Displacertron against five NPCs on Drop Yard](docs/media/arsenal/displacertron.gif)](docs/media/arsenal/displacertron.mp4) |
+
+</details>
+
+Captured in-game with a scripted camera. The characters have extra health for these takes, and the NPCs hold their fire so you can see each effect on its own.
 
 ## First mission
 

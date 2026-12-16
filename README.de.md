@@ -6,6 +6,7 @@
 <p align="center">
   <a href="https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot/releases/latest/download/SyndicateWars2-Windows-x64.zip"><strong>↓ Windows x64 herunterladen</strong></a>
   &nbsp; · &nbsp; <a href="#spielaufnahmen">Spielaufnahmen</a>
+  &nbsp; · &nbsp; <a href="#arsenal">Arsenal</a>
   &nbsp; · &nbsp; <a href="#erster-einsatz">Erster Einsatz</a>
   &nbsp; · &nbsp; <a href="#entwicklung">Entwicklung</a>
   &nbsp; · &nbsp; <a href="README.md">English</a>
@@ -30,6 +31,55 @@ In diesem inoffiziellen Fanprojekt steuerst du vier Agenten in isometrischer Ech
 | [▶ Tokio · 12 Sekunden](docs/media/tokyo.mp4) | [▶ Seoul · 12 Sekunden](docs/media/seoul.mp4) |
 
 [▶ New York · 12 Sekunden](docs/media/nyc.mp4) &nbsp; · &nbsp; Alle drei Clips stammen aus dem Windows-Build. Die Aufnahme steuert Kamera und Trupp automatisch. Die MP4-Dateien zeigen das komplette Spielbild in 720p bei 30 Bildern pro Sekunde, ohne Ton.
+
+## Arsenal
+
+**Ein Agent gegen fünf NPCs auf Drop Yard.** Wähle eine Vorschau für das jeweilige Video in 720p. Jeder Clip dauert vier Sekunden und läuft ohne Ton.
+
+| [▶ Pulse Laser](docs/media/arsenal/pulse_laser.mp4) | [▶ Minigun](docs/media/arsenal/minigun.mp4) |
+|:---:|:---:|
+| [![Pulse Laser auf Drop Yard gegen fünf NPCs](docs/media/arsenal/pulse_laser.gif)](docs/media/arsenal/pulse_laser.mp4) | [![Minigun auf Drop Yard gegen fünf NPCs](docs/media/arsenal/minigun.gif)](docs/media/arsenal/minigun.mp4) |
+
+<details>
+<summary><strong>Uzi · Long Range Rifle · Repulsor Rifle · Launcher</strong></summary>
+
+| [▶ Uzi](docs/media/arsenal/uzi.mp4) | [▶ Long Range Rifle](docs/media/arsenal/long_range_rifle.mp4) |
+|:---:|:---:|
+| [![Uzi auf Drop Yard gegen fünf NPCs](docs/media/arsenal/uzi.gif)](docs/media/arsenal/uzi.mp4) | [![Long Range Rifle auf Drop Yard gegen fünf NPCs](docs/media/arsenal/long_range_rifle.gif)](docs/media/arsenal/long_range_rifle.mp4) |
+
+| [▶ Repulsor Rifle](docs/media/arsenal/repulsor_rifle.mp4) | [▶ Launcher](docs/media/arsenal/launcher.mp4) |
+|:---:|:---:|
+| [![Repulsor Rifle auf Drop Yard gegen fünf NPCs](docs/media/arsenal/repulsor_rifle.gif)](docs/media/arsenal/repulsor_rifle.mp4) | [![Launcher auf Drop Yard gegen fünf NPCs](docs/media/arsenal/launcher.gif)](docs/media/arsenal/launcher.mp4) |
+
+</details>
+
+<details>
+<summary><strong>Electron Mace · Plasma Lance · Flamer · Graviton Gun</strong></summary>
+
+| [▶ Electron Mace](docs/media/arsenal/electron_mace.mp4) | [▶ Plasma Lance](docs/media/arsenal/plasma_lance.mp4) |
+|:---:|:---:|
+| [![Electron Mace auf Drop Yard gegen fünf NPCs](docs/media/arsenal/electron_mace.gif)](docs/media/arsenal/electron_mace.mp4) | [![Plasma Lance auf Drop Yard gegen fünf NPCs](docs/media/arsenal/plasma_lance.gif)](docs/media/arsenal/plasma_lance.mp4) |
+
+| [▶ Flamer](docs/media/arsenal/flamer.mp4) | [▶ Graviton Gun](docs/media/arsenal/graviton_gun.mp4) |
+|:---:|:---:|
+| [![Flamer auf Drop Yard gegen fünf NPCs](docs/media/arsenal/flamer.gif)](docs/media/arsenal/flamer.mp4) | [![Graviton Gun auf Drop Yard gegen fünf NPCs](docs/media/arsenal/graviton_gun.gif)](docs/media/arsenal/graviton_gun.mp4) |
+
+</details>
+
+<details>
+<summary><strong>Spezialeffekte · Disrupter, Chromotap, Stasis Field und Displacertron</strong></summary>
+
+| [▶ Disrupter](docs/media/arsenal/disrupter.mp4) | [▶ Chromotap](docs/media/arsenal/chromotap.mp4) |
+|:---:|:---:|
+| [![Disrupter auf Drop Yard gegen fünf NPCs](docs/media/arsenal/disrupter.gif)](docs/media/arsenal/disrupter.mp4) | [![Chromotap auf Drop Yard gegen fünf NPCs](docs/media/arsenal/chromotap.gif)](docs/media/arsenal/chromotap.mp4) |
+
+| [▶ Stasis Field](docs/media/arsenal/stasis_field.mp4) | [▶ Displacertron](docs/media/arsenal/displacertron.mp4) |
+|:---:|:---:|
+| [![Stasis Field auf Drop Yard gegen fünf NPCs](docs/media/arsenal/stasis_field.gif)](docs/media/arsenal/stasis_field.mp4) | [![Displacertron auf Drop Yard gegen fünf NPCs](docs/media/arsenal/displacertron.gif)](docs/media/arsenal/displacertron.mp4) |
+
+</details>
+
+Für diese Spielszenen steuert ein Skript die Kamera. Die Figuren haben mehr Lebenspunkte und die NPCs schießen nicht zurück. So bleibt jeder Effekt gut sichtbar.
 
 ## Erster Einsatz
 
