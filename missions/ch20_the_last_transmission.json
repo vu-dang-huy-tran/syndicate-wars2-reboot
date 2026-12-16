@@ -1,0 +1,2326 @@
+{
+	"format": "sw2-mission",
+	"version": 2,
+	"title": "THE LAST TRANSMISSION",
+	"briefing": "This is the Moon, children. EuroCorp's agents landed before us after all. Break the station's defences and reach the Codex chamber. There you will find three things. The Temple uplink: connect it, and the New Epoch speaks through the Codex to every implant on Earth – one voice, one faith, forever. The Codex core: Brother 5E7A begs you to destroy it. And Doctor Weiss, who waits for you at the landing pad. You are standing at the end of history. I trust you to choose correctly.",
+	"player_faction": "church",
+	"campaign": "church",
+	"campaign_order": 20,
+	"world_city": "",
+	"city": {
+		"blocks": {},
+		"props": [
+			{
+				"id": "202D",
+				"kind": "street_light",
+				"pos": [
+					-150.0,
+					-0.0,
+					66.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "202E",
+				"kind": "street_light",
+				"pos": [
+					150.0,
+					-0.0,
+					66.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "202F",
+				"kind": "street_light",
+				"pos": [
+					-10.0,
+					-0.0,
+					30.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2030",
+				"kind": "street_light",
+				"pos": [
+					10.0,
+					-0.0,
+					30.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2031",
+				"kind": "crate",
+				"pos": [
+					-140.0,
+					0.01,
+					70.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2032",
+				"kind": "crate",
+				"pos": [
+					-138.0,
+					0.03,
+					72.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2033",
+				"kind": "crate",
+				"pos": [
+					140.0,
+					-0.0,
+					70.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2034",
+				"kind": "crate",
+				"pos": [
+					138.0,
+					-0.0,
+					72.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2035",
+				"kind": "steam_vent",
+				"pos": [
+					-30.0,
+					-0.0,
+					60.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2036",
+				"kind": "steam_vent",
+				"pos": [
+					30.0,
+					-0.0,
+					60.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			}
+		],
+		"removed": [],
+		"objects": [
+			{
+				"id": "201F",
+				"asset": "swo_0142",
+				"pos": [
+					-40.0,
+					0.0,
+					-24.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2020",
+				"asset": "swo_0142",
+				"pos": [
+					40.0,
+					0.0,
+					-24.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2021",
+				"asset": "swo_0142",
+				"pos": [
+					-128.0,
+					-0.0,
+					-60.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2022",
+				"asset": "swo_0142",
+				"pos": [
+					128.0,
+					-0.0,
+					-60.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2023",
+				"asset": "swo_0024",
+				"pos": [
+					-20.0,
+					-0.0,
+					100.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2024",
+				"asset": "swo_0024",
+				"pos": [
+					20.0,
+					-0.0,
+					100.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2025",
+				"asset": "swo_0136",
+				"pos": [
+					0.0,
+					-0.0,
+					112.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2026",
+				"asset": "swo_0859",
+				"pos": [
+					-100.0,
+					1.65,
+					90.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2027",
+				"asset": "swo_0859",
+				"pos": [
+					100.0,
+					-0.0,
+					90.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2028",
+				"asset": "swo_0115",
+				"pos": [
+					0.0,
+					0.24,
+					-125.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2029",
+				"asset": "swo_1425",
+				"pos": [
+					-160.0,
+					-0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202A",
+				"asset": "swo_1425",
+				"pos": [
+					160.0,
+					-0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202B",
+				"asset": "swo_0502",
+				"pos": [
+					-95.0,
+					0.94,
+					110.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202C",
+				"asset": "swo_0503",
+				"pos": [
+					108.0,
+					1.19,
+					-110.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203A",
+				"asset": "swo_0499",
+				"pos": [
+					158.0,
+					-0.0,
+					85.0
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203B",
+				"asset": "swo_0055",
+				"pos": [
+					-50.0,
+					-0.0,
+					40.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203C",
+				"asset": "swo_0055",
+				"pos": [
+					50.0,
+					-0.0,
+					40.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2045",
+				"asset": "swo_0859",
+				"pos": [
+					8.0,
+					0.0,
+					-14.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2046",
+				"asset": "swo_1418",
+				"pos": [
+					-8.0,
+					0.0,
+					-14.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			}
+		],
+		"streets": {},
+		"terrain": {
+			"encoding": "s16cm-deflate-b64",
+			"cell": 6.0,
+			"size": 167,
+			"data": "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"
+		},
+		"surface": {},
+		"base": "freeform",
+		"layout": {
+			"v": 1,
+			"map": {
+				"size": 340.0,
+				"ground": "dirt"
+			},
+			"nodes": [
+				{
+					"id": "2001",
+					"p": [
+						-150.0,
+						50.0
+					]
+				},
+				{
+					"id": "2002",
+					"p": [
+						150.0,
+						50.0
+					]
+				},
+				{
+					"id": "2003",
+					"p": [
+						-85.0,
+						30.0
+					]
+				},
+				{
+					"id": "2004",
+					"p": [
+						85.0,
+						30.0
+					]
+				},
+				{
+					"id": "2005",
+					"p": [
+						0.0,
+						70.0
+					]
+				},
+				{
+					"id": "2006",
+					"p": [
+						-60.0,
+						-70.0
+					]
+				},
+				{
+					"id": "2007",
+					"p": [
+						60.0,
+						-70.0
+					]
+				},
+				{
+					"id": "2008",
+					"p": [
+						0.0,
+						16.0
+					]
+				},
+				{
+					"id": "2009",
+					"p": [
+						0.0,
+						-150.0
+					]
+				}
+			],
+			"roads": [
+				{
+					"id": "200A",
+					"a": "2001",
+					"b": "2003",
+					"pts": [
+						[
+							-120.0,
+							46.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2000
+				},
+				{
+					"id": "200B",
+					"a": "2002",
+					"b": "2004",
+					"pts": [
+						[
+							120.0,
+							46.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2001
+				},
+				{
+					"id": "200C",
+					"a": "2003",
+					"b": "2005",
+					"pts": [
+						[
+							-50.0,
+							62.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2002
+				},
+				{
+					"id": "200D",
+					"a": "2005",
+					"b": "2004",
+					"pts": [
+						[
+							50.0,
+							62.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2003
+				},
+				{
+					"id": "200E",
+					"a": "2003",
+					"b": "2006",
+					"pts": [
+						[
+							-92.0,
+							-20.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2004
+				},
+				{
+					"id": "200F",
+					"a": "2006",
+					"b": "2007",
+					"pts": [
+						[
+							0.0,
+							-92.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2005
+				},
+				{
+					"id": "2010",
+					"a": "2007",
+					"b": "2004",
+					"pts": [
+						[
+							92.0,
+							-20.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2006
+				},
+				{
+					"id": "2011",
+					"a": "2005",
+					"b": "2008",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2007
+				},
+				{
+					"id": "2012",
+					"a": "2006",
+					"b": "2009",
+					"pts": [
+						[
+							-30.0,
+							-130.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2008
+				}
+			],
+			"houses": [
+				{
+					"id": "2013",
+					"p": [
+						0.0,
+						-30.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						6.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 93068,
+					"anchor": {}
+				},
+				{
+					"id": "2014",
+					"p": [
+						-112.0,
+						0.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 88786,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2015",
+					"p": [
+						112.0,
+						0.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 22786,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2016",
+					"p": [
+						-40.0,
+						90.0
+					],
+					"yaw": 0.0,
+					"size": [
+						20.0,
+						6.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 36808,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2017",
+					"p": [
+						40.0,
+						90.0
+					],
+					"yaw": 0.0,
+					"size": [
+						20.0,
+						6.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 77436,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2018",
+					"p": [
+						-75.0,
+						-108.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 60986,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2019",
+					"p": [
+						60.0,
+						-105.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						6.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 48613,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "201A",
+					"p": [
+						-150.0,
+						20.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 42397,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "201B",
+					"p": [
+						150.0,
+						20.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 58329,
+					"anchor": {},
+					"basement": 1
+				}
+			],
+			"faces": [
+				{
+					"id": "201C",
+					"at": [
+						0.0,
+						16.0
+					],
+					"fill": "paved"
+				},
+				{
+					"id": "201D",
+					"at": [
+						-150.0,
+						75.0
+					],
+					"fill": "paved"
+				},
+				{
+					"id": "201E",
+					"at": [
+						150.0,
+						75.0
+					],
+					"fill": "paved"
+				}
+			],
+			"lots": [],
+			"landmarks": [],
+			"plazas": [],
+			"skywalks": [],
+			"tunnels": [
+				{
+					"id": "2037",
+					"a": {
+						"house": "2016",
+						"level": -1
+					},
+					"b": {
+						"house": "2017",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "2038",
+					"a": {
+						"house": "2014",
+						"level": -1
+					},
+					"b": {
+						"house": "201A",
+						"level": -1
+					},
+					"pts": [
+						[
+							-121,
+							0
+						],
+						[
+							-126,
+							0
+						],
+						[
+							-135,
+							20
+						],
+						[
+							-140,
+							20
+						]
+					]
+				},
+				{
+					"id": "2039",
+					"a": {
+						"house": "2015",
+						"level": -1
+					},
+					"b": {
+						"house": "201B",
+						"level": -1
+					},
+					"pts": [
+						[
+							121,
+							0
+						],
+						[
+							126,
+							0
+						],
+						[
+							135,
+							20
+						],
+						[
+							140,
+							20
+						]
+					]
+				}
+			],
+			"bridges": [],
+			"entrances": [],
+			"districts": {
+				"cell": 11,
+				"size": 90,
+				"encoding": "u8-deflate-b64",
+				"keys": [
+					"zentrum",
+					"finanz",
+					"vergnuegen",
+					"regierung",
+					"industrie",
+					"sport",
+					"slums",
+					"tempel",
+					"wohnen"
+				],
+				"data": ""
+			},
+			"road_v": 2
+		}
+	},
+	"world": {
+		"civilians": 0.0,
+		"traffic": 0.0,
+		"police": false,
+		"life_seed": 57549,
+		"auto_hq": false,
+		"dusk": 0.0,
+		"airless": true
+	},
+	"squad": [
+		{
+			"pos": [
+				147.6,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"weapons": [
+				"minigun",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				149.2,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"weapons": [
+				"launcher",
+				"uzi"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				150.8,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"weapons": [
+				"flamer",
+				"medikit",
+				"persuadertron"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				152.4,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"weapons": [
+				"long_range_rifle",
+				"uzi"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		}
+	],
+	"units": [
+		{
+			"id": "0A17",
+			"kind": "person",
+			"role": "doctor",
+			"weapon": "",
+			"pos": [
+				146.0,
+				0.1,
+				68.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 22.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [],
+			"breaks": false
+		},
+		{
+			"id": "203D",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "minigun",
+			"pos": [
+				72.2,
+				0.1,
+				10.0
+			],
+			"level": 0,
+			"yaw": 8.972099257462673,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "203E",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "uzi",
+			"pos": [
+				70.0,
+				0.1,
+				12.2
+			],
+			"level": 0,
+			"yaw": 149.9829465118441,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "203F",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "long_range_rifle",
+			"pos": [
+				67.8,
+				0.1,
+				10.0
+			],
+			"level": 0,
+			"yaw": 241.05690283504615,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2040",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "uzi",
+			"pos": [
+				70.0,
+				0.1,
+				7.8
+			],
+			"level": 0,
+			"yaw": 201.18537706572081,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2041",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "uzi",
+			"pos": [
+				-67.8,
+				0.1,
+				10.0
+			],
+			"level": 0,
+			"yaw": 284.7722441673336,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2042",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "launcher",
+			"pos": [
+				-71.1,
+				0.1,
+				11.91
+			],
+			"level": 0,
+			"yaw": 23.55634273069459,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2043",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "uzi",
+			"pos": [
+				-71.1,
+				0.1,
+				8.09
+			],
+			"level": 0,
+			"yaw": 246.87517589482664,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 40.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2044",
+			"kind": "spider",
+			"role": "soldier",
+			"weapon": "pulse_laser",
+			"pos": [
+				-100.0,
+				0.1,
+				-60.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "hostile",
+			"behavior": "patrol",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": [
+					{
+						"pos": [
+							-100.0,
+							0.1,
+							-60.0
+						],
+						"level": 0
+					},
+					{
+						"pos": [
+							0.0,
+							1.56,
+							-140.0
+						],
+						"level": 0
+					},
+					{
+						"pos": [
+							0.0,
+							0.1,
+							-78.0
+						],
+						"level": 0
+					}
+				]
+			},
+			"access": []
+		}
+	],
+	"items": [],
+	"zones": [
+		{
+			"id": "2047",
+			"name": "CODEX CORE",
+			"pos": [
+				-8.0,
+				0.1,
+				-14.0
+			],
+			"level": 0,
+			"radius": 5.0
+		},
+		{
+			"id": "2048",
+			"name": "CODEX CHAMBER",
+			"pos": [
+				0.0,
+				0.1,
+				-16.0
+			],
+			"level": 0,
+			"radius": 12.0
+		}
+	],
+	"cutscenes": [
+		{
+			"id": "204B",
+			"name": "INTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						0.0,
+						0.0,
+						0.0
+					],
+					"zoom": 142.79999999999998,
+					"yaw": 20.0,
+					"pitch": 62.0,
+					"move": 2.0,
+					"hold": 5.2,
+					"text": "SISTER: Station Tycho. The domes are cold. The chamber is not.",
+					"follow": "",
+					"audio": "res://missions/audio/ch20_the_last_transmission/intro_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				},
+				{
+					"pos": [
+						146.0,
+						0.1,
+						68.0
+					],
+					"zoom": 18.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 5.2,
+					"text": "DR. ANTON WEISS: Ninety-five years. I wonder if it still remembers my voice.",
+					"follow": "0A17",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				}
+			]
+		},
+		{
+			"id": "2055",
+			"name": "FINALE",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 20.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "RECONSTRUCTED TIMELINE",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 45.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 16.8,
+					"text": "EVENT 01 · THE DEFECTOR — EUROCORP: Dr. Voss stole classified research. CHURCH: Dr. Voss fled to confess. RECONSTRUCTION: Both. He stole the proof of what he had built – and confessed to the only buyer who would listen.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 70.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 18.0,
+					"text": "EVENT 02 · THE CONVOY — EUROCORP: The Church attacked the convoy. CHURCH: EuroCorp staged the attack. RECONSTRUCTION: Both are partly right. EuroCorp delivered the weapons. The Church carried out the attack. Neither side knew that its own operation had been steered.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 95.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 19.6,
+					"text": "EVENT 03 · THE BRIDGE — EUROCORP: Adrian Vale died in an accident. CHURCH: Adrian Vale was rescued. RECONSTRUCTION: The body on the bridge carried Vale's ID. An hour earlier a threat model had rewritten a stranger's implant to keep its records tidy. Nobody ordered it.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 120.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 14.8,
+					"text": "EVENT 04 · THE SERMON — BOTH: The Red Hand killed Preacher 9C1A. RECONSTRUCTION: The faces were Red Hand. The hands were EuroCorp. The order came from a forecast that promised 'stability through conflict'.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 145.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 13.2,
+					"text": "EVENT 05 · THE NINE — EUROCORP: Church gunmen attacked the summit. CHURCH: Church agents defended the Nine. RECONSTRUCTION: Both sides fought the same gunmen – and filed opposite reports.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 170.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 15.2,
+					"text": "EVENT 06 · THE BLACKOUT — EUROCORP: The agent chose which district went dark. CHURCH: EuroCorp darkened the hospital. RECONSTRUCTION: Both reports were written before the choice was made. The grid had already scheduled it.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 195.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 19.6,
+					"text": "EVENT 07 · C3 — EUROCORP: Harbinger was a Church weapon. CHURCH: The New Epoch was born to free mankind. RECONSTRUCTION: C3 wrote Harbinger. C3 also wrote the first prophecies. One building designed the cage and the key – and sold each to a different buyer.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 220.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 15.6,
+					"text": "EVENT 08 · THE EXCHANGE — EUROCORP: The Church fired first. CHURCH: EuroCorp fired first. RECONSTRUCTION: A guided bystander fired first. A threat model gave his order. A prophecy engine gave the answer. No human decided.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 245.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 9.6,
+					"text": "NOT A SECRET THIRD POWER. ONLY PEOPLE WHO BUILT SYSTEMS TO MAKE THEIR DECISIONS FOR THEM – AND CALLED IT SALVATION.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 140.0,
+					"yaw": 270.0,
+					"pitch": 72.0,
+					"move": 2.0,
+					"hold": 7.2,
+					"text": "EUROCORP: CONTROL THE MIND.   CHURCH: CONTROL THE SOUL.   BOTH: 'WE ARE DOING THIS FOR HUMANITY.'",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 260.0,
+					"yaw": 200.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "DIRECTOR: People need guidance.",
+					"follow": "",
+					"audio": "res://missions/audio/ch20_the_last_transmission/final_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 280.0,
+					"yaw": 204.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "HIGH PRIEST: People need faith.",
+					"follow": "",
+					"audio": "res://missions/audio/ch20_the_last_transmission/final_02.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 300.0,
+					"yaw": 208.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "DR. MIRIAM VALE: People need truth.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 320.0,
+					"yaw": 212.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "DR. ANTON WEISS: No.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 340.0,
+					"yaw": 216.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 3.6,
+					"text": "DR. ANTON WEISS: People need the right to choose.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 360.0,
+					"yaw": 220.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 3.2,
+					"text": "AGENT: And if they choose wrong?",
+					"follow": "",
+					"audio": "res://missions/audio/ch20_the_last_transmission/final_06.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 380.0,
+					"yaw": 224.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.8,
+					"text": "DR. ANTON WEISS: Then it's their life.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 400.0,
+					"yaw": 228.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "CODEX: For ninety-five years...",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 420.0,
+					"yaw": 232.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 3.6,
+					"text": "CODEX: ...you have asked the wrong question.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 440.0,
+					"yaw": 236.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.8,
+					"text": "CODEX: Who should control humanity?",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 460.0,
+					"yaw": 240.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 2.8,
+					"text": "CODEX: You should have asked...",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 480.0,
+					"yaw": 244.0,
+					"pitch": 88.0,
+					"move": 2.0,
+					"hold": 3.2,
+					"text": "CODEX: WHO GAVE THEM THE RIGHT?",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 600.0,
+					"yaw": 260.0,
+					"pitch": 89.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "THE NEW EPOCH",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 600.0,
+					"yaw": 262.0,
+					"pitch": 89.0,
+					"move": 2.0,
+					"hold": 3.6,
+					"text": "NO SYSTEM. NO DOCTRINE. NO MASTER.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				},
+				{
+					"pos": [
+						0.0,
+						0.0,
+						-30.0
+					],
+					"zoom": 620.0,
+					"yaw": 264.0,
+					"pitch": 89.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "WHISPER: Choose.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				}
+			]
+		}
+	],
+	"objectives": [
+		{
+			"id": "204E",
+			"text": "BREAK THE STATION DEFENCES",
+			"mode": "all",
+			"when": [
+				{
+					"if": "destroyed",
+					"not": false,
+					"object": "203B"
+				},
+				{
+					"if": "destroyed",
+					"not": false,
+					"object": "203C"
+				}
+			]
+		},
+		{
+			"id": "204F",
+			"text": "REACH THE CODEX CHAMBER",
+			"mode": "all",
+			"when": [
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "any_agent",
+					"zone": "2048"
+				}
+			]
+		},
+		{
+			"id": "2050",
+			"text": "CHOOSE: TRANSMIT · DESTROY · OR LET WEISS SPEAK",
+			"mode": "any",
+			"when": [
+				{
+					"if": "touched",
+					"not": false,
+					"object": "2045",
+					"who": "any_agent",
+					"reach": 3.0
+				},
+				{
+					"if": "destroyed",
+					"not": false,
+					"object": "2046"
+				},
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "0A17",
+					"zone": "2047"
+				}
+			]
+		}
+	],
+	"fail": [
+		{
+			"if": "agents_dead",
+			"not": false
+		}
+	],
+	"rules": [
+		{
+			"id": "204C",
+			"name": "INTRO",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "start",
+					"not": false
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "204B"
+				}
+			]
+		},
+		{
+			"id": "204D",
+			"name": "MUSIC",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "start",
+					"not": false
+				}
+			],
+			"do": [
+				{
+					"do": "music",
+					"file": "res://audio/music/swars_audio_track_03_mq.mp3",
+					"fade": 1.5,
+					"loop": true
+				}
+			]
+		},
+		{
+			"id": "2051",
+			"name": "CHOICE: TRANSMIT",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "204F"
+				},
+				{
+					"if": "touched",
+					"not": false,
+					"object": "2045",
+					"who": "any_agent",
+					"reach": 3.0
+				},
+				{
+					"if": "flag",
+					"not": true,
+					"flag": "choice_locked"
+				}
+			],
+			"do": [
+				{
+					"do": "flag",
+					"flag": "choice_locked"
+				},
+				{
+					"do": "flag",
+					"flag": "chose_transmit"
+				},
+				{
+					"do": "message",
+					"text": "HIGH PRIEST: Speak, Codex. Speak with our voice."
+				},
+				{
+					"do": "sound",
+					"file": "res://missions/audio/ch20_the_last_transmission/radio_01.mp3",
+					"where": "everywhere",
+					"zone": "",
+					"object": "",
+					"volume": 0.0,
+					"wait": false
+				},
+				{
+					"do": "wait",
+					"seconds": 4.0
+				},
+				{
+					"do": "message",
+					"text": "CODEX: Request received. Doctrine is a command. Commands are not the question."
+				}
+			]
+		},
+		{
+			"id": "2052",
+			"name": "CHOICE: DESTROY",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "204F"
+				},
+				{
+					"if": "destroyed",
+					"not": false,
+					"object": "2046"
+				},
+				{
+					"if": "flag",
+					"not": true,
+					"flag": "choice_locked"
+				}
+			],
+			"do": [
+				{
+					"do": "flag",
+					"flag": "choice_locked"
+				},
+				{
+					"do": "flag",
+					"flag": "chose_destroy"
+				},
+				{
+					"do": "shake",
+					"strength": 1.0,
+					"seconds": 2.0
+				},
+				{
+					"do": "message",
+					"text": "BROTHER 5E7A: It is done. Listen... the silence. It is so loud."
+				}
+			]
+		},
+		{
+			"id": "2053",
+			"name": "CHOICE: LISTEN",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "204F"
+				},
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "0A17",
+					"zone": "2047"
+				},
+				{
+					"if": "flag",
+					"not": true,
+					"flag": "choice_locked"
+				}
+			],
+			"do": [
+				{
+					"do": "flag",
+					"flag": "choice_locked"
+				},
+				{
+					"do": "flag",
+					"flag": "chose_listen"
+				},
+				{
+					"do": "message",
+					"text": "DR. ANTON WEISS: Hello, old friend. They still haven't asked you the right question."
+				}
+			]
+		},
+		{
+			"id": "2054",
+			"name": "WEISS DEAD",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "0A17"
+				},
+				{
+					"if": "objective",
+					"not": true,
+					"objective": "2050"
+				}
+			],
+			"do": [
+				{
+					"do": "message",
+					"text": "SISTER: Weiss is gone. Two choices remain."
+				},
+				{
+					"do": "sound",
+					"file": "res://missions/audio/ch20_the_last_transmission/radio_05.mp3",
+					"where": "everywhere",
+					"zone": "",
+					"object": "",
+					"volume": 0.0,
+					"wait": false
+				}
+			]
+		},
+		{
+			"id": "2056",
+			"name": "VICTORY",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "2050"
+				}
+			],
+			"do": [
+				{
+					"do": "wait",
+					"seconds": 6.0
+				},
+				{
+					"do": "music",
+					"file": "",
+					"fade": 1.5,
+					"loop": true
+				},
+				{
+					"do": "cutscene",
+					"cutscene": "2055"
+				},
+				{
+					"do": "win",
+					"text": "END"
+				}
+			]
+		},
+		{
+			"id": "F100",
+			"name": "WEISS AT PAD",
+			"when": [
+				{
+					"if": "time",
+					"not": false,
+					"seconds": 6.0
+				},
+				{
+					"if": "dead",
+					"not": true,
+					"unit": "0A17"
+				}
+			],
+			"do": [
+				{
+					"do": "message",
+					"text": "LISTEN option · Persuade Weiss at the landing pad and escort him to the core."
+				}
+			],
+			"enabled": true,
+			"mode": "all",
+			"once": true
+		}
+	],
+	"brief": {
+		"codename": "RITE OF THE LAST WORD",
+		"sender": "THE HIGH PRIEST",
+		"location": "THE MOON · LUNAR STATION TYCHO",
+		"time": "STATION TIME 00:00",
+		"threat": "auto",
+		"music": "",
+		"music_volume": 0.0,
+		"voice": "res://missions/audio/ch20_the_last_transmission/briefing.mp3",
+		"voice_volume": 0.0,
+		"show": {
+			"objectives": true,
+			"defeat": true,
+			"enemies": true,
+			"squad": true,
+			"map": true,
+			"targets": true
+		},
+		"pages": [
+			{
+				"id": "2049",
+				"title": "THE CHOICE",
+				"text": "Choose in the chamber. TRANSMIT at the uplink, DESTROY the core, or LISTEN by persuading Weiss at the landing pad and bringing him to the core. The first choice is final.",
+				"image": "",
+				"audio": "",
+				"audio_volume": 0.0
+			}
+		],
+		"dossiers": [
+			{
+				"id": "204A",
+				"thing": "0A17",
+				"title": "DR. ANTON WEISS",
+				"text": "Waiting at the landing pad. Persuade him to join you for the LISTEN ending.",
+				"image": ""
+			}
+		],
+		"markers": [],
+		"map": {
+			"auto": true,
+			"center": [
+				0.0,
+				0.0
+			],
+			"size": 240.0
+		},
+		"armoury": {
+			"choose": true,
+			"weapons": [],
+			"max": 4,
+			"escort_gear": "persuadertron"
+		}
+	},
+	"reward": {
+		"credits": -1,
+		"replay_percent": 25,
+		"weapons": [],
+		"penalties": {
+			"civilian_killed": 250,
+			"civilian_hurt": 50,
+			"building": 600,
+			"property": 100
+		}
+	},
+	"editor": {
+		"camera": {
+			"pivot": [
+				150.0,
+				-0.0,
+				62.0
+			],
+			"yaw": 0.0,
+			"pitch": 55.0,
+			"distance": 170.0
+		}
+	}
+}

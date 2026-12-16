@@ -1,0 +1,1446 @@
+{
+  "date": "2026-12-16",
+  "engine": "4.8.beta2",
+  "scope": "headless, single player, simulated events, selected world checks",
+  "samples": [
+    "LIVE READY ec18 3 14",
+    "LIVE LOSS ec18 dead=true ended=false goal=1 active_orders=false",
+    "LIVE READY ec06 4 21",
+    "LIVE LOSS ec06 dead=true ended=false goal=3 active_orders=false",
+    "LIVE READY ec05 4 19",
+    "LIVE SEQUENCE ec05 goal=3 OPTIONAL: ELIMINATE THE INFECTED",
+    "LIVE READY ec14 4 12",
+    "LIVE TOUCH ec14 20AC protected=false type=shatter before=true gone=true after=false",
+    "LIVE TOUCH ec14 20AD protected=false type=shatter before=true gone=true after=false",
+    "LIVE READY ec11 3 9",
+    "LIVE TOUCH ec11 2108 protected=false type=shatter before=true gone=true after=false",
+    "LIVE READY ch14 3 8",
+    "LIVE TOUCH ch14 20AC protected=false type=shatter before=true gone=true after=false",
+    "LIVE READY ch13 2 14",
+    "LIVE MOVE ch13 [9.0, 9.0, 9.0, 9.2]",
+    "LIVE ORDER ch13 active=false goal=1 ended=false",
+    "LIVE READY ch17 3 6",
+    "LIVE MOVE ch17 [8.7, 4.3, 6.0, 9.4]",
+    "LIVE READY ch20 3 9",
+    "LIVE LISTEN ch20 behavior=guard gear=false auto=false distance=174.470687866211",
+    "LIVE READY ec19 4 12",
+    "LIVE READY ch19 4 8",
+    "LIVE HQ ec19 placed=true { \"exists\": true, \"destroyed\": false, \"radar\": \"online\", \"supplies\": true, \"cut_reason\": \"\", \"hackable\": true }",
+    "LIVE HQ ch19 placed=true { \"exists\": true, \"destroyed\": false, \"radar\": \"online\", \"supplies\": true, \"cut_reason\": \"\", \"hackable\": true }",
+    "LIVE TRACK 0.0 (-20.0, 1.498, 46.0) step1=false",
+    "LIVE TRACK 9.99999999999998 (-20.0, 2.4983, 45.33988) step1=false",
+    "LIVE TRACK 20.0000000000002 (-20.0, 2.4983, 45.33988) step1=false",
+    "LIVE TRACK 30.0000000000007 (-20.0, 2.4983, 45.33988) step1=false",
+    "LIVE TRACK 40.0000000000003 (-20.0, 2.4983, 45.33988) step1=false",
+    "WARNING: Auftrag 9E1D: Ziel von Schritt 1 nicht erreichbar – weiter mit dem nächsten",
+    "LIVE TRACK 49.9999999999997 (-20.0, 2.4983, 45.33988) step1=true",
+    "LIVE TRACK 59.9999999999992 (-20.0, 2.497851, 45.33007) step1=true",
+    "LIVE ROUTE ec06 initial=(-20.0, 1.498, 46.0) final=(-20.0, 2.497851, 45.33007) in_zone=false goal=4 flags={ \"retaliation\": true } clock=60.0999999999991"
+  ],
+  "edge_cases": [
+    "EDGE ec05 GOAL 3 flags=[\"intro_done\", \"seal_a\", \"seal_b\"] counters={ \"rescued\": 2.0, \"outside\": 2.0 }",
+    "EDGE ec06 GOAL 3 flags=[\"intro_done\"] counters={  }",
+    "EDGE ec10 GOAL 2 flags=[] counters={  }",
+    "EDGE ec11 LOSS flags=[] counters={  }",
+    "EDGE ec13 WIN flags=[\"chose_hospital\", \"chose_relays\"] counters={  }",
+    "EDGE ec14 GOAL 1 flags=[] counters={  }",
+    "EDGE ec18 GOAL 1 flags=[] counters={  }",
+    "EDGE ch10 LOSS flags=[] counters={  }",
+    "EDGE ch13 GOAL 1 flags=[] counters={ \"safe\": 6.0 }",
+    "EDGE ch14 LOSS flags=[] counters={  }",
+    "EDGE ch18 LOSS flags=[] counters={  }",
+    "EDGE ch20 GOAL 1 flags=[\"chose_destroy\", \"chose_transmit\"] counters={  }"
+  ],
+  "missions": {
+    "ec01": {
+      "flow": [],
+      "issues": [
+        {
+          "id": "2123",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'voss_alive' is set but nothing checks it."
+        },
+        {
+          "id": "2124",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'voss_dead' is set but nothing checks it."
+        }
+      ],
+      "key": "ec01_welcome_to_eurocorp",
+      "path": "res://missions/ec01_welcome_to_eurocorp.json",
+      "goals": 5,
+      "rules": 9,
+      "status": "OK",
+      "paths": [
+        "PATH ec01 0 WIN 5/5",
+        "PATH ec01 1 WIN 5/5"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 13,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "items": 1,
+          "units": 6
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec02": {
+      "flow": [],
+      "issues": [],
+      "key": "ec02_the_unguided",
+      "path": "res://missions/ec02_the_unguided.json",
+      "goals": 4,
+      "rules": 10,
+      "status": "Karte",
+      "paths": [
+        "PATH ec02 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 26,
+        "counts": {
+          "squad": 4,
+          "zones": 3,
+          "units": 16,
+          "objects": 3
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec03": {
+      "flow": [],
+      "issues": [],
+      "key": "ec03_harbinger",
+      "path": "res://missions/ec03_harbinger.json",
+      "goals": 5,
+      "rules": 8,
+      "status": "OK",
+      "paths": [
+        "PATH ec03 0 WIN 5/5",
+        "PATH ec03 1 WIN 5/5"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 22,
+        "counts": {
+          "squad": 4,
+          "zones": 5,
+          "items": 1,
+          "units": 9,
+          "objects": 3
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec04": {
+      "flow": [],
+      "issues": [],
+      "key": "ec04_the_perfect_accident",
+      "path": "res://missions/ec04_the_perfect_accident.json",
+      "goals": 2,
+      "rules": 7,
+      "status": "Regel",
+      "paths": [
+        "PATH ec04 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 18,
+        "counts": {
+          "squad": 4,
+          "zones": 3,
+          "units": 11
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec05": {
+      "flow": [],
+      "issues": [],
+      "key": "ec05_containment",
+      "path": "res://missions/ec05_containment.json",
+      "goals": 4,
+      "rules": 18,
+      "status": "Fehler",
+      "paths": [
+        "PATH ec05 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 29,
+        "counts": {
+          "squad": 4,
+          "zones": 3,
+          "items": 1,
+          "units": 19,
+          "objects": 2
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec06": {
+      "flow": [],
+      "issues": [],
+      "key": "ec06_false_flag",
+      "path": "res://missions/ec06_false_flag.json",
+      "goals": 4,
+      "rules": 5,
+      "status": "Blockade",
+      "paths": [
+        "PATH ec06 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 32,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "items": 1,
+          "units": 21,
+          "objects": 4
+        },
+        "outliers": [
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "9E1D",
+            "level": 0,
+            "pos": "(-20.0, 0.1, 46.0)",
+            "snap": 3.5,
+            "target": "(-20.0, 0.5, 49.5)",
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ec07": {
+      "flow": [],
+      "issues": [],
+      "key": "ec07_the_protected",
+      "path": "res://missions/ec07_the_protected.json",
+      "goals": 2,
+      "rules": 11,
+      "status": "Ausrüstung",
+      "paths": [
+        "PATH ec07 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 25,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 19
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec08": {
+      "flow": [],
+      "issues": [],
+      "key": "ec08_the_hostage",
+      "path": "res://missions/ec08_the_hostage.json",
+      "goals": 3,
+      "rules": 5,
+      "status": "Karte",
+      "paths": [
+        "PATH ec08 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 28,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 22
+        },
+        "outliers": [
+          {
+            "gap": 0.0,
+            "group": "zones",
+            "id": "214D",
+            "level": 3,
+            "lift": true,
+            "pos": "(-56.0, 17.05, -85.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 2
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "5D03",
+            "level": 3,
+            "lift": true,
+            "pos": "(-56.0, 17.05, -85.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 2
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "213D",
+            "level": 1,
+            "lift": true,
+            "pos": "(-57.8, 11.05, -82.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "213E",
+            "level": 1,
+            "lift": true,
+            "pos": "(-61.1, 11.05, -80.09)",
+            "snap": 0.0,
+            "snap_floor": 0.14,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "213F",
+            "level": 1,
+            "lift": true,
+            "pos": "(-61.1, 11.05, -83.91)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "2140",
+            "level": 3,
+            "lift": true,
+            "pos": "(-61.8, 17.05, -80.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 2
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "2141",
+            "level": 3,
+            "lift": true,
+            "pos": "(-66.2, 17.05, -80.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 2
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "2142",
+            "level": 2,
+            "lift": true,
+            "pos": "(-60.0, 14.05, -78.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 1
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ec09": {
+      "flow": [],
+      "issues": [],
+      "key": "ec09_the_nine",
+      "path": "res://missions/ec09_the_nine.json",
+      "goals": 1,
+      "rules": 19,
+      "status": "OK",
+      "paths": [
+        "PATH ec09 0 WIN 1/1"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 38,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 33
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec10": {
+      "flow": [],
+      "issues": [],
+      "key": "ec10_start_a_war",
+      "path": "res://missions/ec10_start_a_war.json",
+      "goals": 2,
+      "rules": 4,
+      "status": "Regel",
+      "paths": [
+        "PATH ec10 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 29,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 24
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec11": {
+      "flow": [],
+      "issues": [],
+      "key": "ec11_the_wrong_man",
+      "path": "res://missions/ec11_the_wrong_man.json",
+      "goals": 3,
+      "rules": 6,
+      "status": "Fehler",
+      "paths": [
+        "PATH ec11 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 17,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "items": 1,
+          "units": 9,
+          "objects": 1
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec12": {
+      "flow": [],
+      "issues": [],
+      "key": "ec12_the_mole",
+      "path": "res://missions/ec12_the_mole.json",
+      "goals": 2,
+      "rules": 8,
+      "status": "OK",
+      "paths": [
+        "PATH ec12 0 WIN 2/2",
+        "PATH ec12 1 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 20,
+        "counts": {
+          "squad": 4,
+          "zones": 3,
+          "items": 1,
+          "units": 12
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec13": {
+      "flow": [],
+      "issues": [
+        {
+          "id": "2161",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'chose_hospital' is set but nothing checks it."
+        },
+        {
+          "id": "2162",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'chose_relays' is set but nothing checks it."
+        }
+      ],
+      "key": "ec13_blackout",
+      "path": "res://missions/ec13_blackout.json",
+      "goals": 1,
+      "rules": 7,
+      "status": "Regel",
+      "paths": [
+        "PATH ec13 0 WIN 1/1",
+        "PATH ec13 1 WIN 1/1"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 17,
+        "counts": {
+          "squad": 4,
+          "units": 11,
+          "objects": 2
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec14": {
+      "flow": [],
+      "issues": [],
+      "key": "ec14_c3",
+      "path": "res://missions/ec14_c3.json",
+      "goals": 4,
+      "rules": 5,
+      "status": "Blockade",
+      "paths": [
+        "PATH ec14 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 20,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "items": 1,
+          "units": 12,
+          "objects": 2
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec15": {
+      "flow": [],
+      "issues": [],
+      "key": "ec15_the_last_witness",
+      "path": "res://missions/ec15_the_last_witness.json",
+      "goals": 2,
+      "rules": 7,
+      "status": "Ausrüstung",
+      "paths": [
+        "PATH ec15 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 18,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 12
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec16": {
+      "flow": [],
+      "issues": [],
+      "key": "ec16_the_cure",
+      "path": "res://missions/ec16_the_cure.json",
+      "goals": 3,
+      "rules": 4,
+      "status": "Hinweis",
+      "paths": [
+        "PATH ec16 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 20,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "items": 1,
+          "units": 11,
+          "objects": 3
+        },
+        "outliers": [
+          {
+            "gap": 3.81,
+            "group": "objects",
+            "id": "21CA",
+            "level": 0,
+            "nearest_access": 4.0,
+            "pos": "(28.0, 0.0, -6.0)",
+            "reverse": 171.4,
+            "snap": 0.0,
+            "target": "(28.0, 0.5, -6.0)",
+            "want": 0
+          },
+          {
+            "gap": 3.81,
+            "group": "objects",
+            "id": "21CB",
+            "level": 0,
+            "nearest_access": 4.0,
+            "pos": "(44.0, 0.0, -6.0)",
+            "reverse": 185.51,
+            "snap": 0.0,
+            "target": "(44.0, 0.5, -6.0)",
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "objects",
+            "id": "21CC",
+            "level": 0,
+            "pos": "(36.0, 0.0, 8.0)",
+            "snap": 3.5,
+            "target": "(32.5, 0.5, 8.0)",
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ec17": {
+      "flow": [],
+      "issues": [],
+      "key": "ec17_subject_117",
+      "path": "res://missions/ec17_subject_117.json",
+      "goals": 2,
+      "rules": 6,
+      "status": "OK",
+      "paths": [
+        "PATH ec17 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 34,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 28
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec18": {
+      "flow": [],
+      "issues": [
+        {
+          "id": "0A17",
+          "kind": "unit",
+          "level": "hint",
+          "text": "0A17 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        },
+        {
+          "id": "20E2",
+          "kind": "unit",
+          "level": "hint",
+          "text": "20E2 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        },
+        {
+          "id": "20E3",
+          "kind": "unit",
+          "level": "hint",
+          "text": "20E3 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        },
+        {
+          "id": "20E4",
+          "kind": "unit",
+          "level": "hint",
+          "text": "20E4 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        }
+      ],
+      "key": "ec18_the_prisoner_exchange",
+      "path": "res://missions/ec18_the_prisoner_exchange.json",
+      "goals": 3,
+      "rules": 5,
+      "status": "Blockade",
+      "paths": [
+        "PATH ec18 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 20,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 14
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec19": {
+      "flow": [],
+      "issues": [],
+      "key": "ec19_the_codex",
+      "path": "res://missions/ec19_the_codex.json",
+      "goals": 4,
+      "rules": 3,
+      "status": "OK",
+      "paths": [
+        "PATH ec19 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 19,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "items": 1,
+          "units": 12
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ec20": {
+      "flow": [],
+      "issues": [],
+      "key": "ec20_orbital",
+      "path": "res://missions/ec20_orbital.json",
+      "goals": 3,
+      "rules": 3,
+      "status": "Karte",
+      "paths": [
+        "PATH ec20 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 21,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 13,
+          "objects": 3
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch01": {
+      "flow": [],
+      "issues": [],
+      "key": "ch01_the_awakened",
+      "path": "res://missions/ch01_the_awakened.json",
+      "goals": 2,
+      "rules": 19,
+      "status": "OK",
+      "paths": [
+        "PATH ch01 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 18,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 12
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch02": {
+      "flow": [],
+      "issues": [],
+      "key": "ch02_the_defector",
+      "path": "res://missions/ch02_the_defector.json",
+      "goals": 4,
+      "rules": 6,
+      "status": "OK",
+      "paths": [
+        "PATH ch02 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 11,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "items": 1,
+          "units": 4
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch03": {
+      "flow": [],
+      "issues": [],
+      "key": "ch03_harbinger",
+      "path": "res://missions/ch03_harbinger.json",
+      "goals": 3,
+      "rules": 4,
+      "status": "OK",
+      "paths": [
+        "PATH ch03 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 14,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "items": 2,
+          "units": 6
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch04": {
+      "flow": [],
+      "issues": [],
+      "key": "ch04_the_man_who_knew_too_much",
+      "path": "res://missions/ch04_the_man_who_knew_too_much.json",
+      "goals": 3,
+      "rules": 5,
+      "status": "Ausrüstung",
+      "paths": [
+        "PATH ch04 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 13,
+        "counts": {
+          "squad": 4,
+          "zones": 4,
+          "units": 5
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch05": {
+      "flow": [],
+      "issues": [],
+      "key": "ch05_the_extraction",
+      "path": "res://missions/ch05_the_extraction.json",
+      "goals": 3,
+      "rules": 5,
+      "status": "OK",
+      "paths": [
+        "PATH ch05 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 13,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 7
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch06": {
+      "flow": [],
+      "issues": [],
+      "key": "ch06_the_false_flag",
+      "path": "res://missions/ch06_the_false_flag.json",
+      "goals": 3,
+      "rules": 2,
+      "status": "OK",
+      "paths": [
+        "PATH ch06 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 16,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 7,
+          "objects": 4
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch07": {
+      "flow": [],
+      "issues": [],
+      "key": "ch07_the_protected",
+      "path": "res://missions/ch07_the_protected.json",
+      "goals": 2,
+      "rules": 9,
+      "status": "Ausrüstung",
+      "paths": [
+        "PATH ch07 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 17,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 11
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch08": {
+      "flow": [],
+      "issues": [],
+      "key": "ch08_the_hostage",
+      "path": "res://missions/ch08_the_hostage.json",
+      "goals": 2,
+      "rules": 5,
+      "status": "Karte",
+      "paths": [
+        "PATH ch08 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 13,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 8
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch09": {
+      "flow": [],
+      "issues": [],
+      "key": "ch09_the_nine",
+      "path": "res://missions/ch09_the_nine.json",
+      "goals": 3,
+      "rules": 13,
+      "status": "OK",
+      "paths": [
+        "PATH ch09 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 26,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 19,
+          "objects": 1
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch10": {
+      "flow": [],
+      "issues": [
+        {
+          "id": "2194",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Rule 'BOMBER DOWN': NOT BOMB IS ARMED is already true before the bomb is planted – it would run at the start. Add PERSON DID AN ORDER STEP (his PLACE BOMB step) with COMBINE: ALL."
+        }
+      ],
+      "key": "ch10_the_war",
+      "path": "res://missions/ch10_the_war.json",
+      "goals": 4,
+      "rules": 7,
+      "status": "OK",
+      "paths": [
+        "PATH ch10 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 18,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 9,
+          "objects": 3
+        },
+        "outliers": [
+          {
+            "gap": 4.03,
+            "group": "objects",
+            "id": "2185",
+            "level": 0,
+            "nearest_access": 4.0,
+            "pos": "(-130.0, 0.0, -112.0)",
+            "reverse": 236.28,
+            "snap": 0.0,
+            "target": "(-130.0, 0.5, -112.0)",
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ch11": {
+      "flow": [],
+      "issues": [],
+      "key": "ch11_the_wrong_man",
+      "path": "res://missions/ch11_the_wrong_man.json",
+      "goals": 2,
+      "rules": 4,
+      "status": "OK",
+      "paths": [
+        "PATH ch11 0 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 9,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 4
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch12": {
+      "flow": [],
+      "issues": [],
+      "key": "ch12_the_heretic",
+      "path": "res://missions/ch12_the_heretic.json",
+      "goals": 3,
+      "rules": 6,
+      "status": "Karte",
+      "paths": [
+        "PATH ch12 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 15,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 9
+        },
+        "outliers": [
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "5E7A",
+            "level": 2,
+            "lift": true,
+            "pos": "(-60.0, 14.05, -82.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 1
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "2144",
+            "level": 1,
+            "lift": true,
+            "pos": "(-57.8, 11.05, -79.0)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "2145",
+            "level": 1,
+            "lift": true,
+            "pos": "(-61.1, 11.05, -77.09)",
+            "snap": 0.0,
+            "snap_floor": 0.0,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "units",
+            "id": "2146",
+            "level": 1,
+            "lift": true,
+            "pos": "(-61.1, 11.05, -80.91)",
+            "snap": 0.0,
+            "snap_floor": 0.04,
+            "target": "(-63.3, 8.105803, -75.0)",
+            "upper": 0.25,
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ch13": {
+      "flow": [],
+      "issues": [],
+      "key": "ch13_the_blackout",
+      "path": "res://missions/ch13_the_blackout.json",
+      "goals": 2,
+      "rules": 16,
+      "status": "Blockade",
+      "paths": [
+        "PATH ch13 0 WIN 2/2",
+        "PATH ch13 1 WIN 2/2"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 20,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 14
+        },
+        "outliers": [
+          {
+            "gap": 0.0,
+            "group": "squad",
+            "id": "",
+            "level": 0,
+            "pos": "(-24.4, 4.69, -81.0)",
+            "snap": 3.5,
+            "target": "(-24.35786, 2.742258, -77.5)",
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "squad",
+            "id": "",
+            "level": 0,
+            "pos": "(-22.8, 4.74, -81.0)",
+            "snap": 3.5,
+            "target": "(-22.81924, 2.738647, -77.5)",
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "squad",
+            "id": "",
+            "level": 0,
+            "pos": "(-21.2, 4.77, -81.0)",
+            "snap": 3.5,
+            "target": "(-21.21968, 2.723266, -77.5)",
+            "want": 0
+          },
+          {
+            "gap": 0.0,
+            "group": "squad",
+            "id": "",
+            "level": 0,
+            "pos": "(-19.6, 4.81, -81.0)",
+            "snap": 3.5,
+            "target": "(-19.62021, 2.707887, -77.5)",
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ch14": {
+      "flow": [],
+      "issues": [],
+      "key": "ch14_the_c3_archive",
+      "path": "res://missions/ch14_the_c3_archive.json",
+      "goals": 3,
+      "rules": 6,
+      "status": "Fehler",
+      "paths": [
+        "PATH ch14 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 15,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "items": 1,
+          "units": 8,
+          "objects": 1
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch15": {
+      "flow": [],
+      "issues": [],
+      "key": "ch15_weiss",
+      "path": "res://missions/ch15_weiss.json",
+      "goals": 3,
+      "rules": 5,
+      "status": "OK",
+      "paths": [
+        "PATH ch15 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 15,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 9
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch16": {
+      "flow": [],
+      "issues": [],
+      "key": "ch16_the_cure",
+      "path": "res://missions/ch16_the_cure.json",
+      "goals": 3,
+      "rules": 4,
+      "status": "Hinweis",
+      "paths": [
+        "PATH ch16 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 17,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "items": 1,
+          "units": 7,
+          "objects": 4
+        },
+        "outliers": [
+          {
+            "gap": 4.03,
+            "group": "objects",
+            "id": "21CA",
+            "level": 0,
+            "nearest_access": 3.98,
+            "pos": "(129.0, 0.0, -80.0)",
+            "reverse": 34.91,
+            "snap": 0.0,
+            "target": "(129.0, 0.5, -80.0)",
+            "want": 0
+          },
+          {
+            "gap": 4.0,
+            "group": "objects",
+            "id": "21CB",
+            "level": 0,
+            "nearest_access": 3.98,
+            "pos": "(145.0, 0.0, -80.0)",
+            "reverse": 20.78,
+            "snap": 0.0,
+            "target": "(145.0, 0.5, -80.0)",
+            "want": 0
+          },
+          {
+            "gap": 4.03,
+            "group": "objects",
+            "id": "21CC",
+            "level": 0,
+            "nearest_access": 3.98,
+            "pos": "(129.0, 0.0, -66.0)",
+            "reverse": 42.01,
+            "snap": 0.0,
+            "target": "(129.0, 0.5, -66.0)",
+            "want": 0
+          },
+          {
+            "gap": 4.0,
+            "group": "objects",
+            "id": "21CD",
+            "level": 0,
+            "nearest_access": 3.98,
+            "pos": "(145.0, 0.0, -66.0)",
+            "reverse": 31.27,
+            "snap": 0.0,
+            "target": "(145.0, 0.5, -66.0)",
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ch17": {
+      "flow": [],
+      "issues": [],
+      "key": "ch17_subject_117",
+      "path": "res://missions/ch17_subject_117.json",
+      "goals": 3,
+      "rules": 5,
+      "status": "Hinweis",
+      "paths": [
+        "PATH ch17 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 11,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "units": 6
+        },
+        "outliers": [
+          {
+            "gap": 1.12,
+            "group": "squad",
+            "id": "",
+            "level": 0,
+            "nearest_access": 1.0,
+            "pos": "(-50.8, 0.1, 21.0)",
+            "reverse": 1.49,
+            "snap": 0.0,
+            "target": "(-50.8, 1.0, 21.0)",
+            "want": 0
+          },
+          {
+            "gap": 0.99,
+            "group": "squad",
+            "id": "",
+            "level": 0,
+            "nearest_access": 1.0,
+            "pos": "(-49.2, 0.1, 21.0)",
+            "reverse": 1.49,
+            "snap": 0.0,
+            "target": "(-49.2, 1.0, 21.0)",
+            "want": 0
+          }
+        ]
+      },
+      "armouries_in_layout": 0
+    },
+    "ch18": {
+      "flow": [],
+      "issues": [
+        {
+          "id": "6B2F",
+          "kind": "unit",
+          "level": "hint",
+          "text": "6B2F appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        },
+        {
+          "id": "20E2",
+          "kind": "unit",
+          "level": "hint",
+          "text": "20E2 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        },
+        {
+          "id": "20E3",
+          "kind": "unit",
+          "level": "hint",
+          "text": "20E3 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        },
+        {
+          "id": "20E4",
+          "kind": "unit",
+          "level": "hint",
+          "text": "20E4 appears BY SCRIPT, but no rule sends or alarms it – it will only guard where it was placed."
+        }
+      ],
+      "key": "ch18_the_prisoner_exchange",
+      "path": "res://missions/ch18_the_prisoner_exchange.json",
+      "goals": 3,
+      "rules": 6,
+      "status": "OK",
+      "paths": [
+        "PATH ch18 0 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 19,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 13
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch19": {
+      "flow": [],
+      "issues": [],
+      "key": "ch19_the_codex",
+      "path": "res://missions/ch19_the_codex.json",
+      "goals": 4,
+      "rules": 2,
+      "status": "OK",
+      "paths": [
+        "PATH ch19 0 WIN 4/4"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 16,
+        "counts": {
+          "squad": 4,
+          "zones": 1,
+          "items": 1,
+          "units": 8,
+          "objects": 2
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    },
+    "ch20": {
+      "flow": [],
+      "issues": [
+        {
+          "id": "2051",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'chose_transmit' is set but nothing checks it."
+        },
+        {
+          "id": "2052",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'chose_destroy' is set but nothing checks it."
+        },
+        {
+          "id": "2053",
+          "kind": "rule",
+          "level": "hint",
+          "text": "Flag 'chose_listen' is set but nothing checks it."
+        }
+      ],
+      "key": "ch20_the_last_transmission",
+      "path": "res://missions/ch20_the_last_transmission.json",
+      "goals": 3,
+      "rules": 7,
+      "status": "Fehler",
+      "paths": [
+        "PATH ch20 0 WIN 3/3",
+        "PATH ch20 1 WIN 3/3",
+        "PATH ch20 2 WIN 3/3"
+      ],
+      "nav": {
+        "ready": true,
+        "points": 19,
+        "counts": {
+          "squad": 4,
+          "zones": 2,
+          "units": 9,
+          "objects": 4
+        },
+        "outliers": []
+      },
+      "armouries_in_layout": 0
+    }
+  }
+}

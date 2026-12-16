@@ -1,0 +1,452 @@
+{
+	"format": "sw2-mission",
+	"version": 2,
+	"title": "FREE ROAM",
+	"briefing": "Free roam in the sector. You carry nothing but a combat knife. Take weapons from the fallen and destroy the Militia barracks.",
+	"player_faction": "eurocorp",
+	"campaign": "",
+	"campaign_order": 1,
+	"world_city": "london",
+	"city": {
+		"blocks": {
+			"0,0": {
+				"sky_projector": false
+			},
+			"1,-1": {
+				"archetype": "solitaer",
+				"type": "cyberlab"
+			},
+			"1,0": {
+				"small": "pfandhaus"
+			}
+		},
+		"props": [],
+		"removed": [],
+		"objects": [],
+		"streets": {},
+		"terrain": {},
+		"surface": {},
+		"size_blocks": 7,
+		"grid": 73.0
+	},
+	"world": {
+		"civilians": 1.0,
+		"traffic": 1.0,
+		"police": true
+	},
+	"squad": [
+		{
+			"pos": [
+				-0.74,
+				0.1,
+				-0.74
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"molecular_dissolver"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				0.74,
+				0.1,
+				-0.74
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"molecular_dissolver"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-0.74,
+				0.1,
+				0.74
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"molecular_dissolver"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				0.74,
+				0.1,
+				0.74
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"molecular_dissolver"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		}
+	],
+	"units": [
+		{
+			"id": "5F75",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "minigun",
+			"pos": [
+				385.5,
+				0.1,
+				122.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2EBF",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "pulse_laser",
+			"pos": [
+				385.5,
+				0.1,
+				130.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "5A62",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "minigun",
+			"pos": [
+				348.0,
+				0.1,
+				166.5
+			],
+			"level": 0,
+			"yaw": 180.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "F152",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "pulse_laser",
+			"pos": [
+				357.0,
+				0.1,
+				166.5
+			],
+			"level": 0,
+			"yaw": 180.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "6B53",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "minigun",
+			"pos": [
+				351.0,
+				0.1,
+				125.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2258",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "pulse_laser",
+			"pos": [
+				353.0,
+				0.1,
+				127.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "F663",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "minigun",
+			"pos": [
+				355.0,
+				0.1,
+				129.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "1825",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "pulse_laser",
+			"pos": [
+				357.0,
+				0.1,
+				131.0
+			],
+			"level": 0,
+			"yaw": 270.0,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		}
+	],
+	"items": [],
+	"zones": [
+		{
+			"id": "14D8",
+			"name": "RESTRICTED EAST",
+			"pos": [
+				384.5,
+				0.1,
+				125.85
+			],
+			"level": 0,
+			"radius": 6.0
+		},
+		{
+			"id": "E52F",
+			"name": "RESTRICTED SOUTH",
+			"pos": [
+				352.35,
+				0.1,
+				165.5
+			],
+			"level": 0,
+			"radius": 6.0
+		}
+	],
+	"cutscenes": [],
+	"objectives": [
+		{
+			"id": "1879",
+			"text": "DESTROY THE MILITIA BARRACKS",
+			"mode": "all",
+			"when": [
+				{
+					"if": "hq_down",
+					"not": false,
+					"faction": "militia",
+					"what": "hq_destroyed"
+				}
+			]
+		}
+	],
+	"fail": [
+		{
+			"if": "agents_dead",
+			"not": false
+		}
+	],
+	"rules": [
+		{
+			"id": "9755",
+			"name": "INTRO",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "start",
+					"not": false
+				}
+			],
+			"do": [
+				{
+					"do": "message",
+					"text": "Destroy the Militia barracks. J: jobs · H: HQ"
+				}
+			]
+		},
+		{
+			"id": "392F",
+			"name": "RESTRICTED AREA",
+			"once": false,
+			"mode": "any",
+			"enabled": true,
+			"when": [
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "any_agent",
+					"zone": "14D8"
+				},
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "any_agent",
+					"zone": "E52F"
+				}
+			],
+			"do": [
+				{
+					"do": "message",
+					"text": "Restricted area! The Militia is on alert."
+				},
+				{
+					"do": "spawn",
+					"units": [
+						"6B53",
+						"2258",
+						"F663",
+						"1825"
+					],
+					"objects": [],
+					"items": [],
+					"effect": "flash"
+				},
+				{
+					"do": "alarm",
+					"units": []
+				}
+			]
+		}
+	],
+	"brief": {
+		"codename": "",
+		"sender": "",
+		"location": "",
+		"time": "",
+		"threat": "auto",
+		"music": "",
+		"music_volume": 0.0,
+		"voice": "",
+		"voice_volume": 0.0,
+		"show": {
+			"objectives": true,
+			"defeat": true,
+			"enemies": true,
+			"squad": true,
+			"map": true,
+			"targets": true
+		},
+		"pages": [],
+		"dossiers": [],
+		"markers": [],
+		"map": {
+			"auto": true,
+			"center": [
+				0.0,
+				0.0
+			],
+			"size": 240.0
+		},
+		"armoury": {
+			"choose": true,
+			"weapons": [],
+			"max": 4
+		}
+	},
+	"reward": {
+		"credits": -1,
+		"replay_percent": 25,
+		"weapons": [],
+		"penalties": {
+			"civilian_killed": 250,
+			"civilian_hurt": 50,
+			"building": 600,
+			"property": 100
+		}
+	},
+	"editor": {},
+	"free_roam": true
+}

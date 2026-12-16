@@ -1,0 +1,1365 @@
+{
+	"format": "sw2-mission",
+	"version": 2,
+	"title": "TYCHO DUEL",
+	"briefing": "Two syndicates, one lunar station. No police, no witnesses – only the squad that walks out.",
+	"player_faction": "",
+	"campaign": "",
+	"campaign_order": 0,
+	"world_city": "",
+	"city": {
+		"blocks": {},
+		"props": [
+			{
+				"id": "202B",
+				"kind": "street_light",
+				"pos": [
+					-150.0,
+					-0.0,
+					66.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "202C",
+				"kind": "street_light",
+				"pos": [
+					150.0,
+					-0.0,
+					66.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "202D",
+				"kind": "street_light",
+				"pos": [
+					-10.0,
+					-0.0,
+					30.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "202E",
+				"kind": "street_light",
+				"pos": [
+					10.0,
+					-0.0,
+					30.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "202F",
+				"kind": "crate",
+				"pos": [
+					-140.0,
+					0.01,
+					70.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2030",
+				"kind": "crate",
+				"pos": [
+					-138.0,
+					0.03,
+					72.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2031",
+				"kind": "crate",
+				"pos": [
+					140.0,
+					-0.0,
+					70.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2032",
+				"kind": "crate",
+				"pos": [
+					138.0,
+					-0.0,
+					72.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2033",
+				"kind": "steam_vent",
+				"pos": [
+					-30.0,
+					-0.0,
+					60.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2034",
+				"kind": "steam_vent",
+				"pos": [
+					30.0,
+					-0.0,
+					60.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2035",
+				"kind": "vending",
+				"pos": [
+					-101.0,
+					-0.0,
+					-6.0
+				],
+				"yaw": 90.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2036",
+				"kind": "vending",
+				"pos": [
+					-101.0,
+					-0.0,
+					6.0
+				],
+				"yaw": 90.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2037",
+				"kind": "ad_column",
+				"pos": [
+					-72.0,
+					-0.0,
+					28.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2038",
+				"kind": "ad_column",
+				"pos": [
+					-84.0,
+					-0.0,
+					50.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2039",
+				"kind": "vending",
+				"pos": [
+					101.0,
+					-0.0,
+					-6.0
+				],
+				"yaw": 270.0,
+				"spawn": "start"
+			},
+			{
+				"id": "203A",
+				"kind": "vending",
+				"pos": [
+					101.0,
+					-0.0,
+					6.0
+				],
+				"yaw": 270.0,
+				"spawn": "start"
+			},
+			{
+				"id": "203B",
+				"kind": "ad_column",
+				"pos": [
+					72.0,
+					0.0,
+					28.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "203C",
+				"kind": "ad_column",
+				"pos": [
+					84.0,
+					-0.0,
+					50.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "203D",
+				"kind": "ad_column",
+				"pos": [
+					0.0,
+					0.0,
+					3.5
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "203E",
+				"kind": "ad_column",
+				"pos": [
+					-12.5,
+					-0.0,
+					16.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "203F",
+				"kind": "ad_column",
+				"pos": [
+					12.5,
+					-0.0,
+					16.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			}
+		],
+		"removed": [],
+		"objects": [
+			{
+				"id": "201D",
+				"asset": "swo_0142",
+				"pos": [
+					-40.0,
+					0.0,
+					-24.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "201E",
+				"asset": "swo_0142",
+				"pos": [
+					40.0,
+					0.0,
+					-24.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "201F",
+				"asset": "swo_0142",
+				"pos": [
+					-128.0,
+					-0.0,
+					-60.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2020",
+				"asset": "swo_0142",
+				"pos": [
+					128.0,
+					-0.0,
+					-60.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2021",
+				"asset": "swo_0024",
+				"pos": [
+					-20.0,
+					-0.0,
+					100.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2022",
+				"asset": "swo_0024",
+				"pos": [
+					20.0,
+					-0.0,
+					100.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2023",
+				"asset": "swo_0136",
+				"pos": [
+					0.0,
+					-0.0,
+					112.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2024",
+				"asset": "swo_0859",
+				"pos": [
+					-100.0,
+					1.65,
+					90.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2025",
+				"asset": "swo_0859",
+				"pos": [
+					100.0,
+					-0.0,
+					90.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2026",
+				"asset": "swo_0115",
+				"pos": [
+					0.0,
+					0.24,
+					-125.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2027",
+				"asset": "swo_1425",
+				"pos": [
+					-160.0,
+					-0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2028",
+				"asset": "swo_1425",
+				"pos": [
+					160.0,
+					-0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2029",
+				"asset": "swo_0502",
+				"pos": [
+					-95.0,
+					0.94,
+					110.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202A",
+				"asset": "swo_0503",
+				"pos": [
+					108.0,
+					1.19,
+					-110.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			}
+		],
+		"streets": {},
+		"terrain": {
+			"encoding": "s16cm-deflate-b64",
+			"cell": 6.0,
+			"size": 167,
+			"data": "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"
+		},
+		"surface": {},
+		"base": "freeform",
+		"layout": {
+			"v": 1,
+			"map": {
+				"size": 340.0,
+				"ground": "dirt"
+			},
+			"nodes": [
+				{
+					"id": "2001",
+					"p": [
+						-150.0,
+						50.0
+					]
+				},
+				{
+					"id": "2002",
+					"p": [
+						150.0,
+						50.0
+					]
+				},
+				{
+					"id": "2003",
+					"p": [
+						-85.0,
+						30.0
+					]
+				},
+				{
+					"id": "2004",
+					"p": [
+						85.0,
+						30.0
+					]
+				},
+				{
+					"id": "2005",
+					"p": [
+						0.0,
+						70.0
+					]
+				},
+				{
+					"id": "2006",
+					"p": [
+						-60.0,
+						-70.0
+					]
+				},
+				{
+					"id": "2007",
+					"p": [
+						60.0,
+						-70.0
+					]
+				},
+				{
+					"id": "2008",
+					"p": [
+						0.0,
+						16.0
+					]
+				}
+			],
+			"roads": [
+				{
+					"id": "2009",
+					"a": "2001",
+					"b": "2003",
+					"pts": [
+						[
+							-120.0,
+							46.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2000
+				},
+				{
+					"id": "200A",
+					"a": "2002",
+					"b": "2004",
+					"pts": [
+						[
+							120.0,
+							46.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2001
+				},
+				{
+					"id": "200B",
+					"a": "2003",
+					"b": "2005",
+					"pts": [
+						[
+							-50.0,
+							62.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2002
+				},
+				{
+					"id": "200C",
+					"a": "2005",
+					"b": "2004",
+					"pts": [
+						[
+							50.0,
+							62.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2003
+				},
+				{
+					"id": "200D",
+					"a": "2003",
+					"b": "2006",
+					"pts": [
+						[
+							-92.0,
+							-20.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2004
+				},
+				{
+					"id": "200E",
+					"a": "2006",
+					"b": "2007",
+					"pts": [
+						[
+							0.0,
+							-92.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2005
+				},
+				{
+					"id": "200F",
+					"a": "2007",
+					"b": "2004",
+					"pts": [
+						[
+							92.0,
+							-20.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2006
+				},
+				{
+					"id": "2010",
+					"a": "2005",
+					"b": "2008",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2007
+				}
+			],
+			"houses": [
+				{
+					"id": "2011",
+					"p": [
+						0.0,
+						-30.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						6.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 72513,
+					"anchor": {}
+				},
+				{
+					"id": "2012",
+					"p": [
+						-112.0,
+						0.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 63370,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2013",
+					"p": [
+						112.0,
+						0.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 52705,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2014",
+					"p": [
+						-40.0,
+						90.0
+					],
+					"yaw": 0.0,
+					"size": [
+						20.0,
+						6.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 19405,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2015",
+					"p": [
+						40.0,
+						90.0
+					],
+					"yaw": 0.0,
+					"size": [
+						20.0,
+						6.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 73742,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2016",
+					"p": [
+						-68.0,
+						-106.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 35380,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2017",
+					"p": [
+						68.0,
+						-106.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 93427,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2018",
+					"p": [
+						-150.0,
+						20.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 51254,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2019",
+					"p": [
+						150.0,
+						20.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 45844,
+					"anchor": {},
+					"basement": 1
+				}
+			],
+			"faces": [
+				{
+					"id": "201A",
+					"at": [
+						0.0,
+						16.0
+					],
+					"fill": "paved"
+				},
+				{
+					"id": "201B",
+					"at": [
+						-150.0,
+						75.0
+					],
+					"fill": "paved"
+				},
+				{
+					"id": "201C",
+					"at": [
+						150.0,
+						75.0
+					],
+					"fill": "paved"
+				}
+			],
+			"lots": [],
+			"landmarks": [],
+			"plazas": [],
+			"skywalks": [],
+			"tunnels": [
+				{
+					"id": "2040",
+					"a": {
+						"house": "2014",
+						"level": -1
+					},
+					"b": {
+						"house": "2015",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "2041",
+					"a": {
+						"house": "2012",
+						"level": -1
+					},
+					"b": {
+						"house": "2018",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "2042",
+					"a": {
+						"house": "2013",
+						"level": -1
+					},
+					"b": {
+						"house": "2019",
+						"level": -1
+					},
+					"pts": []
+				}
+			],
+			"bridges": [],
+			"entrances": [],
+			"districts": {
+				"cell": 11,
+				"size": 90,
+				"encoding": "u8-deflate-b64",
+				"keys": [
+					"zentrum",
+					"finanz",
+					"vergnuegen",
+					"regierung",
+					"industrie",
+					"sport",
+					"slums",
+					"tempel",
+					"wohnen"
+				],
+				"data": ""
+			},
+			"road_v": 2
+		}
+	},
+	"world": {
+		"civilians": 0.0,
+		"traffic": 0.0,
+		"police": false,
+		"life_seed": 747619,
+		"auto_hq": false,
+		"dusk": 0.0,
+		"airless": true
+	},
+	"squad": [
+		{
+			"pos": [
+				-152.4,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": -90.0,
+			"weapons": [
+				"uzi",
+				"molecular_dissolver",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-150.8,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": -90.0,
+			"weapons": [
+				"uzi",
+				"molecular_dissolver",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-149.2,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": -90.0,
+			"weapons": [
+				"uzi",
+				"molecular_dissolver",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-147.6,
+				0.1,
+				62.0
+			],
+			"level": 0,
+			"yaw": -90.0,
+			"weapons": [
+				"uzi",
+				"molecular_dissolver",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		}
+	],
+	"units": [],
+	"items": [],
+	"zones": [],
+	"cutscenes": [],
+	"objectives": [],
+	"fail": [],
+	"rules": [],
+	"brief": {
+		"codename": "",
+		"sender": "",
+		"location": "",
+		"time": "",
+		"threat": "auto",
+		"music": "",
+		"music_volume": 0.0,
+		"voice": "",
+		"voice_volume": 0.0,
+		"show": {
+			"objectives": true,
+			"defeat": true,
+			"enemies": true,
+			"squad": true,
+			"map": true,
+			"targets": true
+		},
+		"pages": [],
+		"dossiers": [],
+		"markers": [],
+		"map": {
+			"auto": true,
+			"center": [
+				0.0,
+				0.0
+			],
+			"size": 240.0
+		},
+		"armoury": {
+			"choose": true,
+			"weapons": [],
+			"max": 4
+		}
+	},
+	"reward": {
+		"credits": 0,
+		"replay_percent": 25,
+		"weapons": [],
+		"penalties": {
+			"civilian_killed": 0,
+			"civilian_hurt": 0,
+			"building": 0,
+			"property": 0
+		}
+	},
+	"editor": {
+		"camera": {
+			"pivot": [
+				-150.0,
+				-0.0,
+				62.0
+			],
+			"yaw": 0.0,
+			"pitch": 55.0,
+			"distance": 170.0
+		}
+	},
+	"mp": {
+		"v": 2,
+		"players": {
+			"min": 2,
+			"max": 4
+		},
+		"bases": [
+			{
+				"id": 1,
+				"start": [
+					{
+						"pos": [
+							-152.4,
+							0.1,
+							62.0
+						],
+						"yaw": -90.0,
+						"level": 0
+					},
+					{
+						"pos": [
+							-150.8,
+							0.1,
+							62.0
+						],
+						"yaw": -90.0,
+						"level": 0
+					},
+					{
+						"pos": [
+							-149.2,
+							0.1,
+							62.0
+						],
+						"yaw": -90.0,
+						"level": 0
+					},
+					{
+						"pos": [
+							-147.6,
+							0.1,
+							62.0
+						],
+						"yaw": -90.0,
+						"level": 0
+					}
+				],
+				"pads": [
+					[
+						-160.0,
+						0.1,
+						56.0
+					],
+					[
+						-160.0,
+						0.1,
+						68.0
+					]
+				]
+			},
+			{
+				"id": 2,
+				"start": [
+					{
+						"pos": [
+							152.4,
+							0.1,
+							62.0
+						],
+						"yaw": 90.0,
+						"level": 0
+					},
+					{
+						"pos": [
+							150.8,
+							0.1,
+							62.0
+						],
+						"yaw": 90.0,
+						"level": 0
+					},
+					{
+						"pos": [
+							149.2,
+							0.1,
+							62.0
+						],
+						"yaw": 90.0,
+						"level": 0
+					},
+					{
+						"pos": [
+							147.6,
+							0.1,
+							62.0
+						],
+						"yaw": 90.0,
+						"level": 0
+					}
+				],
+				"pads": [
+					[
+						160.0,
+						0.1,
+						56.0
+					],
+					[
+						160.0,
+						0.1,
+						68.0
+					]
+				]
+			}
+		],
+		"seating": {
+			"1v1": [
+				0,
+				1
+			],
+			"2v2": [
+				0,
+				1
+			],
+			"1v2": [
+				0,
+				1
+			],
+			"1v3": [
+				0,
+				1
+			],
+			"rotate": true
+		},
+		"ffa": false,
+		"modes": [
+			"elimination"
+		],
+		"defaults": {
+			"mode": "elimination",
+			"time": 360,
+			"city": "off"
+		},
+		"markers": {
+			"zone": [
+				[
+					0.0,
+					0.1,
+					16.0
+				]
+			],
+			"case": [
+				[
+					0.0,
+					0.1,
+					-30.0
+				]
+			],
+			"north": [
+				[
+					0.0,
+					1.56,
+					-140.0
+				]
+			],
+			"drop": []
+		},
+		"ai": {}
+	}
+}

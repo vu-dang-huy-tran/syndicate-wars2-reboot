@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="de">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Grafikvergleich · EuroCorp und Church</title>
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#090e18;color:#eff4ff;font:16px/1.5 system-ui,sans-serif;color-scheme:dark}
+main{max-width:1328px;margin:auto;padding:20px 24px}
+header,nav,footer{display:flex;flex-wrap:wrap;align-items:center;gap:12px}
+header,footer{justify-content:space-between}
+h1,p{margin:0} h1{font-size:clamp(21px,3vw,30px);letter-spacing:-.03em}
+small{font:12px ui-monospace,monospace;letter-spacing:.1em;color:#69dbed}
+select,button{background:#121e32;color:inherit;border:1px solid #3b5068;border-radius:6px;padding:8px 13px;font:inherit;cursor:pointer;max-width:100%}
+button[aria-pressed=true]{color:#091628;background:#72e8ef;border-color:#72e8ef}
+button:hover,select:hover{border-color:#72e8ef}
+:focus-visible{outline:2px solid #ffd47c;outline-offset:3px}
+nav{margin:14px 0}
+input{flex:1;min-width:120px;accent-color:#72e8ef;cursor:ew-resize}
+section{position:relative;overflow:hidden;background:#101826;aspect-ratio:16/9;--cut:100%}
+img{position:absolute;width:100%;height:100%;inset:0}
+#after{clip-path:inset(0 calc(100% - var(--cut)) 0 0)}
+#divider{position:absolute;top:0;bottom:0;left:var(--cut);width:2px;background:#fff;box-shadow:0 0 5px #000}
+#note{margin:12px 0 6px}
+footer{font-size:14px;color:#a6b6ce}a{color:#77deee}
+@media(max-width:600px){main{padding:12px}nav{gap:6px}button{padding:6px 9px}input{flex-basis:100%}}
+</style>
+<main>
+<header>
+ <div><small>GODOT 4.8 BETA 2  /  16.12.2026</small><h1>Grafikvergleich</h1></div>
+ <select aria-label="Spielansicht" id="scene">
+  <option value="ec05_start" data-note="In Berlin bleibt Agent 1 frei. Die Sichtmodi sitzen über der Minikarte und der Zähler zeigt den Fortschritt im Auftrag.">EC05 · Lange Zieltafel</option>
+  <option value="menu_briefing" data-note="Am Safehouse liegen mehrere Ziele dicht beieinander. Die versetzten Nummern rechts oben lassen sich einzeln anwählen.">EC01 · Briefingkarte</option>
+  <option value="ec12_xray" data-note="Die Röntgenansicht zeigt die Agentennummern und die Konturen der einzelnen Personen.">EC12 · Röntgensicht</option>
+  <option value="ch13_near" data-note="Auf dem Gefälle folgen die Auswahlringe dem Boden. Die kleinen Pfeile zeigen die Blickrichtung.">CH13 · Auswahl am Hang</option>
+  <option value="ec12_near" data-note="Die Spiegelungen auf nassen Straßen sind ruhiger abgestimmt. Das Standbild zeigt jeweils eine andere Phase des Regens.">EC12 · Nasser Asphalt</option>
+  <option value="ch20_start" data-note="Unter der Karte steht jetzt der Schauplatz der Mission. Die Anzeige nennt den Mond und zeigt den Fortschritt beim ersten Ziel.">CH20 · Missionsort</option>
+  <option value="ec01_start" data-note="Auf der Minikarte bleiben die Zahlen einer eng stehenden Gruppe lesbar. Die Punkte markieren weiterhin die Positionen.">EC01 · Minikarte</option>
+  <option value="menu_main" data-note="Der Hintergrund des Hologramms scheint schwächer durch die Bedienelemente.">Menü · Hauptansicht</option>
+ </select>
+</header>
+<nav aria-label="Vergleich">
+ <button data-pos="0">Vorher</button>
+ <button data-pos="50">Teilen</button>
+ <button data-pos="100">Nachher</button>
+ <input id="amount" type="range" min="0" max="100" value="100" aria-label="Anteil der neuen Ansicht von links">
+</nav>
+<section id="view" aria-label="Bildvergleich">
+ <img id="before" alt="Vorher"><img id="after" alt="Nachher"><div id="divider" hidden></div>
+</section>
+<p id="note" aria-live="polite"></p>
+<footer><span id="hint"></span><span><a id="old">Originalbild vorher</a> · <a id="new">Originalbild nachher</a></span></footer>
+</main>
+<script>
+const byId = id => document.getElementById(id)
+const scene = byId('scene'), amount = byId('amount'), buttons = document.querySelectorAll('button')
+function split() {
+  const pct = Number(amount.value)
+  byId('view').style.setProperty('--cut', pct + '%')
+  byId('divider').hidden = pct === 0 || pct === 100
+  for (const button of buttons) button.setAttribute('aria-pressed', Number(button.dataset.pos) === pct)
+  byId('hint').textContent = pct > 0 && pct < 100 ? 'Links nachher · rechts vorher' : 'Getrennte Durchläufe mit beweglichen Figuren und Lichtquellen.'
+}
+function show() {
+  const item = scene.selectedOptions[0]
+  const path = '/' + item.value + '_1280x720.png'
+  byId('before').src = byId('old').href = '../screenshots/graphics_audit' + path
+  byId('after').src = byId('new').href = '../screenshots/graphics_review' + path
+  byId('note').textContent = item.dataset.note
+  split()
+}
+for (const button of buttons) button.onclick = () => { amount.value = button.dataset.pos; split() }
+amount.oninput = split
+scene.onchange = show
+show()
+</script>
+</html>

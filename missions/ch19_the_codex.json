@@ -1,0 +1,1759 @@
+{
+	"format": "sw2-mission",
+	"version": 2,
+	"title": "THE CODEX",
+	"briefing": "EuroCorp has taken the seal from our cathedral. It does not matter. The seal opens the Codex – but the only shuttle that can still reach the Moon tonight stands at Baikonur, fuelled for EuroCorp, guarded by hired militia. Cut the barracks' supply, silence the guns, take the launch codes from the control tower, and board. We go to the Moon before them – or with them, in pieces.",
+	"player_faction": "church",
+	"campaign": "church",
+	"campaign_order": 19,
+	"world_city": "moscow",
+	"city": {
+		"blocks": {},
+		"props": [
+			{
+				"id": "2041",
+				"kind": "street_light",
+				"pos": [
+					-110.0,
+					0.0,
+					52.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2042",
+				"kind": "street_light",
+				"pos": [
+					30.0,
+					0.0,
+					52.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2043",
+				"kind": "street_light",
+				"pos": [
+					110.0,
+					0.0,
+					52.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2044",
+				"kind": "street_light",
+				"pos": [
+					30.0,
+					0.0,
+					-12.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2045",
+				"kind": "crate",
+				"pos": [
+					40.0,
+					0.0,
+					-20.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2046",
+				"kind": "crate",
+				"pos": [
+					42.0,
+					0.0,
+					-22.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2047",
+				"kind": "crate",
+				"pos": [
+					20.0,
+					0.0,
+					-22.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2048",
+				"kind": "steam_vent",
+				"pos": [
+					80.0,
+					-4.0,
+					-100.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			}
+		],
+		"removed": [],
+		"objects": [
+			{
+				"id": "201C",
+				"asset": "swo_0164",
+				"pos": [
+					-120.5,
+					0.01,
+					-132.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "201D",
+				"asset": "swo_0164",
+				"pos": [
+					-111.5,
+					0.02,
+					-132.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "201E",
+				"asset": "swo_0164",
+				"pos": [
+					-102.5,
+					0.05,
+					-132.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "201F",
+				"asset": "swo_0164",
+				"pos": [
+					-93.5,
+					0.12,
+					-132.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2020",
+				"asset": "swo_0164",
+				"pos": [
+					-84.5,
+					0.24,
+					-132.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2021",
+				"asset": "swo_0164",
+				"pos": [
+					-75.5,
+					0.48,
+					-132.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2022",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-127.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2023",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-118.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2024",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-109.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2025",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-100.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2026",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-91.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2027",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-82.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2028",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-73.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2029",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-64.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202A",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-55.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202B",
+				"asset": "swo_0164",
+				"pos": [
+					-125.0,
+					0.0,
+					-46.5
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202C",
+				"asset": "swo_0386",
+				"pos": [
+					100.0,
+					0.0,
+					-62.0
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202D",
+				"asset": "swo_0196",
+				"pos": [
+					60.0,
+					0.01,
+					-95.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202E",
+				"asset": "swo_0196",
+				"pos": [
+					120.0,
+					0.0,
+					-95.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "202F",
+				"asset": "swo_0196",
+				"pos": [
+					60.0,
+					0.0,
+					-25.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2030",
+				"asset": "swo_0196",
+				"pos": [
+					120.0,
+					0.0,
+					-25.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2031",
+				"asset": "swo_0049",
+				"pos": [
+					-100.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2032",
+				"asset": "swo_0049",
+				"pos": [
+					-70.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2033",
+				"asset": "swo_0049",
+				"pos": [
+					-40.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2034",
+				"asset": "swo_0049",
+				"pos": [
+					-10.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2035",
+				"asset": "swo_0049",
+				"pos": [
+					20.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2036",
+				"asset": "swo_0049",
+				"pos": [
+					50.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2037",
+				"asset": "swo_0024",
+				"pos": [
+					100.0,
+					0.16,
+					150.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2038",
+				"asset": "swo_0024",
+				"pos": [
+					120.0,
+					0.81,
+					150.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2039",
+				"asset": "swo_0136",
+				"pos": [
+					140.0,
+					1.98,
+					140.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203A",
+				"asset": "swo_0024",
+				"pos": [
+					100.0,
+					0.14,
+					165.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203B",
+				"asset": "swo_0859",
+				"pos": [
+					130.0,
+					0.0,
+					30.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203C",
+				"asset": "swo_0115",
+				"pos": [
+					-30.0,
+					0.0,
+					130.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203D",
+				"asset": "swo_0115",
+				"pos": [
+					60.0,
+					0.0,
+					140.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203E",
+				"asset": "swo_0502",
+				"pos": [
+					-100.0,
+					0.0,
+					-60.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "203F",
+				"asset": "swo_0503",
+				"pos": [
+					-96.0,
+					0.0,
+					-58.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "2040",
+				"asset": "swo_0502",
+				"pos": [
+					-104.0,
+					0.0,
+					-56.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "204A",
+				"asset": "swo_0499",
+				"pos": [
+					85.0,
+					0.0,
+					-60.0
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "204B",
+				"asset": "swo_0055",
+				"pos": [
+					55.0,
+					0.0,
+					-45.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "204C",
+				"asset": "swo_0055",
+				"pos": [
+					125.0,
+					0.0,
+					-45.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			}
+		],
+		"streets": {},
+		"terrain": {
+			"encoding": "s16cm-deflate-b64",
+			"cell": 6.0,
+			"size": 167,
+			"data": "eNrtnF1o1WUcx7+PurPt7OzNnc1tbWtH072Y07nMNVSqxbIXiaUmLsm0YFKJCK0WUUiWElkGJUjRC13U7AUqgoggSrwIL7yoCMObSOgqwohebhZ9/2c7zcXmzuZZkHw+D4xzxq4+fJ/f8/z/z++ZBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA/yfCeQNy4zFg9aJNzhkdcz0ynzE6U5NzNc8jb3REn0e84nM6LjMm85SvAo/C9Cjwt1jaasYoZOMyMhmzvbgSKlapyjxKVeJvcf82MkpCs3cZZTJuj2WqUJVqVOtRowVKqtxOi9JG55HPLF0W2FiZ3dXqcl2hZrV6tGixUqqz3XJ7LsRn1i4TNlZtk81aodVaq2s91ukarbTVhXZc4YTicyqbUb3MT7us0SK1qUs96tVW3aXtulObdLOdrtQSJzSZzmemfsJEyYzWnrjneOSy3Xns1U7t1WParye1Tw+pX1vs92pnts75TNg86Zw8mdEsL3FlTGm5rtMd2m2PR/WW3tcHekev6BkNOKfrtco1tMbW47ZPOieyGdXMmFef+c5dq2vlJu3RIQ3puL7VDzqrMzppp0c0qG26wfW0UZWe7aRz8nleYD9VXmc6XCH7ddB5PKWfFQvJUBUS4Q99p4/1guf+RlfUpnQ6R2onNiea54Xeo9e4Kq5xfRzUa/pSv6gqdITu0BO6Qir85Zy+6xq6w+lsU4NzXMRcn9Rm3Kt5nZap274OeF5/r5LQGbaE+8LusN1O68M5faEXXU83OL8pr+xjKxFMVDUbXBPXa5ee12c6p1TYEPaE/eFAGAx9od3aTzmzA7rd+9BFrgrF2LyAzQrv2dtdNe93fTyu39QcNtvjoXA47As7ndNY+Fpv6GGvUZ1+SsIm2aRusqaz32S/ybPQpfSc/vbwseGhcQObM3+HdAybk6RzJu83/+0Sm7x7n02fnAvl0idnlrn0yXl6Ln3S65FLn/QhzY5ReuRyaZT+zdlyCgAAAAAAAAAAAAAAcKnAeVJuPc4ZNzA6U5djp/GZwUn8xZjMU+yfThG6RGbuMtPFVDSuh6nIVvPP62CC7FyOdCyWqkILVKvLVOef1UraaoJOxWnYHOumnZ/upl2sVi1Tm5aqSSk7TdJFO41kjrgsdirrbHKFunS9enSjurVWHWqx3ypnlv9gkV0yo675orTLFq22x826W/3apXu0VbdojXMa3YspsfE80plFMgtdHWs9rzt1q3ZoQE/pOR3W03rUTjdqna5Ug21zAy6bmhnd56h0hezQTc7j4zqq9/SJPtWHel0H9YB603fgqtPp5HbmVPO8IH1Ps8UZ7NMjetkev9FZ/agzOqE3ndN7XUOXp+9nxrlROIXNaJ6Xq96+ohvZz+ojndbvyg/xMGynn+slPTh6E7vSGY5hc4qqGXdNbNRVuk177e6EflIiNIaFIRn+1Fca8tzv81q0xPvQ6IYmlfPCNqP1PKVVro8DelUn9auSoTksDfX+g9OuoU9om6tAEzbJJnWTNR3Yb/IsxHM675B4hzTj2sn7zdylk3fvuffJuVAufXJmORtGOU/PlU96PWbHKX1IAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAP8VfwP2vzPn"
+		},
+		"surface": {
+			"cell": 2.0,
+			"size": 402,
+			"encoding": "u8-deflate-b64",
+			"data": "eNrt3TEOwjAUBUHn/pdGoqFFIk6Wn5kDgPQWbFKxFgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAJc73ja//Na3mFlk22yK/Bbk9PEORc4oshRRBEUUUUSROUWWIopw1aGlSPgaUaR2aCmiiCKKKKKIIncUWYoM/oooosjEKNte29SBT7IiJ4ynSC2KIrUqijznV4M5FEERRfjl4dMeiqCIIiiiCIoogiKCKKIIiiiCIoqgiOcR7k1ijloTY9SS2KLWxBK1JIaoNTFDLYkVak1sUEtiAgAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA4Kn8HXqmw4c5Gh0UqfZQRBEUUQRFFPnijSxeKeJL2C+ijCKK+AWhiCKK/G0R14giiji0FFFEkUFFXCOKKKLIkCICKKKIIsWtXCOKKOLQUkQRRQYVcY0ooogiQ4qYv/bMbv7A51eR7omiCAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAwH4vmkUKdg=="
+		},
+		"base": "freeform",
+		"layout": {
+			"v": 1,
+			"map": {
+				"size": 340.0,
+				"ground": "dirt"
+			},
+			"nodes": [
+				{
+					"id": "2001",
+					"p": [
+						-170.0,
+						60.0
+					]
+				},
+				{
+					"id": "2002",
+					"p": [
+						-110.0,
+						60.0
+					]
+				},
+				{
+					"id": "2003",
+					"p": [
+						-60.0,
+						60.0
+					]
+				},
+				{
+					"id": "2004",
+					"p": [
+						30.0,
+						60.0
+					]
+				},
+				{
+					"id": "2005",
+					"p": [
+						110.0,
+						60.0
+					]
+				},
+				{
+					"id": "2006",
+					"p": [
+						170.0,
+						60.0
+					]
+				},
+				{
+					"id": "2007",
+					"p": [
+						-60.0,
+						-60.0
+					]
+				},
+				{
+					"id": "2008",
+					"p": [
+						30.0,
+						-20.0
+					]
+				},
+				{
+					"id": "2009",
+					"p": [
+						110.0,
+						140.0
+					]
+				}
+			],
+			"roads": [
+				{
+					"id": "200A",
+					"a": "2001",
+					"b": "2002",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": true,
+					"seed": 2000
+				},
+				{
+					"id": "200B",
+					"a": "2002",
+					"b": "2003",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": true,
+					"seed": 2001
+				},
+				{
+					"id": "200C",
+					"a": "2003",
+					"b": "2004",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": true,
+					"seed": 2002
+				},
+				{
+					"id": "200D",
+					"a": "2004",
+					"b": "2005",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": true,
+					"seed": 2003
+				},
+				{
+					"id": "200E",
+					"a": "2005",
+					"b": "2006",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": true,
+					"seed": 2004
+				},
+				{
+					"id": "200F",
+					"a": "2003",
+					"b": "2007",
+					"pts": [
+						[
+							-64.0,
+							0.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2005
+				},
+				{
+					"id": "2010",
+					"a": "2004",
+					"b": "2008",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": true,
+					"seed": 2006
+				},
+				{
+					"id": "2011",
+					"a": "2005",
+					"b": "2009",
+					"pts": [
+						[
+							116.0,
+							100.0
+						]
+					],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2007
+				}
+			],
+			"houses": [
+				{
+					"id": "2012",
+					"p": [
+						-82.0,
+						-80.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						6.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "militia",
+					"district": "industrie",
+					"seed": 50751,
+					"anchor": {}
+				},
+				{
+					"id": "2013",
+					"p": [
+						-100.0,
+						-40.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 98418,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2014",
+					"p": [
+						-110.0,
+						-120.0
+					],
+					"yaw": 0.0,
+					"size": [
+						22.0,
+						6.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 2354,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2015",
+					"p": [
+						110.0,
+						38.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						9.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 63664,
+					"anchor": {}
+				},
+				{
+					"id": "2016",
+					"p": [
+						-110.0,
+						80.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						3.0,
+						8.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 84395,
+					"anchor": {}
+				},
+				{
+					"id": "2017",
+					"p": [
+						30.0,
+						85.0
+					],
+					"yaw": 0.0,
+					"size": [
+						26.0,
+						6.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 37804,
+					"anchor": {}
+				},
+				{
+					"id": "2018",
+					"p": [
+						-130.0,
+						0.0
+					],
+					"yaw": 0.0,
+					"size": [
+						30.0,
+						12.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "industrie",
+					"seed": 33699,
+					"anchor": {}
+				}
+			],
+			"faces": [
+				{
+					"id": "2019",
+					"at": [
+						80.0,
+						-60.0
+					],
+					"fill": "paved"
+				},
+				{
+					"id": "201A",
+					"at": [
+						-80.0,
+						-80.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "201B",
+					"at": [
+						110.0,
+						120.0
+					],
+					"fill": "ground"
+				}
+			],
+			"lots": [],
+			"landmarks": [],
+			"plazas": [],
+			"skywalks": [],
+			"tunnels": [
+				{
+					"id": "2049",
+					"a": {
+						"house": "2014",
+						"level": -1
+					},
+					"b": {
+						"house": "2013",
+						"level": -1
+					},
+					"pts": []
+				}
+			],
+			"bridges": [],
+			"entrances": [],
+			"districts": {
+				"cell": 11,
+				"size": 90,
+				"encoding": "u8-deflate-b64",
+				"keys": [
+					"zentrum",
+					"finanz",
+					"vergnuegen",
+					"regierung",
+					"industrie",
+					"sport",
+					"slums",
+					"tempel",
+					"wohnen"
+				],
+				"data": ""
+			},
+			"road_v": 2
+		}
+	},
+	"world": {
+		"civilians": 0.0,
+		"traffic": 0.0,
+		"police": true,
+		"life_seed": 71808,
+		"auto_hq": false,
+		"dusk": 0.15
+	},
+	"squad": [
+		{
+			"pos": [
+				-162.4,
+				0.1,
+				68.0
+			],
+			"level": 0,
+			"yaw": 90.0,
+			"weapons": [
+				"minigun",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-160.8,
+				0.1,
+				68.0
+			],
+			"level": 0,
+			"yaw": 90.0,
+			"weapons": [
+				"launcher",
+				"uzi"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-159.2,
+				0.1,
+				68.0
+			],
+			"level": 0,
+			"yaw": 90.0,
+			"weapons": [
+				"flamer",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-157.6,
+				0.1,
+				68.0
+			],
+			"level": 0,
+			"yaw": 90.0,
+			"weapons": [
+				"long_range_rifle",
+				"uzi"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		}
+	],
+	"units": [
+		{
+			"id": "204E",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "uzi",
+			"pos": [
+				-67.8,
+				0.15,
+				-80.0
+			],
+			"level": 0,
+			"yaw": 72.69521899130555,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "204F",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "minigun",
+			"pos": [
+				-70.0,
+				0.13,
+				-77.8
+			],
+			"level": 0,
+			"yaw": 290.23404313304786,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2050",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "launcher",
+			"pos": [
+				-72.2,
+				0.14,
+				-80.0
+			],
+			"level": 0,
+			"yaw": 215.7755401425936,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2051",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "uzi",
+			"pos": [
+				-70.0,
+				0.15,
+				-82.2
+			],
+			"level": 0,
+			"yaw": 351.71275630175535,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2052",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "uzi",
+			"pos": [
+				112.2,
+				0.1,
+				40.0
+			],
+			"level": 0,
+			"yaw": 211.25707098336989,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [
+				{
+					"house": "2015",
+					"at": [
+						110.0,
+						38.0
+					]
+				}
+			]
+		},
+		{
+			"id": "2053",
+			"kind": "person",
+			"role": "soldier",
+			"weapon": "uzi",
+			"pos": [
+				107.8,
+				0.1,
+				40.0
+			],
+			"level": 0,
+			"yaw": 88.55685230452684,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [
+				{
+					"house": "2015",
+					"at": [
+						110.0,
+						38.0
+					]
+				}
+			]
+		},
+		{
+			"id": "2054",
+			"kind": "spider",
+			"role": "soldier",
+			"weapon": "pulse_laser",
+			"pos": [
+				40.0,
+				0.26,
+				-110.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "hostile",
+			"behavior": "patrol",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": [
+					{
+						"pos": [
+							40.0,
+							0.26,
+							-110.0
+						],
+						"level": 0
+					},
+					{
+						"pos": [
+							140.0,
+							0.1,
+							-110.0
+						],
+						"level": 0
+					},
+					{
+						"pos": [
+							140.0,
+							0.1,
+							-10.0
+						],
+						"level": 0
+					}
+				]
+			},
+			"access": []
+		},
+		{
+			"id": "2055",
+			"kind": "police_vehicle",
+			"vehicle": "flyer",
+			"crew": 2,
+			"role": "police",
+			"weapon": "",
+			"pos": [
+				150.0,
+				2.63,
+				140.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "hostile",
+			"behavior": "patrol",
+			"alert": 30.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		}
+	],
+	"items": [
+		{
+			"id": "204D",
+			"weapon": "data_core",
+			"pos": [
+				110.0,
+				6.1,
+				38.0
+			],
+			"level": 2,
+			"spawn": "start"
+		}
+	],
+	"zones": [
+		{
+			"id": "2056",
+			"name": "SHUTTLE",
+			"pos": [
+				85.0,
+				0.1,
+				-40.0
+			],
+			"level": 0,
+			"radius": 10.0
+		}
+	],
+	"cutscenes": [
+		{
+			"id": "2057",
+			"name": "INTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						0.0,
+						0.0,
+						0.0
+					],
+					"zoom": 142.79999999999998,
+					"yaw": 20.0,
+					"pitch": 62.0,
+					"move": 2.0,
+					"hold": 5.2,
+					"text": "SISTER: Launch complex seven. Militia walker on patrol, air patrol above.",
+					"follow": "",
+					"audio": "res://missions/audio/ch19_the_codex/intro_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				},
+				{
+					"pos": [
+						85.0,
+						0.1,
+						-60.0
+					],
+					"zoom": 50.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 10.0,
+					"text": "HIGH PRIEST: Look at it. Ninety-five years ago they hid the Codex on the Moon so that no one on Earth could reach it.",
+					"follow": "",
+					"audio": "res://missions/audio/ch19_the_codex/intro_02.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				}
+			]
+		},
+		{
+			"id": "205D",
+			"name": "OUTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						85.0,
+						0.1,
+						-40.0
+					],
+					"zoom": 40.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 4.4,
+					"text": "HIGH PRIEST: Tonight, children, we are no longer on Earth.",
+					"follow": "",
+					"audio": "res://missions/audio/ch19_the_codex/outro_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				}
+			]
+		}
+	],
+	"objectives": [
+		{
+			"id": "2059",
+			"text": "CUT THE MILITIA BARRACKS' SUPPLY",
+			"mode": "all",
+			"when": [
+				{
+					"if": "hq_down",
+					"not": false,
+					"faction": "militia",
+					"what": "supply_cut"
+				}
+			]
+		},
+		{
+			"id": "205A",
+			"text": "SILENCE THE LAUNCH GUNS",
+			"mode": "all",
+			"when": [
+				{
+					"if": "destroyed",
+					"not": false,
+					"object": "204B"
+				},
+				{
+					"if": "destroyed",
+					"not": false,
+					"object": "204C"
+				}
+			]
+		},
+		{
+			"id": "205B",
+			"text": "TAKE THE LAUNCH CODES",
+			"mode": "all",
+			"when": [
+				{
+					"if": "taken",
+					"not": false,
+					"item": "204D"
+				}
+			]
+		},
+		{
+			"id": "205C",
+			"text": "ALL AGENTS TO THE SHUTTLE",
+			"mode": "all",
+			"when": [
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "all_agents",
+					"zone": "2056"
+				}
+			]
+		}
+	],
+	"fail": [
+		{
+			"if": "agents_dead",
+			"not": false
+		}
+	],
+	"rules": [
+		{
+			"id": "2058",
+			"name": "INTRO",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "start",
+					"not": false
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "2057"
+				}
+			]
+		},
+		{
+			"id": "205E",
+			"name": "VICTORY",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "205C"
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "205D"
+				},
+				{
+					"do": "win",
+					"text": "MISSION COMPLETE"
+				}
+			]
+		}
+	],
+	"brief": {
+		"codename": "RITE OF ASCENSION",
+		"sender": "THE HIGH PRIEST",
+		"location": "BAIKONUR · LAUNCH COMPLEX 7",
+		"time": "23:00 LOCAL",
+		"threat": "auto",
+		"music": "",
+		"music_volume": 0.0,
+		"voice": "res://missions/audio/ch19_the_codex/briefing.mp3",
+		"voice_volume": 0.0,
+		"show": {
+			"objectives": true,
+			"defeat": true,
+			"enemies": true,
+			"squad": true,
+			"map": true,
+			"targets": true
+		},
+		"pages": [],
+		"dossiers": [],
+		"markers": [],
+		"map": {
+			"auto": true,
+			"center": [
+				0.0,
+				0.0
+			],
+			"size": 240.0
+		},
+		"armoury": {
+			"choose": true,
+			"weapons": [],
+			"max": 4
+		}
+	},
+	"reward": {
+		"credits": -1,
+		"replay_percent": 25,
+		"weapons": [],
+		"penalties": {
+			"civilian_killed": 250,
+			"civilian_hurt": 50,
+			"building": 600,
+			"property": 100
+		}
+	},
+	"editor": {
+		"camera": {
+			"pivot": [
+				-160.0,
+				0.0,
+				68.0
+			],
+			"yaw": 0.0,
+			"pitch": 55.0,
+			"distance": 170.0
+		}
+	}
+}

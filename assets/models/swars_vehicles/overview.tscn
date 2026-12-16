@@ -1,0 +1,492 @@
+[gd_scene load_steps=42 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/00_civil_car_black.glb" id="1_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/01_delorean_grey.glb" id="2_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/02_hoverbike_brown.glb" id="3_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/03_zealot_transport_red.glb" id="4_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/04_iml_train_engine.glb" id="5_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/05_iml_train_carriage.glb" id="6_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/06_hover_apc_small.glb" id="7_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/07_hover_apc_large.glb" id="8_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/08_police_car.glb" id="9_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/09_police_van.glb" id="10_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/10_utility_small_yellow.glb" id="11_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/11_truck_bullfrog.glb" id="12_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/12_fire_truck.glb" id="13_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/13_ambulance.glb" id="14_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/14_taxi_yellow.glb" id="15_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/15_merchant_boat.glb" id="16_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/16_rocket_boat.glb" id="17_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/17_yacht_white.glb" id="18_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/18_missile_tank.glb" id="19_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/19_missile_tank_turret.glb" id="20_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/20_rocket_small.glb" id="21_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/21_civil_car_red.glb" id="22_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/22_delorean_yellow.glb" id="23_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/23_space_shuttle.glb" id="24_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/24_taxi_red.glb" id="25_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/25_missile_large.glb" id="26_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/26_mecha_torso.glb" id="27_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/27_mecha_turret.glb" id="28_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/28_hoverbike_brown_accel.glb" id="29_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/29_claw_mech_legs.glb" id="30_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/30_claw_mech_body.glb" id="31_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/31_truck_manga.glb" id="32_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/32_mecha_leg_rear_right.glb" id="33_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/33_mecha_leg_rear_left.glb" id="34_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/34_mecha_leg_front_right.glb" id="35_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/35_mecha_leg_front_left.glb" id="36_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/36_mecha_arm_left.glb" id="37_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/37_mecha_arm_right.glb" id="38_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/38_mecha_cannon_a.glb" id="39_m"]
+[ext_resource type="PackedScene" path="res://assets/models/swars_vehicles/39_mecha_cannon_b.glb" id="40_m"]
+
+[sub_resource type="CapsuleMesh" id="human"]
+radius = 0.3
+height = 1.8
+
+[node name="SwarsVehicles" type="Node3D"]
+
+[node name="Human_1_8m" type="MeshInstance3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -2, 0.9, 0)
+mesh = SubResource("human")
+
+[node name="00_civil_car_black" parent="." instance=ExtResource("1_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.014, -0.000, 2.331)
+
+[node name="Label_00" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.056, 1.631, 1.990)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "00 civil_car_black\n3.98 x 2.11 x 0.83 m"
+
+[node name="01_delorean_grey" parent="." instance=ExtResource("2_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.500, -0.000, 3.049)
+
+[node name="Label_01" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.616, 2.230, 2.388)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "01 delorean_grey\n4.78 x 3.01 x 1.43 m"
+
+[node name="02_hoverbike_brown" parent="." instance=ExtResource("3_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.937, -0.000, 2.570)
+
+[node name="Label_02" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.958, 2.476, 2.253)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "02 hoverbike_brown\n4.51 x 1.68 x 1.68 m"
+
+[node name="03_zealot_transport_red" parent="." instance=ExtResource("4_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.472, -0.000, 3.528)
+
+[node name="Label_03" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 17.486, 4.863, 3.067)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "03 zealot_transport_red\n6.13 x 3.38 x 4.06 m"
+
+[node name="04_iml_train_engine" parent="." instance=ExtResource("5_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.472, -0.000, 1.690)
+
+[node name="Label_04" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 23.489, 3.561, 2.078)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "04 iml_train_engine\n4.16 x 2.63 x 2.76 m"
+
+[node name="05_iml_train_carriage" parent="." instance=ExtResource("6_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.099, -0.000, 2.085)
+
+[node name="Label_05" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.116, 3.561, 2.078)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "05 iml_train_carriage\n4.16 x 2.63 x 2.76 m"
+
+[node name="06_hover_apc_small" parent="." instance=ExtResource("7_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.719, -0.000, 1.944)
+
+[node name="Label_06" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.789, 1.899, 2.031)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "06 hover_apc_small\n4.06 x 2.72 x 1.10 m"
+
+[node name="07_hover_apc_large" parent="." instance=ExtResource("8_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.092, -0.000, 3.634)
+
+[node name="Label_07" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 41.095, 2.849, 3.067)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "07 hover_apc_large\n6.13 x 3.89 x 2.05 m"
+
+[node name="08_police_car" parent="." instance=ExtResource("9_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.063, -0.000, 14.599)
+
+[node name="Label_08" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.109, 1.701, 14.434)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "08 police_car\n4.60 x 2.22 x 0.90 m"
+
+[node name="09_police_van" parent="." instance=ExtResource("10_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.936, -0.000, 14.380)
+
+[node name="Label_09" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.965, 3.370, 14.536)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "09 police_van\n4.80 x 3.49 x 2.57 m"
+
+[node name="10_utility_small_yellow" parent="." instance=ExtResource("11_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.387, -0.000, 13.352)
+
+[node name="Label_10" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 12.581, 2.251, 13.254)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "10 utility_small_yellow\n2.24 x 1.74 x 1.45 m"
+
+[node name="11_truck_bullfrog" parent="." instance=ExtResource("12_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.105, -0.000, 14.204)
+
+[node name="Label_11" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.154, 3.159, 14.289)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "11 truck_bullfrog\n4.31 x 3.41 x 2.36 m"
+
+[node name="12_fire_truck" parent="." instance=ExtResource("13_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.112, -0.000, 15.634)
+
+[node name="Label_12" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 24.210, 2.814, 15.296)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "12 fire_truck\n6.32 x 2.70 x 2.01 m"
+
+[node name="13_ambulance" parent="." instance=ExtResource("14_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.766, -0.000, 14.219)
+
+[node name="Label_13" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.843, 1.814, 14.212)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "13 ambulance\n4.16 x 2.56 x 1.01 m"
+
+[node name="14_taxi_yellow" parent="." instance=ExtResource("15_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.681, -0.000, 15.155)
+
+[node name="Label_14" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 35.755, 2.131, 14.824)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "14 taxi_yellow\n5.38 x 3.26 x 1.33 m"
+
+[node name="15_merchant_boat" parent="." instance=ExtResource("16_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.048, -0.000, 27.268)
+
+[node name="Label_15" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.119, 5.159, 24.584)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "15 merchant_boat\n24.90 x 3.46 x 4.36 m"
+
+[node name="16_rocket_boat" parent="." instance=ExtResource("17_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.099, -0.000, 58.169)
+
+[node name="Label_16" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 2.151, 5.694, 56.750)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "16 rocket_boat\n27.43 x 4.30 x 4.89 m"
+
+[node name="17_yacht_white" parent="." instance=ExtResource("18_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.479, -0.000, 56.972)
+
+[node name="Label_17" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.482, 5.807, 53.578)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "17 yacht_white\n21.09 x 8.36 x 5.01 m"
+
+[node name="18_missile_tank" parent="." instance=ExtResource("19_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.162, -0.000, 47.507)
+
+[node name="Label_18" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 21.172, 2.751, 46.901)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "18 missile_tank\n7.73 x 5.02 x 1.95 m"
+
+[node name="19_missile_tank_turret" parent="." instance=ExtResource("20_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.014, -0.000, 44.781)
+
+[node name="Label_19" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 29.887, 2.758, 44.968)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "19 missile_tank_turret\n3.87 x 6.41 x 1.96 m"
+
+[node name="20_rocket_small" parent="." instance=ExtResource("21_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.239, -0.000, 43.824)
+
+[node name="Label_20" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 36.264, 1.075, 43.848)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "20 rocket_small\n1.63 x 0.34 x 0.28 m"
+
+[node name="21_civil_car_red" parent="." instance=ExtResource("22_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.513, -0.000, 45.500)
+
+[node name="Label_21" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 40.570, 1.666, 45.084)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "21 civil_car_red\n4.10 x 2.27 x 0.87 m"
+
+[node name="22_delorean_yellow" parent="." instance=ExtResource("23_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.091, -0.000, 46.084)
+
+[node name="Label_22" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 46.208, 2.230, 45.422)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "22 delorean_yellow\n4.78 x 3.01 x 1.43 m"
+
+[node name="23_space_shuttle" parent="." instance=ExtResource("24_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.901, -0.000, 55.281)
+
+[node name="Label_23" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 55.908, 11.835, 52.535)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "23 space_shuttle\n19.00 x 10.39 x 11.04 m"
+
+[node name="24_taxi_red" parent="." instance=ExtResource("25_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.556, -0.000, 79.486)
+
+[node name="Label_24" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.631, 2.131, 79.155)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "24 taxi_red\n5.38 x 3.26 x 1.33 m"
+
+[node name="25_missile_large" parent="." instance=ExtResource("26_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.515, -0.000, 78.754)
+
+[node name="Label_25" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 6.737, 1.399, 78.680)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "25 missile_large\n4.43 x 0.95 x 0.60 m"
+
+[node name="26_mecha_torso" parent="." instance=ExtResource("27_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.367, 1.810, 77.782)
+
+[node name="Label_26" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 11.364, 4.370, 78.458)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "26 mecha_torso\n3.99 x 2.30 x 3.57 m"
+
+[node name="27_mecha_turret" parent="." instance=ExtResource("28_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.128, 0.310, 77.078)
+
+[node name="Label_27" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 16.128, 1.723, 77.081)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "27 mecha_turret\n1.23 x 1.23 x 0.92 m"
+
+[node name="28_hoverbike_brown_accel" parent="." instance=ExtResource("29_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.557, -0.000, 79.035)
+
+[node name="Label_28" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 20.578, 2.476, 78.719)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "28 hoverbike_brown_accel\n4.51 x 1.68 x 1.68 m"
+
+[node name="29_claw_mech_legs" parent="." instance=ExtResource("30_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.303, -0.000, 78.352)
+
+[node name="Label_29" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.304, 2.694, 78.353)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "29 claw_mech_legs\n3.77 x 3.77 x 1.89 m"
+
+[node name="30_claw_mech_body" parent="." instance=ExtResource("31_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.487, -0.113, 80.585)
+
+[node name="Label_30" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 34.483, 3.293, 79.856)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "30 claw_mech_body\n6.78 x 6.58 x 2.49 m"
+
+[node name="31_truck_manga" parent="." instance=ExtResource("32_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.431, -0.000, 78.535)
+
+[node name="Label_31" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 42.480, 3.159, 78.620)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "31 truck_manga\n4.31 x 3.41 x 2.36 m"
+
+[node name="32_mecha_leg_rear_right" parent="." instance=ExtResource("33_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.775, 0.951, 90.022)
+
+[node name="Label_32" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.686, 2.694, 89.933)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "32 mecha_leg_rear_right\n1.37 x 1.37 x 1.89 m"
+
+[node name="33_mecha_leg_rear_left" parent="." instance=ExtResource("34_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 4.972, 0.951, 90.022)
+
+[node name="Label_33" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 5.056, 2.694, 89.933)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "33 mecha_leg_rear_left\n1.37 x 1.37 x 1.89 m"
+
+[node name="34_mecha_leg_front_right" parent="." instance=ExtResource("35_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.514, 0.951, 89.846)
+
+[node name="Label_34" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 9.426, 2.694, 89.933)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "34 mecha_leg_front_right\n1.37 x 1.37 x 1.89 m"
+
+[node name="35_mecha_leg_front_left" parent="." instance=ExtResource("36_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.711, 0.951, 89.846)
+
+[node name="Label_35" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 13.799, 2.694, 89.933)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "35 mecha_leg_front_left\n1.37 x 1.37 x 1.89 m"
+
+[node name="36_mecha_arm_left" parent="." instance=ExtResource("37_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.239, 1.585, 89.775)
+
+[node name="Label_36" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 18.154, 4.652, 89.778)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "36 mecha_arm_left\n1.06 x 1.34 x 3.85 m"
+
+[node name="37_mecha_arm_right" parent="." instance=ExtResource("38_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.415, 1.585, 89.775)
+
+[node name="Label_37" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 22.492, 4.652, 89.778)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "37 mecha_arm_right\n1.06 x 1.34 x 3.85 m"
+
+[node name="38_mecha_cannon_a" parent="." instance=ExtResource("39_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.492, 0.838, 92.141)
+
+[node name="Label_38" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 26.489, 2.349, 91.659)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "38 mecha_cannon_a\n4.82 x 0.66 x 1.55 m"
+
+[node name="39_mecha_cannon_b" parent="." instance=ExtResource("40_m")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.147, 0.838, 92.141)
+
+[node name="Label_39" type="Label3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 30.144, 2.349, 91.659)
+billboard = 1
+pixel_size = 0.008
+font_size = 48
+outline_size = 12
+text = "39 mecha_cannon_b\n4.82 x 0.66 x 1.55 m"

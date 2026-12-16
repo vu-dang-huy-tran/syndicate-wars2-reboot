@@ -1,0 +1,329 @@
+{
+ "tool": "tools/swars_round_vehicles.py + tools/blender/round_vehicle.py",
+ "params": {
+  "width_m": 0.12,
+  "segments": 2,
+  "angle_deg": 35.0,
+  "profile": 0.5,
+  "blade_deg": 130.0,
+  "frac": 0.3,
+  "keep_box": true,
+  "min_extent_m": 0.03
+ },
+ "note": "Fase am UNSKALIERTEN Modell; vehicle_builder skaliert Original und _round mit demselben Faktor (Config.CAR_SCALE). Huellbox = Original.",
+ "skipped": {
+  "02": "Schwebebike: Rundung schmolz den Keil (-8..12 % Laenge), Schwebefelder lagen frei - bleibt original",
+  "03": "Zelot-Transporter: nur Deko-Flugverkehr - bleibt original",
+  "28": "Schwebebike: wie #02 - bleibt original"
+ },
+ "models": [
+  {
+   "model": 0,
+   "source": "00_civil_car_black.glb",
+   "file": "00_civil_car_black_round.glb",
+   "bytes": 9476,
+   "tris_before": 28,
+   "tris_after": 126,
+   "bevel_edges": 15,
+   "new_faces": 41,
+   "uv_fixed": 41,
+   "sharp_left": 3,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0445,
+    1.0,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 1,
+   "source": "01_delorean_grey.glb",
+   "file": "01_delorean_grey_round.glb",
+   "bytes": 29980,
+   "tris_before": 92,
+   "tris_after": 508,
+   "bevel_edges": 57,
+   "new_faces": 200,
+   "uv_fixed": 200,
+   "sharp_left": 5,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0,
+    1.0024,
+    1.0243
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 8,
+   "source": "08_police_car.glb",
+   "file": "08_police_car_round.glb",
+   "bytes": 25472,
+   "tris_before": 96,
+   "tris_after": 404,
+   "bevel_edges": 44,
+   "new_faces": 130,
+   "uv_fixed": 130,
+   "sharp_left": 6,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0003,
+    1.0,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 9,
+   "source": "09_police_van.glb",
+   "file": "09_police_van_round.glb",
+   "bytes": 33032,
+   "tris_before": 106,
+   "tris_after": 650,
+   "bevel_edges": 74,
+   "new_faces": 272,
+   "uv_fixed": 272,
+   "sharp_left": 12,
+   "skipped_nonmanifold": 8,
+   "stretch": [
+    1.0058,
+    1.0085,
+    1.003
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 10,
+   "source": "10_utility_small_yellow.glb",
+   "file": "10_utility_small_yellow_round.glb",
+   "bytes": 18356,
+   "tris_before": 48,
+   "tris_after": 336,
+   "bevel_edges": 38,
+   "new_faces": 144,
+   "uv_fixed": 144,
+   "sharp_left": 0,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0,
+    0.9959,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 11,
+   "source": "11_truck_bullfrog.glb",
+   "file": "11_truck_bullfrog_round.glb",
+   "bytes": 27080,
+   "tris_before": 84,
+   "tris_after": 492,
+   "bevel_edges": 56,
+   "new_faces": 204,
+   "uv_fixed": 204,
+   "sharp_left": 8,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0085,
+    1.0,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 12,
+   "source": "12_fire_truck.glb",
+   "file": "12_fire_truck_round.glb",
+   "bytes": 22912,
+   "tris_before": 120,
+   "tris_after": 352,
+   "bevel_edges": 32,
+   "new_faces": 112,
+   "uv_fixed": 112,
+   "sharp_left": 16,
+   "skipped_nonmanifold": 16,
+   "stretch": [
+    1.0,
+    1.0,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_unlit",
+    "swv_cutout"
+   ]
+  },
+  {
+   "model": 13,
+   "source": "13_ambulance.glb",
+   "file": "13_ambulance_round.glb",
+   "bytes": 26812,
+   "tris_before": 92,
+   "tris_after": 446,
+   "bevel_edges": 48,
+   "new_faces": 151,
+   "uv_fixed": 151,
+   "sharp_left": 11,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0011,
+    0.9914,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 14,
+   "source": "14_taxi_yellow.glb",
+   "file": "14_taxi_yellow_round.glb",
+   "bytes": 30240,
+   "tris_before": 88,
+   "tris_after": 568,
+   "bevel_edges": 64,
+   "new_faces": 229,
+   "uv_fixed": 229,
+   "sharp_left": 6,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0172,
+    1.0202,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 21,
+   "source": "21_civil_car_red.glb",
+   "file": "21_civil_car_red_round.glb",
+   "bytes": 9248,
+   "tris_before": 28,
+   "tris_after": 122,
+   "bevel_edges": 14,
+   "new_faces": 39,
+   "uv_fixed": 39,
+   "sharp_left": 4,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0359,
+    1.0,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 22,
+   "source": "22_delorean_yellow.glb",
+   "file": "22_delorean_yellow_round.glb",
+   "bytes": 29884,
+   "tris_before": 92,
+   "tris_after": 508,
+   "bevel_edges": 57,
+   "new_faces": 200,
+   "uv_fixed": 200,
+   "sharp_left": 5,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0,
+    1.0024,
+    1.0243
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 24,
+   "source": "24_taxi_red.glb",
+   "file": "24_taxi_red_round.glb",
+   "bytes": 30580,
+   "tris_before": 88,
+   "tris_after": 568,
+   "bevel_edges": 64,
+   "new_faces": 229,
+   "uv_fixed": 229,
+   "sharp_left": 6,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0172,
+    1.0202,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  },
+  {
+   "model": 31,
+   "source": "31_truck_manga.glb",
+   "file": "31_truck_manga_round.glb",
+   "bytes": 27044,
+   "tris_before": 84,
+   "tris_after": 492,
+   "bevel_edges": 56,
+   "new_faces": 204,
+   "uv_fixed": 204,
+   "sharp_left": 8,
+   "skipped_nonmanifold": 0,
+   "stretch": [
+    1.0085,
+    1.0,
+    1.0
+   ],
+   "box_error_m": 0.0,
+   "materials": [
+    "swv_body",
+    "swv_shiny",
+    "swv_unlit"
+   ]
+  }
+ ]
+}

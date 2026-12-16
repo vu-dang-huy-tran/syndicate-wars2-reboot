@@ -1,0 +1,138 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="SyndicateWars2"
+run/main_scene="res://node_3d.tscn"
+config/features=PackedStringArray("4.8", "Forward Plus")
+boot_splash/bg_color=Color(0, 0, 0, 1)
+boot_splash/stretch_mode=0
+boot_splash/image="res://assets/ui/boot_splash.png"
+config/icon="res://assets/ui/syndicate_icon.png"
+config/windows_native_icon="res://assets/ui/syndicate.ico"
+
+[debug]
+
+file_logging/max_log_files=40
+
+[display]
+
+window/size/enable_toggle_fullscreen_shortcut=false
+window/size/window_width_override=1920
+window/size/window_height_override=1080
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+
+[editor_plugins]
+
+enabled=PackedStringArray("res://addons/sw2_ffmpeg_export/plugin.cfg", "res://addons/pack_runtime/plugin.cfg")
+
+[physics]
+
+common/max_physics_steps_per_frame=3
+3d/physics_engine="Jolt Physics"
+jolt_physics_3d/simulation/speculative_contact_distance=0.12
+
+[rendering]
+
+rendering_device/d3d12/max_resource_descriptors=262144
+rendering_device/d3d12/max_sampler_descriptors=2048
+limits/global_shader_variables/buffer_size=131072
+limits/cluster_builder/max_clustered_elements=2048
+rendering_device/d3d12/max_resource_descriptors_per_frame=262144
+rendering_device/d3d12/max_sampler_descriptors_per_frame=2048
+
+[shader_globals]
+
+sw2_decay={
+"type": "float",
+"value": 1.0
+}
+sw2_gloss={
+"type": "float",
+"value": 1.0
+}
+sw2_gloss_tune={
+"type": "vec4",
+"value": Vector4(1.1, 0.7, 1, 0.9)
+}
+sw2_wet={
+"type": "vec4",
+"value": Vector4(0, 0, 1, 1)
+}
+sw2_wet_tune={
+"type": "vec4",
+"value": Vector4(1, 1, 1, 0.5)
+}
+sw2_wet_far={
+"type": "float",
+"value": 1.0
+}
+sw2_grunge={
+"type": "sampler2D",
+"value": "res://assets/grunge.res"
+}
+sw2_district_a={
+"type": "sampler2D",
+"value": "res://assets/district_default.res"
+}
+sw2_district_b={
+"type": "sampler2D",
+"value": "res://assets/district_default.res"
+}
+sw2_district_c={
+"type": "sampler2D",
+"value": "res://assets/district_style_default.res"
+}
+sw2_district_grid={
+"type": "vec4",
+"value": Vector4(0, 0, 1, 1)
+}
+sw2_cut_eye={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut0_c={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut1_c={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut2_c={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut3_c={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut0_h={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut1_h={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut2_h={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_cut3_h={
+"type": "vec4",
+"value": Vector4(0, 0, 0, 0)
+}
+sw2_ug_focus={
+"type": "float",
+"value": 0.0
+}

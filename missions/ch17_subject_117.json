@@ -1,0 +1,6118 @@
+{
+	"format": "sw2-mission",
+	"version": 2,
+	"title": "SUBJECT 117",
+	"briefing": "Both cures come from one woman – the only mind that ever refused every voice. Subject 117. EuroCorp is moving her across Hong Kong tonight under guard. Free her. She is not a weapon, whatever EuroCorp thinks. She is a sign.",
+	"player_faction": "church",
+	"campaign": "church",
+	"campaign_order": 17,
+	"world_city": "hong_kong",
+	"city": {
+		"blocks": {},
+		"props": [
+			{
+				"id": "20F8",
+				"kind": "planter",
+				"pos": [
+					-60.0,
+					0.0,
+					12.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20F9",
+				"kind": "planter",
+				"pos": [
+					-40.0,
+					0.0,
+					12.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20FA",
+				"kind": "planter",
+				"pos": [
+					-50.0,
+					0.0,
+					20.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20FB",
+				"kind": "crate",
+				"pos": [
+					-24.0,
+					0.0,
+					-100.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20FC",
+				"kind": "crate",
+				"pos": [
+					-24.0,
+					0.0,
+					-96.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20FD",
+				"kind": "bag",
+				"pos": [
+					-16.0,
+					0.0,
+					-92.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20FE",
+				"kind": "crate",
+				"pos": [
+					-16.0,
+					0.0,
+					-80.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20FF",
+				"kind": "bag",
+				"pos": [
+					-24.0,
+					0.0,
+					-70.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2100",
+				"kind": "crate",
+				"pos": [
+					-24.0,
+					0.0,
+					-40.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2101",
+				"kind": "bag",
+				"pos": [
+					-16.0,
+					0.0,
+					-30.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2102",
+				"kind": "crate",
+				"pos": [
+					-16.0,
+					0.0,
+					-20.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2103",
+				"kind": "crate",
+				"pos": [
+					-24.0,
+					0.0,
+					40.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2104",
+				"kind": "bag",
+				"pos": [
+					-16.0,
+					0.0,
+					46.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2105",
+				"kind": "vending",
+				"pos": [
+					-86.0,
+					0.0,
+					-50.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2106",
+				"kind": "vending",
+				"pos": [
+					52.0,
+					0.0,
+					-50.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2107",
+				"kind": "vending",
+				"pos": [
+					52.0,
+					0.0,
+					80.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2108",
+				"kind": "vending",
+				"pos": [
+					122.0,
+					0.0,
+					20.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "2109",
+				"kind": "steam_vent",
+				"pos": [
+					-80.0,
+					0.0,
+					-90.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "210A",
+				"kind": "steam_vent",
+				"pos": [
+					-80.0,
+					0.0,
+					40.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "210B",
+				"kind": "steam_vent",
+				"pos": [
+					60.0,
+					0.0,
+					-10.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "210C",
+				"kind": "steam_vent",
+				"pos": [
+					130.0,
+					0.0,
+					100.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "210D",
+				"kind": "bin",
+				"pos": [
+					-122.0,
+					0.0,
+					-80.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "210E",
+				"kind": "bag",
+				"pos": [
+					-121.0,
+					0.0,
+					-79.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "210F",
+				"kind": "ad_column",
+				"pos": [
+					52.0,
+					0.0,
+					20.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			}
+		],
+		"removed": [],
+		"objects": [
+			{
+				"id": "20EE",
+				"asset": "swo_0032",
+				"pos": [
+					60.0,
+					7.5,
+					-100.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20EF",
+				"asset": "swo_0052",
+				"pos": [
+					60.0,
+					7.5,
+					-40.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F0",
+				"asset": "swo_0032",
+				"pos": [
+					60.0,
+					7.5,
+					40.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F1",
+				"asset": "swo_0025",
+				"pos": [
+					60.0,
+					7.5,
+					100.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F2",
+				"asset": "swo_0052",
+				"pos": [
+					60.0,
+					7.5,
+					155.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F3",
+				"asset": "swo_0124",
+				"pos": [
+					-20.0,
+					0.0,
+					-112.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F4",
+				"asset": "swo_0201",
+				"pos": [
+					-20.0,
+					0.0,
+					52.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F5",
+				"asset": "swo_0053",
+				"pos": [
+					-45.0,
+					12.0,
+					-152.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F6",
+				"asset": "swo_0743",
+				"pos": [
+					-58.0,
+					0.0,
+					16.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20F7",
+				"asset": "swo_0744",
+				"pos": [
+					-42.0,
+					0.0,
+					16.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			}
+		],
+		"streets": {},
+		"terrain": {},
+		"surface": {
+			"cell": 2.0,
+			"size": 402,
+			"encoding": "u8-deflate-b64",
+			"data": "eNrt0UERAAAIw7Dh3zTfSYC7REKbAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAABw3xQ1HMERR3DEEQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAACAfxbAmQBJ"
+		},
+		"base": "freeform",
+		"layout": {
+			"v": 1,
+			"map": {
+				"size": 340.0,
+				"ground": "concrete"
+			},
+			"nodes": [
+				{
+					"id": "2001",
+					"p": [
+						-170.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2002",
+					"p": [
+						-130.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2003",
+					"p": [
+						-80.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2004",
+					"p": [
+						-20.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2005",
+					"p": [
+						60.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2006",
+					"p": [
+						130.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2007",
+					"p": [
+						170.0,
+						-130.0
+					]
+				},
+				{
+					"id": "2008",
+					"p": [
+						-130.0,
+						-60.0
+					]
+				},
+				{
+					"id": "2009",
+					"p": [
+						-80.0,
+						-60.0
+					]
+				},
+				{
+					"id": "200A",
+					"p": [
+						-20.0,
+						-60.0
+					]
+				},
+				{
+					"id": "200B",
+					"p": [
+						60.0,
+						-60.0
+					]
+				},
+				{
+					"id": "200C",
+					"p": [
+						130.0,
+						-60.0
+					]
+				},
+				{
+					"id": "200D",
+					"p": [
+						-130.0,
+						10.0
+					]
+				},
+				{
+					"id": "200E",
+					"p": [
+						-80.0,
+						10.0
+					]
+				},
+				{
+					"id": "200F",
+					"p": [
+						-20.0,
+						10.0
+					]
+				},
+				{
+					"id": "2010",
+					"p": [
+						60.0,
+						10.0
+					]
+				},
+				{
+					"id": "2011",
+					"p": [
+						130.0,
+						10.0
+					]
+				},
+				{
+					"id": "2012",
+					"p": [
+						170.0,
+						10.0
+					]
+				},
+				{
+					"id": "2013",
+					"p": [
+						-130.0,
+						70.0
+					]
+				},
+				{
+					"id": "2014",
+					"p": [
+						-80.0,
+						70.0
+					]
+				},
+				{
+					"id": "2015",
+					"p": [
+						-20.0,
+						70.0
+					]
+				},
+				{
+					"id": "2016",
+					"p": [
+						60.0,
+						70.0
+					]
+				},
+				{
+					"id": "2017",
+					"p": [
+						130.0,
+						70.0
+					]
+				},
+				{
+					"id": "2018",
+					"p": [
+						-170.0,
+						140.0
+					]
+				},
+				{
+					"id": "2019",
+					"p": [
+						-130.0,
+						140.0
+					]
+				},
+				{
+					"id": "201A",
+					"p": [
+						-80.0,
+						140.0
+					]
+				},
+				{
+					"id": "201B",
+					"p": [
+						60.0,
+						140.0
+					]
+				},
+				{
+					"id": "201C",
+					"p": [
+						130.0,
+						140.0
+					]
+				},
+				{
+					"id": "201D",
+					"p": [
+						170.0,
+						140.0
+					]
+				},
+				{
+					"id": "201E",
+					"p": [
+						60.0,
+						-170.0
+					]
+				},
+				{
+					"id": "201F",
+					"p": [
+						60.0,
+						170.0
+					]
+				},
+				{
+					"id": "2020",
+					"p": [
+						-80.0,
+						-170.0
+					]
+				},
+				{
+					"id": "2021",
+					"p": [
+						130.0,
+						-170.0
+					]
+				}
+			],
+			"roads": [
+				{
+					"id": "2022",
+					"a": "2001",
+					"b": "2002",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2000
+				},
+				{
+					"id": "2023",
+					"a": "2002",
+					"b": "2003",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2001
+				},
+				{
+					"id": "2024",
+					"a": "2003",
+					"b": "2004",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2002
+				},
+				{
+					"id": "2025",
+					"a": "2004",
+					"b": "2005",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2003
+				},
+				{
+					"id": "2026",
+					"a": "2005",
+					"b": "2006",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2004
+				},
+				{
+					"id": "2027",
+					"a": "2006",
+					"b": "2007",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2005
+				},
+				{
+					"id": "2028",
+					"a": "2018",
+					"b": "2019",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2006
+				},
+				{
+					"id": "2029",
+					"a": "2019",
+					"b": "201A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2007
+				},
+				{
+					"id": "202A",
+					"a": "201A",
+					"b": "201B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2008
+				},
+				{
+					"id": "202B",
+					"a": "201B",
+					"b": "201C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2009
+				},
+				{
+					"id": "202C",
+					"a": "201C",
+					"b": "201D",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2010
+				},
+				{
+					"id": "202D",
+					"a": "2008",
+					"b": "2009",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2011
+				},
+				{
+					"id": "202E",
+					"a": "2009",
+					"b": "200A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2012
+				},
+				{
+					"id": "202F",
+					"a": "200A",
+					"b": "200B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2013
+				},
+				{
+					"id": "2030",
+					"a": "200B",
+					"b": "200C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2014
+				},
+				{
+					"id": "2031",
+					"a": "200D",
+					"b": "200E",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2015
+				},
+				{
+					"id": "2032",
+					"a": "200F",
+					"b": "2010",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2016
+				},
+				{
+					"id": "2033",
+					"a": "2010",
+					"b": "2011",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2017
+				},
+				{
+					"id": "2034",
+					"a": "2011",
+					"b": "2012",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2018
+				},
+				{
+					"id": "2035",
+					"a": "2013",
+					"b": "2014",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2019
+				},
+				{
+					"id": "2036",
+					"a": "2014",
+					"b": "2015",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2020
+				},
+				{
+					"id": "2037",
+					"a": "2015",
+					"b": "2016",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2021
+				},
+				{
+					"id": "2038",
+					"a": "2016",
+					"b": "2017",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2022
+				},
+				{
+					"id": "2039",
+					"a": "201E",
+					"b": "2005",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2023
+				},
+				{
+					"id": "203A",
+					"a": "2005",
+					"b": "200B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2024
+				},
+				{
+					"id": "203B",
+					"a": "200B",
+					"b": "2010",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2025
+				},
+				{
+					"id": "203C",
+					"a": "2010",
+					"b": "2016",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2026
+				},
+				{
+					"id": "203D",
+					"a": "2016",
+					"b": "201B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2027
+				},
+				{
+					"id": "203E",
+					"a": "201B",
+					"b": "201F",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2028
+				},
+				{
+					"id": "203F",
+					"a": "2004",
+					"b": "200A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 8.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.0,
+						5.0
+					],
+					"lamps": 18.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2029
+				},
+				{
+					"id": "2040",
+					"a": "200A",
+					"b": "200F",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 8.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.0,
+						5.0
+					],
+					"lamps": 18.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2030
+				},
+				{
+					"id": "2041",
+					"a": "2015",
+					"b": "200F",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 8.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.0,
+						5.0
+					],
+					"lamps": 18.0,
+					"cross": [
+						0,
+						0
+					],
+					"marks": false,
+					"seed": 2031
+				},
+				{
+					"id": "2042",
+					"a": "2020",
+					"b": "2003",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2032
+				},
+				{
+					"id": "2043",
+					"a": "2003",
+					"b": "2009",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2033
+				},
+				{
+					"id": "2044",
+					"a": "2009",
+					"b": "200E",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2034
+				},
+				{
+					"id": "2045",
+					"a": "200E",
+					"b": "2014",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2035
+				},
+				{
+					"id": "2046",
+					"a": "2014",
+					"b": "201A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2036
+				},
+				{
+					"id": "2047",
+					"a": "2002",
+					"b": "2008",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2037
+				},
+				{
+					"id": "2048",
+					"a": "2008",
+					"b": "200D",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2038
+				},
+				{
+					"id": "2049",
+					"a": "200D",
+					"b": "2013",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2039
+				},
+				{
+					"id": "204A",
+					"a": "2013",
+					"b": "2019",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 7.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						3.5,
+						3.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2040
+				},
+				{
+					"id": "204B",
+					"a": "2021",
+					"b": "2006",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2041
+				},
+				{
+					"id": "204C",
+					"a": "2006",
+					"b": "200C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2042
+				},
+				{
+					"id": "204D",
+					"a": "200C",
+					"b": "2011",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2043
+				},
+				{
+					"id": "204E",
+					"a": "2011",
+					"b": "2017",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2044
+				},
+				{
+					"id": "204F",
+					"a": "2017",
+					"b": "201C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2045
+				}
+			],
+			"houses": [
+				{
+					"id": "2050",
+					"p": [
+						-117.0,
+						-111.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 76695,
+					"anchor": {}
+				},
+				{
+					"id": "2051",
+					"p": [
+						-117.0,
+						-103.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 83182,
+					"anchor": {}
+				},
+				{
+					"id": "2052",
+					"p": [
+						-117.0,
+						-95.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 97687,
+					"anchor": {}
+				},
+				{
+					"id": "2053",
+					"p": [
+						-117.0,
+						-87.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 57254,
+					"anchor": {}
+				},
+				{
+					"id": "2054",
+					"p": [
+						-117.0,
+						-79.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 41812,
+					"anchor": {}
+				},
+				{
+					"id": "2055",
+					"p": [
+						-117.0,
+						-73.0
+					],
+					"yaw": 0.0,
+					"size": [
+						6.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 93874,
+					"anchor": {}
+				},
+				{
+					"id": "2056",
+					"p": [
+						-96.0,
+						-111.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 92794,
+					"anchor": {}
+				},
+				{
+					"id": "2057",
+					"p": [
+						-96.0,
+						-103.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 78583,
+					"anchor": {}
+				},
+				{
+					"id": "2058",
+					"p": [
+						-96.0,
+						-95.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 68100,
+					"anchor": {}
+				},
+				{
+					"id": "2059",
+					"p": [
+						-96.0,
+						-87.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 26492,
+					"anchor": {}
+				},
+				{
+					"id": "205A",
+					"p": [
+						-96.0,
+						-79.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 57057,
+					"anchor": {}
+				},
+				{
+					"id": "205B",
+					"p": [
+						-96.0,
+						-72.5
+					],
+					"yaw": 0.0,
+					"size": [
+						5.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 5031,
+					"anchor": {}
+				},
+				{
+					"id": "205C",
+					"p": [
+						-64.0,
+						-110.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 42048,
+					"anchor": {}
+				},
+				{
+					"id": "205D",
+					"p": [
+						-64.0,
+						-102.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 93008,
+					"anchor": {}
+				},
+				{
+					"id": "205E",
+					"p": [
+						-64.0,
+						-94.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 65890,
+					"anchor": {}
+				},
+				{
+					"id": "205F",
+					"p": [
+						-64.0,
+						-86.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 37359,
+					"anchor": {}
+				},
+				{
+					"id": "2060",
+					"p": [
+						-64.0,
+						-76.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 25472,
+					"anchor": {}
+				},
+				{
+					"id": "2061",
+					"p": [
+						-35.0,
+						-111.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 31217,
+					"anchor": {}
+				},
+				{
+					"id": "2062",
+					"p": [
+						-35.0,
+						-103.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 86031,
+					"anchor": {}
+				},
+				{
+					"id": "2063",
+					"p": [
+						-35.0,
+						-95.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 83160,
+					"anchor": {}
+				},
+				{
+					"id": "2064",
+					"p": [
+						-35.0,
+						-87.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 8811,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2065",
+					"p": [
+						-35.0,
+						-79.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 35472,
+					"anchor": {}
+				},
+				{
+					"id": "2066",
+					"p": [
+						-35.0,
+						-73.0
+					],
+					"yaw": 0.0,
+					"size": [
+						6.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 53253,
+					"anchor": {}
+				},
+				{
+					"id": "2067",
+					"p": [
+						-4.0,
+						-111.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						14.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 40515,
+					"anchor": {}
+				},
+				{
+					"id": "2068",
+					"p": [
+						-4.0,
+						-103.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 68754,
+					"anchor": {}
+				},
+				{
+					"id": "2069",
+					"p": [
+						-4.0,
+						-95.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 44799,
+					"anchor": {}
+				},
+				{
+					"id": "206A",
+					"p": [
+						-4.0,
+						-87.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 46770,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "206B",
+					"p": [
+						-4.0,
+						-79.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 45705,
+					"anchor": {}
+				},
+				{
+					"id": "206C",
+					"p": [
+						-4.0,
+						-72.5
+					],
+					"yaw": 0.0,
+					"size": [
+						5.0,
+						30.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 58512,
+					"anchor": {}
+				},
+				{
+					"id": "206D",
+					"p": [
+						37.0,
+						-108.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						36.0,
+						16.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 22940,
+					"anchor": {}
+				},
+				{
+					"id": "206E",
+					"p": [
+						37.0,
+						-95.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						27.0,
+						16.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 58555,
+					"anchor": {}
+				},
+				{
+					"id": "206F",
+					"p": [
+						37.0,
+						-79.5
+					],
+					"yaw": 0.0,
+					"size": [
+						19.0,
+						45.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 44001,
+					"anchor": {}
+				},
+				{
+					"id": "2070",
+					"p": [
+						84.0,
+						-109.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						27.0,
+						18.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 38181,
+					"anchor": {}
+				},
+				{
+					"id": "2071",
+					"p": [
+						84.0,
+						-95.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						45.0,
+						18.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 54885,
+					"anchor": {}
+				},
+				{
+					"id": "2072",
+					"p": [
+						84.0,
+						-81.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						24.0,
+						18.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 27548,
+					"anchor": {}
+				},
+				{
+					"id": "2073",
+					"p": [
+						84.0,
+						-73.0
+					],
+					"yaw": 0.0,
+					"size": [
+						6.0,
+						36.0,
+						18.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 96971,
+					"anchor": {}
+				},
+				{
+					"id": "2074",
+					"p": [
+						110.0,
+						-104.0
+					],
+					"yaw": 0.0,
+					"size": [
+						22.0,
+						54.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 20012,
+					"anchor": {}
+				},
+				{
+					"id": "2075",
+					"p": [
+						110.0,
+						-84.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						42.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 53788,
+					"anchor": {}
+				},
+				{
+					"id": "2076",
+					"p": [
+						110.0,
+						-72.5
+					],
+					"yaw": 0.0,
+					"size": [
+						5.0,
+						66.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 19556,
+					"anchor": {}
+				},
+				{
+					"id": "2077",
+					"p": [
+						151.0,
+						-103.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						66.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 53655,
+					"anchor": {}
+				},
+				{
+					"id": "2078",
+					"p": [
+						151.0,
+						-83.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						30.0,
+						22.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 12012,
+					"anchor": {}
+				},
+				{
+					"id": "2079",
+					"p": [
+						151.0,
+						-72.5
+					],
+					"yaw": 0.0,
+					"size": [
+						5.0,
+						54.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 64262,
+					"anchor": {}
+				},
+				{
+					"id": "207A",
+					"p": [
+						-117.0,
+						-46.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 59695,
+					"anchor": {}
+				},
+				{
+					"id": "207B",
+					"p": [
+						-117.0,
+						-38.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 95828,
+					"anchor": {}
+				},
+				{
+					"id": "207C",
+					"p": [
+						-117.0,
+						-30.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 65128,
+					"anchor": {}
+				},
+				{
+					"id": "207D",
+					"p": [
+						-117.0,
+						-22.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 94022,
+					"anchor": {}
+				},
+				{
+					"id": "207E",
+					"p": [
+						-117.0,
+						-14.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 86644,
+					"anchor": {}
+				},
+				{
+					"id": "207F",
+					"p": [
+						-117.0,
+						-5.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 47943,
+					"anchor": {}
+				},
+				{
+					"id": "2080",
+					"p": [
+						-96.0,
+						-45.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 94775,
+					"anchor": {}
+				},
+				{
+					"id": "2081",
+					"p": [
+						-96.0,
+						-37.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 56583,
+					"anchor": {}
+				},
+				{
+					"id": "2082",
+					"p": [
+						-96.0,
+						-29.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 68746,
+					"anchor": {}
+				},
+				{
+					"id": "2083",
+					"p": [
+						-96.0,
+						-21.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 11132,
+					"anchor": {}
+				},
+				{
+					"id": "2084",
+					"p": [
+						-96.0,
+						-13.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 40664,
+					"anchor": {}
+				},
+				{
+					"id": "2085",
+					"p": [
+						-96.0,
+						-4.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 50755,
+					"anchor": {}
+				},
+				{
+					"id": "2086",
+					"p": [
+						-64.0,
+						-46.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 63894,
+					"anchor": {}
+				},
+				{
+					"id": "2087",
+					"p": [
+						-64.0,
+						-38.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 67315,
+					"anchor": {}
+				},
+				{
+					"id": "2088",
+					"p": [
+						-64.0,
+						-30.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 79766,
+					"anchor": {}
+				},
+				{
+					"id": "2089",
+					"p": [
+						-64.0,
+						-22.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 47313,
+					"anchor": {}
+				},
+				{
+					"id": "208A",
+					"p": [
+						-64.0,
+						-14.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 20474,
+					"anchor": {}
+				},
+				{
+					"id": "208B",
+					"p": [
+						-64.0,
+						-5.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 13364,
+					"anchor": {}
+				},
+				{
+					"id": "208C",
+					"p": [
+						-35.0,
+						-46.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 5114,
+					"anchor": {}
+				},
+				{
+					"id": "208D",
+					"p": [
+						-35.0,
+						-38.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 8098,
+					"anchor": {}
+				},
+				{
+					"id": "208E",
+					"p": [
+						-35.0,
+						-30.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 12479,
+					"anchor": {}
+				},
+				{
+					"id": "208F",
+					"p": [
+						-35.0,
+						-22.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 55777,
+					"anchor": {}
+				},
+				{
+					"id": "2090",
+					"p": [
+						-35.0,
+						-14.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 21525,
+					"anchor": {}
+				},
+				{
+					"id": "2091",
+					"p": [
+						-35.0,
+						-5.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						30.0,
+						12.0
+					],
+					"type": "armoury",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 5814,
+					"anchor": {}
+				},
+				{
+					"id": "2092",
+					"p": [
+						-4.0,
+						-45.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 50391,
+					"anchor": {}
+				},
+				{
+					"id": "2093",
+					"p": [
+						-4.0,
+						-37.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 31977,
+					"anchor": {}
+				},
+				{
+					"id": "2094",
+					"p": [
+						-4.0,
+						-29.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 34522,
+					"anchor": {}
+				},
+				{
+					"id": "2095",
+					"p": [
+						-4.0,
+						-21.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 96263,
+					"anchor": {}
+				},
+				{
+					"id": "2096",
+					"p": [
+						-4.0,
+						-13.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 92233,
+					"anchor": {}
+				},
+				{
+					"id": "2097",
+					"p": [
+						-4.0,
+						-4.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						21.0,
+						14.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 41452,
+					"anchor": {}
+				},
+				{
+					"id": "2098",
+					"p": [
+						37.0,
+						-44.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						27.0,
+						16.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 76757,
+					"anchor": {}
+				},
+				{
+					"id": "2099",
+					"p": [
+						37.0,
+						-30.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						45.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 81472,
+					"anchor": {}
+				},
+				{
+					"id": "209A",
+					"p": [
+						37.0,
+						-16.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						24.0,
+						16.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 61170,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "209B",
+					"p": [
+						37.0,
+						-5.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						36.0,
+						16.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 30354,
+					"anchor": {}
+				},
+				{
+					"id": "209C",
+					"p": [
+						84.0,
+						-42.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						45.0,
+						18.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 33823,
+					"anchor": {}
+				},
+				{
+					"id": "209D",
+					"p": [
+						84.0,
+						-28.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						24.0,
+						18.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 1797,
+					"anchor": {}
+				},
+				{
+					"id": "209E",
+					"p": [
+						84.0,
+						-16.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						36.0,
+						18.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 54243,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "209F",
+					"p": [
+						84.0,
+						-4.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						27.0,
+						18.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 87151,
+					"anchor": {}
+				},
+				{
+					"id": "20A0",
+					"p": [
+						110.0,
+						-41.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						42.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 8155,
+					"anchor": {}
+				},
+				{
+					"id": "20A1",
+					"p": [
+						110.0,
+						-20.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						66.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 33544,
+					"anchor": {}
+				},
+				{
+					"id": "20A2",
+					"p": [
+						110.0,
+						-4.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						20.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 80309,
+					"anchor": {}
+				},
+				{
+					"id": "20A3",
+					"p": [
+						151.0,
+						-42.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						30.0,
+						22.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 78552,
+					"anchor": {}
+				},
+				{
+					"id": "20A4",
+					"p": [
+						151.0,
+						-23.0
+					],
+					"yaw": 0.0,
+					"size": [
+						22.0,
+						54.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 30153,
+					"anchor": {}
+				},
+				{
+					"id": "20A5",
+					"p": [
+						151.0,
+						-6.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						42.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 14343,
+					"anchor": {}
+				},
+				{
+					"id": "20A6",
+					"p": [
+						-117.0,
+						24.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 43146,
+					"anchor": {}
+				},
+				{
+					"id": "20A7",
+					"p": [
+						-117.0,
+						33.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 42046,
+					"anchor": {}
+				},
+				{
+					"id": "20A8",
+					"p": [
+						-117.0,
+						40.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 31370,
+					"anchor": {}
+				},
+				{
+					"id": "20A9",
+					"p": [
+						-117.0,
+						48.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 1660,
+					"anchor": {}
+				},
+				{
+					"id": "20AA",
+					"p": [
+						-117.0,
+						56.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 39252,
+					"anchor": {}
+				},
+				{
+					"id": "20AB",
+					"p": [
+						-96.0,
+						24.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 46772,
+					"anchor": {}
+				},
+				{
+					"id": "20AC",
+					"p": [
+						-96.0,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 89883,
+					"anchor": {}
+				},
+				{
+					"id": "20AD",
+					"p": [
+						-96.0,
+						39.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 12367,
+					"anchor": {}
+				},
+				{
+					"id": "20AE",
+					"p": [
+						-96.0,
+						48.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 86933,
+					"anchor": {}
+				},
+				{
+					"id": "20AF",
+					"p": [
+						-96.0,
+						56.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 52589,
+					"anchor": {}
+				},
+				{
+					"id": "20B0",
+					"p": [
+						-35.0,
+						24.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 74339,
+					"anchor": {}
+				},
+				{
+					"id": "20B1",
+					"p": [
+						-35.0,
+						33.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 80446,
+					"anchor": {}
+				},
+				{
+					"id": "20B2",
+					"p": [
+						-35.0,
+						40.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 71558,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "20B3",
+					"p": [
+						-35.0,
+						48.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 66362,
+					"anchor": {}
+				},
+				{
+					"id": "20B4",
+					"p": [
+						-35.0,
+						56.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 21682,
+					"anchor": {}
+				},
+				{
+					"id": "20B5",
+					"p": [
+						-4.0,
+						24.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 68466,
+					"anchor": {}
+				},
+				{
+					"id": "20B6",
+					"p": [
+						-4.0,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 65611,
+					"anchor": {}
+				},
+				{
+					"id": "20B7",
+					"p": [
+						-4.0,
+						39.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 82845,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "20B8",
+					"p": [
+						-4.0,
+						48.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 44651,
+					"anchor": {}
+				},
+				{
+					"id": "20B9",
+					"p": [
+						-4.0,
+						56.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						21.0,
+						14.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 78333,
+					"anchor": {}
+				},
+				{
+					"id": "20BA",
+					"p": [
+						37.0,
+						28.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						45.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 38208,
+					"anchor": {}
+				},
+				{
+					"id": "20BB",
+					"p": [
+						37.0,
+						41.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						24.0,
+						16.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 78219,
+					"anchor": {}
+				},
+				{
+					"id": "20BC",
+					"p": [
+						37.0,
+						53.5
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						36.0,
+						16.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 34058,
+					"anchor": {}
+				},
+				{
+					"id": "20BD",
+					"p": [
+						84.0,
+						25.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						24.0,
+						18.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 62201,
+					"anchor": {}
+				},
+				{
+					"id": "20BE",
+					"p": [
+						84.0,
+						38.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						36.0,
+						18.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 65178,
+					"anchor": {}
+				},
+				{
+					"id": "20BF",
+					"p": [
+						84.0,
+						52.5
+					],
+					"yaw": 0.0,
+					"size": [
+						15.0,
+						27.0,
+						18.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 51631,
+					"anchor": {}
+				},
+				{
+					"id": "20C0",
+					"p": [
+						110.0,
+						32.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						66.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 89414,
+					"anchor": {}
+				},
+				{
+					"id": "20C1",
+					"p": [
+						110.0,
+						52.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						30.0,
+						20.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 41251,
+					"anchor": {}
+				},
+				{
+					"id": "20C2",
+					"p": [
+						151.0,
+						31.0
+					],
+					"yaw": 0.0,
+					"size": [
+						22.0,
+						54.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 93283,
+					"anchor": {}
+				},
+				{
+					"id": "20C3",
+					"p": [
+						151.0,
+						51.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						42.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 41941,
+					"anchor": {}
+				},
+				{
+					"id": "20C4",
+					"p": [
+						-117.0,
+						84.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 20377,
+					"anchor": {}
+				},
+				{
+					"id": "20C5",
+					"p": [
+						-117.0,
+						91.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 12812,
+					"anchor": {}
+				},
+				{
+					"id": "20C6",
+					"p": [
+						-117.0,
+						99.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 83540,
+					"anchor": {}
+				},
+				{
+					"id": "20C7",
+					"p": [
+						-117.0,
+						108.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 39552,
+					"anchor": {}
+				},
+				{
+					"id": "20C8",
+					"p": [
+						-117.0,
+						115.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 18366,
+					"anchor": {}
+				},
+				{
+					"id": "20C9",
+					"p": [
+						-117.0,
+						121.5
+					],
+					"yaw": 0.0,
+					"size": [
+						5.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 13487,
+					"anchor": {}
+				},
+				{
+					"id": "20CA",
+					"p": [
+						-96.0,
+						83.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 50503,
+					"anchor": {}
+				},
+				{
+					"id": "20CB",
+					"p": [
+						-96.0,
+						91.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 12046,
+					"anchor": {}
+				},
+				{
+					"id": "20CC",
+					"p": [
+						-96.0,
+						100.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 94315,
+					"anchor": {}
+				},
+				{
+					"id": "20CD",
+					"p": [
+						-96.0,
+						107.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 11783,
+					"anchor": {}
+				},
+				{
+					"id": "20CE",
+					"p": [
+						-96.0,
+						117.5
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 83514,
+					"anchor": {}
+				},
+				{
+					"id": "20CF",
+					"p": [
+						-64.0,
+						84.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 52332,
+					"anchor": {}
+				},
+				{
+					"id": "20D0",
+					"p": [
+						-64.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 1927,
+					"anchor": {}
+				},
+				{
+					"id": "20D1",
+					"p": [
+						-64.0,
+						100.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 1528,
+					"anchor": {}
+				},
+				{
+					"id": "20D2",
+					"p": [
+						-64.0,
+						108.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 95701,
+					"anchor": {}
+				},
+				{
+					"id": "20D3",
+					"p": [
+						-64.0,
+						118.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 3464,
+					"anchor": {}
+				},
+				{
+					"id": "20D4",
+					"p": [
+						-35.0,
+						84.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 26976,
+					"anchor": {}
+				},
+				{
+					"id": "20D5",
+					"p": [
+						-35.0,
+						91.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 5387,
+					"anchor": {}
+				},
+				{
+					"id": "20D6",
+					"p": [
+						-35.0,
+						99.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 41748,
+					"anchor": {}
+				},
+				{
+					"id": "20D7",
+					"p": [
+						-35.0,
+						108.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 91192,
+					"anchor": {}
+				},
+				{
+					"id": "20D8",
+					"p": [
+						-35.0,
+						115.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						12.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 56871,
+					"anchor": {}
+				},
+				{
+					"id": "20D9",
+					"p": [
+						-35.0,
+						121.5
+					],
+					"yaw": 0.0,
+					"size": [
+						5.0,
+						18.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 20584,
+					"anchor": {}
+				},
+				{
+					"id": "20DA",
+					"p": [
+						-4.0,
+						83.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						24.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 31924,
+					"anchor": {}
+				},
+				{
+					"id": "20DB",
+					"p": [
+						-4.0,
+						91.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 64786,
+					"anchor": {}
+				},
+				{
+					"id": "20DC",
+					"p": [
+						-4.0,
+						100.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						30.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 70359,
+					"anchor": {}
+				},
+				{
+					"id": "20DD",
+					"p": [
+						-4.0,
+						107.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						21.0,
+						14.0
+					],
+					"type": "stripclub",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 14620,
+					"anchor": {}
+				},
+				{
+					"id": "20DE",
+					"p": [
+						-4.0,
+						117.5
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						18.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 93484,
+					"anchor": {}
+				},
+				{
+					"id": "20DF",
+					"p": [
+						37.0,
+						85.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						24.0,
+						16.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 24972,
+					"anchor": {}
+				},
+				{
+					"id": "20E0",
+					"p": [
+						37.0,
+						98.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						36.0,
+						16.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 61787,
+					"anchor": {}
+				},
+				{
+					"id": "20E1",
+					"p": [
+						37.0,
+						111.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						27.0,
+						16.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 29798,
+					"anchor": {}
+				},
+				{
+					"id": "20E2",
+					"p": [
+						37.0,
+						120.5
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						45.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 20903,
+					"anchor": {}
+				},
+				{
+					"id": "20E3",
+					"p": [
+						84.0,
+						87.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						36.0,
+						18.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 9316,
+					"anchor": {}
+				},
+				{
+					"id": "20E4",
+					"p": [
+						84.0,
+						100.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						27.0,
+						18.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 38643,
+					"anchor": {}
+				},
+				{
+					"id": "20E5",
+					"p": [
+						84.0,
+						115.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						45.0,
+						18.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 70910,
+					"anchor": {}
+				},
+				{
+					"id": "20E6",
+					"p": [
+						110.0,
+						88.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						30.0,
+						20.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 36800,
+					"anchor": {}
+				},
+				{
+					"id": "20E7",
+					"p": [
+						110.0,
+						107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						22.0,
+						54.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 13584,
+					"anchor": {}
+				},
+				{
+					"id": "20E8",
+					"p": [
+						110.0,
+						121.0
+					],
+					"yaw": 0.0,
+					"size": [
+						6.0,
+						42.0,
+						20.0
+					],
+					"type": "",
+					"door": {
+						"side": 1,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 10183,
+					"anchor": {}
+				},
+				{
+					"id": "20E9",
+					"p": [
+						151.0,
+						89.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						42.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "wohnen",
+					"seed": 74127,
+					"anchor": {}
+				},
+				{
+					"id": "20EA",
+					"p": [
+						151.0,
+						111.0
+					],
+					"yaw": 0.0,
+					"size": [
+						26.0,
+						66.0,
+						22.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "finanz",
+					"seed": 59581,
+					"anchor": {}
+				},
+				{
+					"id": "20EB",
+					"p": [
+						-50.0,
+						32.0
+					],
+					"yaw": 0.0,
+					"size": [
+						18.0,
+						3.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "tempel",
+					"seed": 7768,
+					"anchor": {}
+				},
+				{
+					"id": "20EC",
+					"p": [
+						-45.0,
+						-155.0
+					],
+					"yaw": 0.0,
+					"size": [
+						26.0,
+						12.0,
+						10.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "vergnuegen",
+					"seed": 50240,
+					"anchor": {}
+				}
+			],
+			"faces": [
+				{
+					"id": "20ED",
+					"at": [
+						-50.0,
+						0.0
+					],
+					"fill": "ground"
+				}
+			],
+			"lots": [],
+			"landmarks": [],
+			"plazas": [],
+			"skywalks": [],
+			"tunnels": [
+				{
+					"id": "2110",
+					"a": {
+						"house": "20B2",
+						"level": -1
+					},
+					"b": {
+						"house": "20B7",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "2111",
+					"a": {
+						"house": "2064",
+						"level": -1
+					},
+					"b": {
+						"house": "206A",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "2112",
+					"a": {
+						"house": "209A",
+						"level": -1
+					},
+					"b": {
+						"house": "209E",
+						"level": -1
+					},
+					"pts": []
+				}
+			],
+			"bridges": [
+				{
+					"id": "2114",
+					"a": {
+						"house": "2063",
+						"level": 5
+					},
+					"b": {
+						"house": "2069",
+						"level": 5
+					},
+					"pts": []
+				},
+				{
+					"id": "2115",
+					"a": {
+						"house": "20B1",
+						"level": 5
+					},
+					"b": {
+						"house": "20B6",
+						"level": 5
+					},
+					"pts": []
+				}
+			],
+			"entrances": [
+				{
+					"id": "2113",
+					"kind": "cellar",
+					"p": [
+						-14.6,
+						36.5
+					],
+					"yaw": -1.5708,
+					"to": {
+						"house": "20B7",
+						"level": -1
+					}
+				}
+			],
+			"districts": {
+				"cell": 11,
+				"size": 90,
+				"encoding": "u8-deflate-b64",
+				"keys": [
+					"zentrum",
+					"finanz",
+					"vergnuegen",
+					"regierung",
+					"industrie",
+					"sport",
+					"slums",
+					"tempel",
+					"wohnen"
+				],
+				"data": ""
+			},
+			"road_v": 2
+		}
+	},
+	"world": {
+		"civilians": 1.0,
+		"traffic": 1.0,
+		"police": true,
+		"life_seed": 871488,
+		"auto_hq": false,
+		"dusk": 0.05,
+		"scenes": [
+			{
+				"kind": "food_stall",
+				"pos": [
+					-15.0,
+					-88.0
+				],
+				"yaw": 270.0
+			},
+			{
+				"kind": "food_stall",
+				"pos": [
+					-25.0,
+					-50.0
+				],
+				"yaw": 90.0
+			},
+			{
+				"kind": "food_stall",
+				"pos": [
+					-15.0,
+					-25.0
+				],
+				"yaw": 270.0
+			},
+			{
+				"kind": "food_stall",
+				"pos": [
+					-25.0,
+					30.0
+				],
+				"yaw": 90.0
+			},
+			{
+				"kind": "preacher",
+				"pos": [
+					-50.0,
+					4.0
+				],
+				"yaw": 180.0
+			},
+			{
+				"kind": "boombox",
+				"pos": [
+					-15.0,
+					62.0
+				],
+				"yaw": 270.0
+			},
+			{
+				"kind": "argument",
+				"pos": [
+					44.0,
+					-80.0
+				],
+				"yaw": 90.0
+			},
+			{
+				"kind": "fire_barrel",
+				"pos": [
+					-122.0,
+					100.0
+				],
+				"yaw": 90.0
+			}
+		]
+	},
+	"squad": [
+		{
+			"pos": [
+				-52.4,
+				0.1,
+				21.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"persuadertron",
+				"uzi",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-50.8,
+				0.1,
+				21.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"minigun",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-49.2,
+				0.1,
+				21.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"long_range_rifle",
+				"uzi"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-47.6,
+				0.1,
+				21.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"weapons": [
+				"uzi",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		}
+	],
+	"units": [
+		{
+			"id": "2116",
+			"kind": "police_vehicle",
+			"vehicle": "car",
+			"crew": 2,
+			"role": "police",
+			"weapon": "",
+			"pos": [
+				64.0,
+				0.1,
+				-30.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "hostile",
+			"behavior": "parked",
+			"alert": 30.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "0117",
+			"kind": "person",
+			"role": "civilian",
+			"weapon": "",
+			"pos": [
+				48.0,
+				0.1,
+				-6.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 22.0,
+			"health": 4.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [],
+			"breaks": false
+		},
+		{
+			"id": "2117",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "minigun",
+			"pos": [
+				50.2,
+				0.1,
+				-24.0
+			],
+			"level": 0,
+			"yaw": 316.10033628786584,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2118",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "uzi",
+			"pos": [
+				48.0,
+				0.1,
+				-21.8
+			],
+			"level": 0,
+			"yaw": 346.8425617333771,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "2119",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "long_range_rifle",
+			"pos": [
+				45.8,
+				0.1,
+				-24.0
+			],
+			"level": 0,
+			"yaw": 271.3014582419711,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "211A",
+			"kind": "person",
+			"role": "rival_agent",
+			"weapon": "uzi",
+			"pos": [
+				48.0,
+				0.1,
+				-26.2
+			],
+			"level": 0,
+			"yaw": 129.33353213087517,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		}
+	],
+	"items": [],
+	"zones": [
+		{
+			"id": "211B",
+			"name": "SANCTUARY",
+			"pos": [
+				-50.0,
+				0.1,
+				22.0
+			],
+			"level": 0,
+			"radius": 8.0
+		}
+	],
+	"cutscenes": [
+		{
+			"id": "211D",
+			"name": "INTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						60.0,
+						0.1,
+						-20.0
+					],
+					"zoom": 40.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 5.6,
+					"text": "SISTER: Transport stopped on Nathan Road. Four guards and a patrol car.",
+					"follow": "",
+					"audio": "res://missions/audio/ch17_subject_117/intro_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				}
+			]
+		},
+		{
+			"id": "2125",
+			"name": "OUTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						-50.0,
+						0.1,
+						22.0
+					],
+					"zoom": 20.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 4.0,
+					"text": "AGENT: Then tell us what to call you.",
+					"follow": "",
+					"audio": "res://missions/audio/ch17_subject_117/outro_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				},
+				{
+					"pos": [
+						-50.0,
+						0.1,
+						22.0
+					],
+					"zoom": 16.0,
+					"yaw": 200.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 2.5,
+					"text": "SUBJECT 117: Nobody's ever asked.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				}
+			]
+		}
+	],
+	"objectives": [
+		{
+			"id": "211F",
+			"text": "DEFEAT THE GUARDS",
+			"mode": "all",
+			"when": [
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "2117"
+				},
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "2118"
+				},
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "2119"
+				},
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "211A"
+				}
+			]
+		},
+		{
+			"id": "2120",
+			"text": "WIN HER TRUST",
+			"mode": "all",
+			"when": [
+				{
+					"if": "persuaded",
+					"not": false,
+					"unit": "0117"
+				}
+			]
+		},
+		{
+			"id": "2121",
+			"text": "BRING HER TO THE SANCTUARY",
+			"mode": "all",
+			"when": [
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "0117",
+					"zone": "211B"
+				}
+			]
+		}
+	],
+	"fail": [
+		{
+			"if": "agents_dead",
+			"not": false
+		}
+	],
+	"rules": [
+		{
+			"id": "211E",
+			"name": "INTRO",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "start",
+					"not": false
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "211D"
+				}
+			]
+		},
+		{
+			"id": "2122",
+			"name": "117",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "persuaded",
+					"not": false,
+					"unit": "0117"
+				}
+			],
+			"do": [
+				{
+					"do": "message",
+					"text": "SUBJECT 117: A sign? Last week I was a key. Before that, a patient. Before that, a number. You all keep giving me names, and none of them are mine."
+				}
+			]
+		},
+		{
+			"id": "2123",
+			"name": "117 HIT",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "health",
+					"not": false,
+					"who": "0117",
+					"percent": 50.0
+				}
+			],
+			"do": [
+				{
+					"do": "heal",
+					"amount": 40.0
+				},
+				{
+					"do": "message",
+					"text": "SISTER: She is bleeding! Shield her with your bodies – the Sanctuary is close."
+				}
+			]
+		},
+		{
+			"id": "2124",
+			"name": "117 DEAD",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "0117"
+				}
+			],
+			"do": [
+				{
+					"do": "fail",
+					"text": "SUBJECT 117 IS DEAD"
+				}
+			]
+		},
+		{
+			"id": "2126",
+			"name": "VICTORY",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "2121"
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "2125"
+				},
+				{
+					"do": "win",
+					"text": "MISSION COMPLETE"
+				}
+			]
+		}
+	],
+	"brief": {
+		"codename": "RITE OF THE NAMELESS",
+		"sender": "THE HIGH PRIEST",
+		"location": "HONG KONG · NATHAN ROAD",
+		"time": "01:40 LOCAL",
+		"threat": "auto",
+		"music": "",
+		"music_volume": 0.0,
+		"voice": "res://missions/audio/ch17_subject_117/briefing.mp3",
+		"voice_volume": 0.0,
+		"show": {
+			"objectives": true,
+			"defeat": true,
+			"enemies": true,
+			"squad": true,
+			"map": true,
+			"targets": true
+		},
+		"pages": [],
+		"dossiers": [
+			{
+				"id": "211C",
+				"thing": "0117",
+				"title": "SUBJECT 117 – ID 0117",
+				"text": "Immune to UTOPIA and to Harbinger. Escaped C3 years ago. Recaptured.",
+				"image": ""
+			}
+		],
+		"markers": [],
+		"map": {
+			"auto": true,
+			"center": [
+				0.0,
+				0.0
+			],
+			"size": 240.0
+		},
+		"armoury": {
+			"choose": true,
+			"weapons": [],
+			"max": 4
+		}
+	},
+	"reward": {
+		"credits": -1,
+		"replay_percent": 25,
+		"weapons": [],
+		"penalties": {
+			"civilian_killed": 250,
+			"civilian_hurt": 50,
+			"building": 600,
+			"property": 100
+		}
+	},
+	"editor": {
+		"camera": {
+			"pivot": [
+				-50.0,
+				0.0,
+				21.0
+			],
+			"yaw": 0.0,
+			"pitch": 55.0,
+			"distance": 170.0
+		}
+	}
+}

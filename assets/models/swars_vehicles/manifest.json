@@ -1,0 +1,1693 @@
+{
+ "source": "bullfrog_utils_swars_vehicles_reader/data",
+ "units_per_metre": 142.0,
+ "mirror": "x",
+ "smooth_angle": 40.0,
+ "filter": "nearest",
+ "centered": false,
+ "atlas": {
+  "file": "swv_atlas.png",
+  "size": [
+   1024,
+   512
+  ],
+  "pages": [
+   0,
+   1,
+   2,
+   3,
+   4,
+   5
+  ],
+  "palette_swatches": [
+   512,
+   256,
+   16
+  ]
+ },
+ "axes": "Meter, +Y oben, Vorwaerts = -Z, Ursprung = SW-Drehpunkt (Unterkante y = 0)",
+ "objects": [
+  {
+   "index": 0,
+   "name": "civil_car_black",
+   "file": "00_civil_car_black.glb",
+   "category": "civilian",
+   "role": "vehicle",
+   "size_m": [
+    2.113,
+    0.831,
+    3.979
+   ],
+   "min_m": [
+    -1.014,
+    0.0,
+    -2.331
+   ],
+   "max_m": [
+    1.099,
+    0.831,
+    1.648
+   ],
+   "triangles": 28,
+   "vertices": 56,
+   "sw_points": [
+    1,
+    17
+   ],
+   "faces3": 0,
+   "faces4": 14,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 11,
+    "unlit": 3
+   },
+   "draw_modes": {
+    "0x00/5": 11,
+    "0x00/2": 3
+   }
+  },
+  {
+   "index": 1,
+   "name": "delorean_grey",
+   "file": "01_delorean_grey.glb",
+   "category": "civilian",
+   "role": "vehicle",
+   "size_m": [
+    3.007,
+    1.43,
+    4.775
+   ],
+   "min_m": [
+    -1.387,
+    0.0,
+    -3.049
+   ],
+   "max_m": [
+    1.62,
+    1.43,
+    1.725
+   ],
+   "triangles": 92,
+   "vertices": 215,
+   "sw_points": [
+    20,
+    68
+   ],
+   "faces3": 38,
+   "faces4": 27,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 31,
+    "shiny": 25,
+    "unlit": 9
+   },
+   "draw_modes": {
+    "0x00/5": 31,
+    "0x80/5": 25,
+    "0x00/2": 9
+   }
+  },
+  {
+   "index": 2,
+   "name": "hoverbike_brown",
+   "file": "02_hoverbike_brown.glb",
+   "category": "bikes",
+   "role": "vehicle",
+   "size_m": [
+    1.676,
+    1.676,
+    4.507
+   ],
+   "min_m": [
+    -0.817,
+    0.0,
+    -2.57
+   ],
+   "max_m": [
+    0.859,
+    1.676,
+    1.937
+   ],
+   "triangles": 62,
+   "vertices": 147,
+   "sw_points": [
+    71,
+    119
+   ],
+   "faces3": 28,
+   "faces4": 17,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 40,
+    "shiny": 2,
+    "unlit": 3
+   },
+   "draw_modes": {
+    "0x00/5": 40,
+    "0x80/5": 2,
+    "0x00/2": 3
+   },
+   "note": "vorderer Kufenteil ist im Original freischwebend"
+  },
+  {
+   "index": 3,
+   "name": "zealot_transport_red",
+   "file": "03_zealot_transport_red.glb",
+   "category": "transport",
+   "role": "vehicle",
+   "size_m": [
+    3.38,
+    4.063,
+    6.134
+   ],
+   "min_m": [
+    -1.676,
+    0.0,
+    -3.528
+   ],
+   "max_m": [
+    1.704,
+    4.063,
+    2.606
+   ],
+   "triangles": 76,
+   "vertices": 169,
+   "sw_points": [
+    122,
+    172
+   ],
+   "faces3": 18,
+   "faces4": 29,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "shiny": 19,
+    "body": 22,
+    "unlit": 6
+   },
+   "draw_modes": {
+    "0x80/5": 19,
+    "0x00/4": 12,
+    "0x00/5": 10,
+    "0x00/2": 6
+   },
+   "note": "VehOM_ZEALOT_POINTY_RED"
+  },
+  {
+   "index": 4,
+   "name": "iml_train_engine",
+   "file": "04_iml_train_engine.glb",
+   "category": "train",
+   "role": "vehicle",
+   "size_m": [
+    2.627,
+    2.761,
+    4.155
+   ],
+   "min_m": [
+    -1.296,
+    0.0,
+    -1.69
+   ],
+   "max_m": [
+    1.331,
+    2.761,
+    2.465
+   ],
+   "triangles": 47,
+   "vertices": 90,
+   "sw_points": [
+    175,
+    205
+   ],
+   "faces3": 5,
+   "faces4": 21,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 26
+   },
+   "draw_modes": {
+    "0x00/5": 26
+   }
+  },
+  {
+   "index": 5,
+   "name": "iml_train_carriage",
+   "file": "05_iml_train_carriage.glb",
+   "category": "train",
+   "role": "vehicle",
+   "size_m": [
+    2.627,
+    2.761,
+    4.155
+   ],
+   "min_m": [
+    -1.296,
+    0.0,
+    -2.085
+   ],
+   "max_m": [
+    1.331,
+    2.761,
+    2.07
+   ],
+   "triangles": 54,
+   "vertices": 110,
+   "sw_points": [
+    208,
+    243
+   ],
+   "faces3": 2,
+   "faces4": 26,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 28
+   },
+   "draw_modes": {
+    "0x00/5": 28
+   },
+   "note": "kein eigener VehicleObjectModel-Eintrag"
+  },
+  {
+   "index": 6,
+   "name": "hover_apc_small",
+   "file": "06_hover_apc_small.glb",
+   "category": "armored",
+   "role": "vehicle",
+   "size_m": [
+    2.718,
+    1.099,
+    4.063
+   ],
+   "min_m": [
+    -1.289,
+    0.0,
+    -1.944
+   ],
+   "max_m": [
+    1.43,
+    1.099,
+    2.12
+   ],
+   "triangles": 66,
+   "vertices": 134,
+   "sw_points": [
+    246,
+    288
+   ],
+   "faces3": 2,
+   "faces4": 32,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 28,
+    "unlit": 3,
+    "shiny": 3
+   },
+   "draw_modes": {
+    "0x00/5": 28,
+    "0x00/2": 3,
+    "0x80/5": 3
+   }
+  },
+  {
+   "index": 7,
+   "name": "hover_apc_large",
+   "file": "07_hover_apc_large.glb",
+   "category": "armored",
+   "role": "vehicle",
+   "size_m": [
+    3.894,
+    2.049,
+    6.134
+   ],
+   "min_m": [
+    -1.944,
+    0.0,
+    -3.634
+   ],
+   "max_m": [
+    1.951,
+    2.049,
+    2.5
+   ],
+   "triangles": 72,
+   "vertices": 158,
+   "sw_points": [
+    291,
+    329
+   ],
+   "faces3": 14,
+   "faces4": 29,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 40,
+    "unlit": 3
+   },
+   "draw_modes": {
+    "0x00/5": 40,
+    "0x00/2": 3
+   }
+  },
+  {
+   "index": 8,
+   "name": "police_car",
+   "file": "08_police_car.glb",
+   "category": "emergency",
+   "role": "vehicle",
+   "size_m": [
+    2.218,
+    0.901,
+    4.599
+   ],
+   "min_m": [
+    -1.063,
+    0.0,
+    -2.465
+   ],
+   "max_m": [
+    1.155,
+    0.901,
+    2.134
+   ],
+   "triangles": 96,
+   "vertices": 194,
+   "sw_points": [
+    332,
+    382
+   ],
+   "faces3": 6,
+   "faces4": 45,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 19,
+    "shiny": 13,
+    "unlit": 19
+   },
+   "draw_modes": {
+    "0x00/5": 19,
+    "0x80/5": 13,
+    "0x00/2": 19
+   }
+  },
+  {
+   "index": 9,
+   "name": "police_van",
+   "file": "09_police_van.glb",
+   "category": "emergency",
+   "role": "vehicle",
+   "size_m": [
+    3.493,
+    2.57,
+    4.803
+   ],
+   "min_m": [
+    -1.718,
+    0.0,
+    -2.246
+   ],
+   "max_m": [
+    1.775,
+    2.57,
+    2.556
+   ],
+   "triangles": 106,
+   "vertices": 222,
+   "sw_points": [
+    385,
+    443
+   ],
+   "faces3": 12,
+   "faces4": 47,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 51,
+    "unlit": 8
+   },
+   "draw_modes": {
+    "0x00/5": 51,
+    "0x00/2": 8
+   },
+   "note": "VehOM_POLICE_TRUCK"
+  },
+  {
+   "index": 10,
+   "name": "utility_small_yellow",
+   "file": "10_utility_small_yellow.glb",
+   "category": "public",
+   "role": "vehicle",
+   "size_m": [
+    1.739,
+    1.451,
+    2.239
+   ],
+   "min_m": [
+    -0.676,
+    0.0,
+    -1.218
+   ],
+   "max_m": [
+    1.063,
+    1.451,
+    1.021
+   ],
+   "triangles": 48,
+   "vertices": 102,
+   "sw_points": [
+    446,
+    472
+   ],
+   "faces3": 8,
+   "faces4": 20,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 27,
+    "unlit": 1
+   },
+   "draw_modes": {
+    "0x00/5": 27,
+    "0x00/2": 1
+   }
+  },
+  {
+   "index": 11,
+   "name": "truck_bullfrog",
+   "file": "11_truck_bullfrog.glb",
+   "category": "transport",
+   "role": "vehicle",
+   "size_m": [
+    3.408,
+    2.359,
+    4.31
+   ],
+   "min_m": [
+    -1.655,
+    0.0,
+    -2.07
+   ],
+   "max_m": [
+    1.754,
+    2.359,
+    2.239
+   ],
+   "triangles": 84,
+   "vertices": 168,
+   "sw_points": [
+    475,
+    519
+   ],
+   "faces3": 10,
+   "faces4": 37,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 25,
+    "shiny": 14,
+    "unlit": 8
+   },
+   "draw_modes": {
+    "0x00/5": 25,
+    "0x80/5": 14,
+    "0x00/2": 8
+   }
+  },
+  {
+   "index": 12,
+   "name": "fire_truck",
+   "file": "12_fire_truck.glb",
+   "category": "emergency",
+   "role": "vehicle",
+   "size_m": [
+    2.704,
+    2.014,
+    6.324
+   ],
+   "min_m": [
+    -1.254,
+    0.0,
+    -3.5
+   ],
+   "max_m": [
+    1.451,
+    2.014,
+    2.824
+   ],
+   "triangles": 120,
+   "vertices": 254,
+   "sw_points": [
+    522,
+    592
+   ],
+   "faces3": 14,
+   "faces4": 41,
+   "degenerate": 0,
+   "double_sided_faces": 12,
+   "faces_by_class": {
+    "body": 24,
+    "unlit": 19,
+    "cutout": 12
+   },
+   "draw_modes": {
+    "0x00/5": 24,
+    "0x00/2": 19,
+    "0x01/6": 12
+   }
+  },
+  {
+   "index": 13,
+   "name": "ambulance",
+   "file": "13_ambulance.glb",
+   "category": "emergency",
+   "role": "vehicle",
+   "size_m": [
+    2.563,
+    1.014,
+    4.155
+   ],
+   "min_m": [
+    -1.204,
+    0.0,
+    -2.085
+   ],
+   "max_m": [
+    1.359,
+    1.014,
+    2.07
+   ],
+   "triangles": 92,
+   "vertices": 188,
+   "sw_points": [
+    595,
+    647
+   ],
+   "faces3": 14,
+   "faces4": 40,
+   "degenerate": 2,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 33,
+    "unlit": 19,
+    "shiny": 2
+   },
+   "draw_modes": {
+    "0x00/5": 31,
+    "0x00/4": 2,
+    "0x00/2": 19,
+    "0x80/5": 2
+   }
+  },
+  {
+   "index": 14,
+   "name": "taxi_yellow",
+   "file": "14_taxi_yellow.glb",
+   "category": "public",
+   "role": "vehicle",
+   "size_m": [
+    3.261,
+    1.331,
+    5.38
+   ],
+   "min_m": [
+    -1.556,
+    0.0,
+    -3.021
+   ],
+   "max_m": [
+    1.704,
+    1.331,
+    2.359
+   ],
+   "triangles": 88,
+   "vertices": 184,
+   "sw_points": [
+    650,
+    704
+   ],
+   "faces3": 8,
+   "faces4": 40,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 30,
+    "shiny": 6,
+    "unlit": 12
+   },
+   "draw_modes": {
+    "0x00/5": 30,
+    "0x80/5": 6,
+    "0x00/2": 12
+   }
+  },
+  {
+   "index": 15,
+   "name": "merchant_boat",
+   "file": "15_merchant_boat.glb",
+   "category": "boats",
+   "role": "vehicle",
+   "size_m": [
+    3.465,
+    4.359,
+    24.901
+   ],
+   "min_m": [
+    -1.662,
+    0.0,
+    -15.134
+   ],
+   "max_m": [
+    1.803,
+    4.359,
+    9.768
+   ],
+   "triangles": 125,
+   "vertices": 249,
+   "sw_points": [
+    707,
+    805
+   ],
+   "faces3": 1,
+   "faces4": 62,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 59,
+    "unlit": 4
+   },
+   "draw_modes": {
+    "0x00/5": 59,
+    "0x00/2": 4
+   }
+  },
+  {
+   "index": 16,
+   "name": "rocket_boat",
+   "file": "16_rocket_boat.glb",
+   "category": "boats",
+   "role": "vehicle",
+   "size_m": [
+    4.303,
+    4.894,
+    27.43
+   ],
+   "min_m": [
+    -2.099,
+    0.0,
+    -15.134
+   ],
+   "max_m": [
+    2.204,
+    4.894,
+    12.296
+   ],
+   "triangles": 87,
+   "vertices": 181,
+   "sw_points": [
+    808,
+    876
+   ],
+   "faces3": 9,
+   "faces4": 39,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 44,
+    "unlit": 4
+   },
+   "draw_modes": {
+    "0x00/5": 44,
+    "0x00/2": 4
+   }
+  },
+  {
+   "index": 17,
+   "name": "yacht_white",
+   "file": "17_yacht_white.glb",
+   "category": "boats",
+   "role": "vehicle",
+   "size_m": [
+    8.359,
+    5.007,
+    21.085
+   ],
+   "min_m": [
+    -4.176,
+    0.0,
+    -13.937
+   ],
+   "max_m": [
+    4.183,
+    5.007,
+    7.148
+   ],
+   "triangles": 101,
+   "vertices": 226,
+   "sw_points": [
+    879,
+    948
+   ],
+   "faces3": 19,
+   "faces4": 26,
+   "degenerate": 0,
+   "double_sided_faces": 22,
+   "faces_by_class": {
+    "body": 40,
+    "shiny": 5
+   },
+   "draw_modes": {
+    "0x00/5": 23,
+    "0x01/5": 17,
+    "0x81/5": 5
+   }
+  },
+  {
+   "index": 18,
+   "name": "missile_tank",
+   "file": "18_missile_tank.glb",
+   "category": "armored",
+   "role": "vehicle",
+   "size_m": [
+    5.021,
+    1.951,
+    7.732
+   ],
+   "min_m": [
+    -2.5,
+    0.0,
+    -4.472
+   ],
+   "max_m": [
+    2.521,
+    1.951,
+    3.261
+   ],
+   "triangles": 70,
+   "vertices": 150,
+   "sw_points": [
+    951,
+    991
+   ],
+   "faces3": 8,
+   "faces4": 27,
+   "degenerate": 0,
+   "double_sided_faces": 5,
+   "faces_by_class": {
+    "body": 25,
+    "shiny": 6,
+    "unlit": 4
+   },
+   "draw_modes": {
+    "0x00/5": 20,
+    "0x01/5": 5,
+    "0x80/5": 6,
+    "0x00/2": 4
+   }
+  },
+  {
+   "index": 19,
+   "name": "missile_tank_turret",
+   "file": "19_missile_tank_turret.glb",
+   "category": "armored",
+   "role": "turret",
+   "size_m": [
+    6.408,
+    1.958,
+    3.866
+   ],
+   "min_m": [
+    -3.331,
+    0.0,
+    -1.746
+   ],
+   "max_m": [
+    3.077,
+    1.958,
+    2.12
+   ],
+   "triangles": 86,
+   "vertices": 170,
+   "sw_points": [
+    994,
+    1062
+   ],
+   "faces3": 0,
+   "faces4": 43,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 23,
+    "shiny": 20
+   },
+   "draw_modes": {
+    "0x00/5": 23,
+    "0x80/5": 20
+   },
+   "turret_of": 18,
+   "turret_offset_m": 1.69
+  },
+  {
+   "index": 20,
+   "name": "rocket_small",
+   "file": "20_rocket_small.glb",
+   "category": "misc",
+   "role": "projectile",
+   "size_m": [
+    0.345,
+    0.275,
+    1.627
+   ],
+   "min_m": [
+    -0.148,
+    0.0,
+    -0.789
+   ],
+   "max_m": [
+    0.197,
+    0.275,
+    0.838
+   ],
+   "triangles": 18,
+   "vertices": 42,
+   "sw_points": [
+    1065,
+    1076
+   ],
+   "faces3": 6,
+   "faces4": 6,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "glow": 6,
+    "body": 6
+   },
+   "draw_modes": {
+    "0x00/25": 6,
+    "0x00/5": 6
+   },
+   "note": "Spitze bei -Z, Flamme (Modus 25) bei +Z"
+  },
+  {
+   "index": 21,
+   "name": "civil_car_red",
+   "file": "21_civil_car_red.glb",
+   "category": "civilian",
+   "role": "vehicle",
+   "size_m": [
+    2.268,
+    0.866,
+    4.099
+   ],
+   "min_m": [
+    -1.077,
+    0.0,
+    -2.465
+   ],
+   "max_m": [
+    1.19,
+    0.866,
+    1.634
+   ],
+   "triangles": 28,
+   "vertices": 56,
+   "sw_points": [
+    1079,
+    1095
+   ],
+   "faces3": 0,
+   "faces4": 14,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 13,
+    "unlit": 1
+   },
+   "draw_modes": {
+    "0x00/5": 13,
+    "0x00/2": 1
+   },
+   "note": "wie #0, aber eigene Punkte (bis 13 cm größer)"
+  },
+  {
+   "index": 22,
+   "name": "delorean_yellow",
+   "file": "22_delorean_yellow.glb",
+   "category": "civilian",
+   "role": "vehicle",
+   "size_m": [
+    3.007,
+    1.43,
+    4.775
+   ],
+   "min_m": [
+    -1.387,
+    0.0,
+    -3.049
+   ],
+   "max_m": [
+    1.62,
+    1.43,
+    1.725
+   ],
+   "triangles": 92,
+   "vertices": 215,
+   "sw_points": [
+    1098,
+    1146
+   ],
+   "faces3": 38,
+   "faces4": 27,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 50,
+    "unlit": 9,
+    "shiny": 6
+   },
+   "draw_modes": {
+    "0x00/5": 50,
+    "0x00/2": 9,
+    "0x80/5": 6
+   },
+   "variant_of": 1
+  },
+  {
+   "index": 23,
+   "name": "space_shuttle",
+   "file": "23_space_shuttle.glb",
+   "category": "shuttle",
+   "role": "vehicle",
+   "size_m": [
+    10.394,
+    11.035,
+    19.0
+   ],
+   "min_m": [
+    -5.19,
+    0.0,
+    -12.246
+   ],
+   "max_m": [
+    5.204,
+    11.035,
+    6.754
+   ],
+   "triangles": 232,
+   "vertices": 493,
+   "sw_points": [
+    1149,
+    1258
+   ],
+   "faces3": 34,
+   "faces4": 67,
+   "degenerate": 0,
+   "double_sided_faces": 40,
+   "faces_by_class": {
+    "body": 81,
+    "shiny": 16,
+    "unlit": 4
+   },
+   "draw_modes": {
+    "0x00/5": 51,
+    "0x01/5": 28,
+    "0x81/5": 10,
+    "0x01/4": 2,
+    "0x00/2": 4,
+    "0x80/5": 6
+   }
+  },
+  {
+   "index": 24,
+   "name": "taxi_red",
+   "file": "24_taxi_red.glb",
+   "category": "public",
+   "role": "vehicle",
+   "size_m": [
+    3.261,
+    1.331,
+    5.38
+   ],
+   "min_m": [
+    -1.556,
+    0.0,
+    -3.021
+   ],
+   "max_m": [
+    1.704,
+    1.331,
+    2.359
+   ],
+   "triangles": 88,
+   "vertices": 182,
+   "sw_points": [
+    1261,
+    1315
+   ],
+   "faces3": 8,
+   "faces4": 40,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 31,
+    "shiny": 5,
+    "unlit": 12
+   },
+   "draw_modes": {
+    "0x00/5": 31,
+    "0x80/5": 5,
+    "0x00/2": 12
+   },
+   "variant_of": 14
+  },
+  {
+   "index": 25,
+   "name": "missile_large",
+   "file": "25_missile_large.glb",
+   "category": "misc",
+   "role": "projectile",
+   "size_m": [
+    0.951,
+    0.599,
+    4.43
+   ],
+   "min_m": [
+    -0.254,
+    0.0,
+    -2.289
+   ],
+   "max_m": [
+    0.697,
+    0.599,
+    2.141
+   ],
+   "triangles": 18,
+   "vertices": 42,
+   "sw_points": [
+    1318,
+    1329
+   ],
+   "faces3": 6,
+   "faces4": 6,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "glow": 6,
+    "body": 6
+   },
+   "draw_modes": {
+    "0x00/25": 6,
+    "0x00/5": 6
+   },
+   "note": "Spitze bei -Z, Flamme (Modus 25) bei +Z"
+  },
+  {
+   "index": 26,
+   "name": "mecha_torso",
+   "file": "26_mecha_torso.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    2.303,
+    3.57,
+    3.986
+   ],
+   "min_m": [
+    -1.155,
+    -1.81,
+    -1.317
+   ],
+   "max_m": [
+    1.148,
+    1.761,
+    2.669
+   ],
+   "triangles": 126,
+   "vertices": 264,
+   "sw_points": [
+    1332,
+    1388
+   ],
+   "faces3": 34,
+   "faces4": 34,
+   "degenerate": 0,
+   "double_sided_faces": 16,
+   "faces_by_class": {
+    "body": 58,
+    "unlit": 10
+   },
+   "draw_modes": {
+    "0x00/4": 40,
+    "0x01/4": 16,
+    "0x00/5": 2,
+    "0x00/2": 10
+   },
+   "note": "Modell 26 'replaced tank': Rumpf des Mecha"
+  },
+  {
+   "index": 27,
+   "name": "mecha_turret",
+   "file": "27_mecha_turret.glb",
+   "category": "mechas",
+   "role": "turret",
+   "size_m": [
+    1.225,
+    0.923,
+    1.232
+   ],
+   "min_m": [
+    -0.613,
+    -0.31,
+    -0.613
+   ],
+   "max_m": [
+    0.613,
+    0.613,
+    0.62
+   ],
+   "triangles": 24,
+   "vertices": 56,
+   "sw_points": [
+    1391,
+    1403
+   ],
+   "faces3": 4,
+   "faces4": 4,
+   "degenerate": 0,
+   "double_sided_faces": 8,
+   "faces_by_class": {
+    "body": 8
+   },
+   "draw_modes": {
+    "0x01/4": 4,
+    "0x01/5": 4
+   },
+   "turret_of": 26,
+   "turret_offset_m": 1.268,
+   "note": "offener Kragen ohne Deckel; Sitz auf #26 unklar"
+  },
+  {
+   "index": 28,
+   "name": "hoverbike_brown_accel",
+   "file": "28_hoverbike_brown_accel.glb",
+   "category": "bikes",
+   "role": "vehicle",
+   "size_m": [
+    1.676,
+    1.676,
+    4.507
+   ],
+   "min_m": [
+    -0.817,
+    0.0,
+    -2.57
+   ],
+   "max_m": [
+    0.859,
+    1.676,
+    1.937
+   ],
+   "triangles": 62,
+   "vertices": 147,
+   "sw_points": [
+    1406,
+    1454
+   ],
+   "faces3": 28,
+   "faces4": 17,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "shiny": 38,
+    "unlit": 4,
+    "body": 3
+   },
+   "draw_modes": {
+    "0x80/5": 36,
+    "0x82/5": 2,
+    "0x00/2": 4,
+    "0x00/5": 3
+   },
+   "variant_of": 2
+  },
+  {
+   "index": 29,
+   "name": "claw_mech_legs",
+   "file": "29_claw_mech_legs.glb",
+   "category": "mechas",
+   "role": "vehicle",
+   "size_m": [
+    3.775,
+    1.894,
+    3.775
+   ],
+   "min_m": [
+    -1.887,
+    0.0,
+    -1.887
+   ],
+   "max_m": [
+    1.887,
+    1.894,
+    1.887
+   ],
+   "triangles": 64,
+   "vertices": 104,
+   "sw_points": [
+    1457,
+    1497
+   ],
+   "faces3": 8,
+   "faces4": 28,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 32,
+    "unlit": 4
+   },
+   "draw_modes": {
+    "0x00/4": 32,
+    "0x00/2": 4
+   },
+   "note": "VehOM_CLAWTANK: nur die vier Beine"
+  },
+  {
+   "index": 30,
+   "name": "claw_mech_body",
+   "file": "30_claw_mech_body.glb",
+   "category": "mechas",
+   "role": "turret",
+   "size_m": [
+    6.585,
+    2.493,
+    6.782
+   ],
+   "min_m": [
+    -3.296,
+    0.113,
+    -4.12
+   ],
+   "max_m": [
+    3.289,
+    2.606,
+    2.662
+   ],
+   "triangles": 240,
+   "vertices": 482,
+   "sw_points": [
+    1500,
+    1646
+   ],
+   "faces3": 40,
+   "faces4": 100,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 101,
+    "unlit": 3,
+    "shiny": 36
+   },
+   "draw_modes": {
+    "0x00/5": 95,
+    "0x00/2": 3,
+    "0x00/4": 6,
+    "0x80/4": 36
+   },
+   "turret_of": 29,
+   "turret_offset_m": 1.268,
+   "note": "Aufbau mit Klauen und Raketenrohren"
+  },
+  {
+   "index": 31,
+   "name": "truck_manga",
+   "file": "31_truck_manga.glb",
+   "category": "transport",
+   "role": "vehicle",
+   "size_m": [
+    3.408,
+    2.359,
+    4.31
+   ],
+   "min_m": [
+    -1.655,
+    0.0,
+    -2.07
+   ],
+   "max_m": [
+    1.754,
+    2.359,
+    2.239
+   ],
+   "triangles": 84,
+   "vertices": 167,
+   "sw_points": [
+    1649,
+    1693
+   ],
+   "faces3": 10,
+   "faces4": 37,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 25,
+    "shiny": 14,
+    "unlit": 8
+   },
+   "draw_modes": {
+    "0x00/5": 25,
+    "0x80/5": 14,
+    "0x00/2": 8
+   },
+   "variant_of": 11,
+   "note": "VehOM_BRANDED_TRUCK_MG: 2000 AD / MANGA"
+  },
+  {
+   "index": 32,
+   "name": "mecha_leg_rear_right",
+   "file": "32_mecha_leg_rear_right.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    1.373,
+    1.894,
+    1.373
+   ],
+   "min_m": [
+    -0.775,
+    -0.951,
+    -0.775
+   ],
+   "max_m": [
+    0.599,
+    0.944,
+    0.599
+   ],
+   "triangles": 16,
+   "vertices": 26,
+   "sw_points": [
+    1696,
+    1706
+   ],
+   "faces3": 2,
+   "faces4": 7,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 8,
+    "unlit": 1
+   },
+   "draw_modes": {
+    "0x00/4": 8,
+    "0x00/2": 1
+   },
+   "note": "Bein wie bei #29, Mecha-Lila"
+  },
+  {
+   "index": 33,
+   "name": "mecha_leg_rear_left",
+   "file": "33_mecha_leg_rear_left.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    1.366,
+    1.894,
+    1.373
+   ],
+   "min_m": [
+    -0.599,
+    -0.951,
+    -0.775
+   ],
+   "max_m": [
+    0.768,
+    0.944,
+    0.599
+   ],
+   "triangles": 16,
+   "vertices": 26,
+   "sw_points": [
+    1709,
+    1719
+   ],
+   "faces3": 2,
+   "faces4": 7,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 8,
+    "unlit": 1
+   },
+   "draw_modes": {
+    "0x00/4": 8,
+    "0x00/2": 1
+   },
+   "note": "Bein wie bei #29, Mecha-Lila"
+  },
+  {
+   "index": 34,
+   "name": "mecha_leg_front_right",
+   "file": "34_mecha_leg_front_right.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    1.373,
+    1.894,
+    1.373
+   ],
+   "min_m": [
+    -0.775,
+    -0.951,
+    -0.599
+   ],
+   "max_m": [
+    0.599,
+    0.944,
+    0.775
+   ],
+   "triangles": 16,
+   "vertices": 26,
+   "sw_points": [
+    1722,
+    1732
+   ],
+   "faces3": 2,
+   "faces4": 7,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 8,
+    "unlit": 1
+   },
+   "draw_modes": {
+    "0x00/4": 8,
+    "0x00/2": 1
+   },
+   "note": "Bein wie bei #29, Mecha-Lila"
+  },
+  {
+   "index": 35,
+   "name": "mecha_leg_front_left",
+   "file": "35_mecha_leg_front_left.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    1.373,
+    1.894,
+    1.373
+   ],
+   "min_m": [
+    -0.599,
+    -0.951,
+    -0.599
+   ],
+   "max_m": [
+    0.775,
+    0.944,
+    0.775
+   ],
+   "triangles": 16,
+   "vertices": 26,
+   "sw_points": [
+    1735,
+    1745
+   ],
+   "faces3": 2,
+   "faces4": 7,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 8,
+    "unlit": 1
+   },
+   "draw_modes": {
+    "0x00/4": 8,
+    "0x00/2": 1
+   },
+   "note": "Bein wie bei #29, Mecha-Lila"
+  },
+  {
+   "index": 36,
+   "name": "mecha_arm_left",
+   "file": "36_mecha_arm_left.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    1.338,
+    3.852,
+    1.063
+   ],
+   "min_m": [
+    -0.754,
+    -1.585,
+    -0.528
+   ],
+   "max_m": [
+    0.585,
+    2.268,
+    0.535
+   ],
+   "triangles": 68,
+   "vertices": 120,
+   "sw_points": [
+    1748,
+    1784
+   ],
+   "faces3": 8,
+   "faces4": 30,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 38
+   },
+   "draw_modes": {
+    "0x00/4": 36,
+    "0x00/5": 2
+   },
+   "note": "Rolle vermutet; X-Spiegelbild von #37"
+  },
+  {
+   "index": 37,
+   "name": "mecha_arm_right",
+   "file": "37_mecha_arm_right.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    1.338,
+    3.852,
+    1.063
+   ],
+   "min_m": [
+    -0.592,
+    -1.585,
+    -0.528
+   ],
+   "max_m": [
+    0.746,
+    2.268,
+    0.535
+   ],
+   "triangles": 68,
+   "vertices": 116,
+   "sw_points": [
+    1787,
+    1823
+   ],
+   "faces3": 8,
+   "faces4": 30,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 38
+   },
+   "draw_modes": {
+    "0x00/4": 36,
+    "0x00/5": 2
+   },
+   "note": "Rolle vermutet; X-Spiegelbild von #36"
+  },
+  {
+   "index": 38,
+   "name": "mecha_cannon_a",
+   "file": "38_mecha_cannon_a.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    0.655,
+    1.549,
+    4.824
+   ],
+   "min_m": [
+    -0.331,
+    -0.838,
+    -2.894
+   ],
+   "max_m": [
+    0.324,
+    0.711,
+    1.93
+   ],
+   "triangles": 48,
+   "vertices": 86,
+   "sw_points": [
+    1826,
+    1852
+   ],
+   "faces3": 2,
+   "faces4": 23,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 25
+   },
+   "draw_modes": {
+    "0x00/4": 25
+   },
+   "note": "Rolle vermutet; X-Spiegelbild von #39"
+  },
+  {
+   "index": 39,
+   "name": "mecha_cannon_b",
+   "file": "39_mecha_cannon_b.glb",
+   "category": "mechas",
+   "role": "part",
+   "size_m": [
+    0.655,
+    1.549,
+    4.824
+   ],
+   "min_m": [
+    -0.331,
+    -0.838,
+    -2.894
+   ],
+   "max_m": [
+    0.324,
+    0.711,
+    1.93
+   ],
+   "triangles": 48,
+   "vertices": 86,
+   "sw_points": [
+    1855,
+    1881
+   ],
+   "faces3": 2,
+   "faces4": 23,
+   "degenerate": 0,
+   "double_sided_faces": 0,
+   "faces_by_class": {
+    "body": 25
+   },
+   "draw_modes": {
+    "0x00/4": 25
+   },
+   "note": "Rolle vermutet; X-Spiegelbild von #38"
+  }
+ ]
+}

@@ -1,0 +1,4490 @@
+{
+	"format": "sw2-mission",
+	"version": 2,
+	"title": "THE PRISONER EXCHANGE",
+	"briefing": "The Church has Doctor Weiss. Yes – while you were busy with Subject 117, they took him from our clinic. They offer an exchange: Weiss for Deacon 6B2F, the High Priest's own nephew, whom we have been keeping. Walk the deacon to the exchange point on the plaza – he will follow you if you ask nicely. When the deacon is on the plaza, they release Weiss. Persuade Weiss to come with you and walk him out. Expect the Church to cheat. We certainly would.",
+	"player_faction": "eurocorp",
+	"campaign": "eurocorp",
+	"campaign_order": 18,
+	"world_city": "cairo",
+	"city": {
+		"blocks": {},
+		"props": [
+			{
+				"id": "20C9",
+				"kind": "planter",
+				"pos": [
+					-48.0,
+					0.0,
+					-18.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20CA",
+				"kind": "planter",
+				"pos": [
+					8.0,
+					0.0,
+					-18.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20CB",
+				"kind": "planter",
+				"pos": [
+					-48.0,
+					0.0,
+					38.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20CC",
+				"kind": "planter",
+				"pos": [
+					8.0,
+					0.0,
+					38.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20CD",
+				"kind": "bench",
+				"pos": [
+					-40.0,
+					0.0,
+					0.0
+				],
+				"yaw": 90.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20CE",
+				"kind": "bench",
+				"pos": [
+					0.0,
+					0.0,
+					0.0
+				],
+				"yaw": 270.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20CF",
+				"kind": "bench",
+				"pos": [
+					-40.0,
+					0.0,
+					22.0
+				],
+				"yaw": 90.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D0",
+				"kind": "bench",
+				"pos": [
+					0.0,
+					0.0,
+					22.0
+				],
+				"yaw": 270.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D1",
+				"kind": "street_light",
+				"pos": [
+					-20.0,
+					0.0,
+					32.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D2",
+				"kind": "street_light",
+				"pos": [
+					-45.0,
+					0.0,
+					10.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D3",
+				"kind": "street_light",
+				"pos": [
+					5.0,
+					0.0,
+					10.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D4",
+				"kind": "vending",
+				"pos": [
+					28.0,
+					0.0,
+					-16.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D5",
+				"kind": "vending",
+				"pos": [
+					28.0,
+					0.0,
+					40.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D6",
+				"kind": "vending",
+				"pos": [
+					88.0,
+					0.0,
+					0.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D7",
+				"kind": "vending",
+				"pos": [
+					148.0,
+					0.0,
+					72.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D8",
+				"kind": "steam_vent",
+				"pos": [
+					50.0,
+					0.0,
+					10.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20D9",
+				"kind": "steam_vent",
+				"pos": [
+					110.0,
+					0.0,
+					-60.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20DA",
+				"kind": "bin",
+				"pos": [
+					88.0,
+					0.0,
+					70.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			},
+			{
+				"id": "20DB",
+				"kind": "bag",
+				"pos": [
+					89.0,
+					0.0,
+					71.0
+				],
+				"yaw": 0.0,
+				"spawn": "start"
+			}
+		],
+		"removed": [],
+		"objects": [
+			{
+				"id": "20C0",
+				"asset": "swo_0020",
+				"pos": [
+					-122.0,
+					0.0,
+					-8.0
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C1",
+				"asset": "swo_0020",
+				"pos": [
+					-122.0,
+					0.0,
+					28.0
+				],
+				"yaw": 90.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C2",
+				"asset": "swo_0084",
+				"pos": [
+					-180.0,
+					0.0,
+					-8.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C3",
+				"asset": "swo_0084",
+				"pos": [
+					-180.0,
+					0.0,
+					28.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C4",
+				"asset": "swo_0049",
+				"pos": [
+					-150.0,
+					0.0,
+					-5.5
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C5",
+				"asset": "swo_0049",
+				"pos": [
+					-150.0,
+					0.0,
+					25.5
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": true,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C6",
+				"asset": "swo_0020",
+				"pos": [
+					-20.0,
+					0.0,
+					-14.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C7",
+				"asset": "swo_0194",
+				"pos": [
+					12.0,
+					30.0,
+					65.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			},
+			{
+				"id": "20C8",
+				"asset": "swo_0089",
+				"pos": [
+					-77.0,
+					0.0,
+					68.0
+				],
+				"yaw": 0.0,
+				"scale": 1.0,
+				"indestructible": false,
+				"physics": "static",
+				"spawn": "start"
+			}
+		],
+		"streets": {},
+		"terrain": {},
+		"surface": {
+			"cell": 2.0,
+			"size": 402,
+			"encoding": "u8-deflate-b64",
+			"data": "eNrt2TESABAMRcHE/Q+tUxlpkd0DKP5rGBEAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADvGTUjKaKIIoqgiCIoogiKKKKIIiiiCIoogiKKoIgiiiiCIoqgiCIoogiKKKKIIiiiCIoogiKKoIgiiiiCIoqgiCIookh5Rh7ZWBFFFFFEEUUUUUQRRfBCVARFFEERRRRRRBFFFEERRVBEERRRRBFFUEQRFFEERRRBEUUUUQRFFEERRVBEERRRRBFFUEQRFFEERQAAAAAAAPiHHytFUEQRFFEERRRRRBEUUQRFFEERRVBEEUUUQRFFUEQRFFEERRRRRBEUUQRFFEERRVBEEUUUQRFFUKRnkVxsp4giiiiCIoqgiCLcVCR3jKyIIooooogiiiji9qsIiiiCIoqgiCKKKKKIIoqgiCIo0rYIiiiiiCIoogiKKIIiiqCIIooAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAADQzQTVWzC9"
+		},
+		"base": "freeform",
+		"layout": {
+			"v": 1,
+			"map": {
+				"size": 340.0,
+				"ground": "concrete"
+			},
+			"nodes": [
+				{
+					"id": "2001",
+					"p": [
+						-100.0,
+						-170.0
+					]
+				},
+				{
+					"id": "2002",
+					"p": [
+						-100.0,
+						-30.0
+					]
+				},
+				{
+					"id": "2003",
+					"p": [
+						-100.0,
+						10.0
+					]
+				},
+				{
+					"id": "2004",
+					"p": [
+						-100.0,
+						50.0
+					]
+				},
+				{
+					"id": "2005",
+					"p": [
+						-100.0,
+						170.0
+					]
+				},
+				{
+					"id": "2006",
+					"p": [
+						-185.0,
+						10.0
+					]
+				},
+				{
+					"id": "2007",
+					"p": [
+						-60.0,
+						-30.0
+					]
+				},
+				{
+					"id": "2008",
+					"p": [
+						-60.0,
+						10.0
+					]
+				},
+				{
+					"id": "2009",
+					"p": [
+						-60.0,
+						50.0
+					]
+				},
+				{
+					"id": "200A",
+					"p": [
+						20.0,
+						-30.0
+					]
+				},
+				{
+					"id": "200B",
+					"p": [
+						20.0,
+						50.0
+					]
+				},
+				{
+					"id": "200C",
+					"p": [
+						20.0,
+						10.0
+					]
+				},
+				{
+					"id": "200D",
+					"p": [
+						20.0,
+						-170.0
+					]
+				},
+				{
+					"id": "200E",
+					"p": [
+						20.0,
+						-90.0
+					]
+				},
+				{
+					"id": "200F",
+					"p": [
+						20.0,
+						110.0
+					]
+				},
+				{
+					"id": "2010",
+					"p": [
+						20.0,
+						170.0
+					]
+				},
+				{
+					"id": "2011",
+					"p": [
+						80.0,
+						-170.0
+					]
+				},
+				{
+					"id": "2012",
+					"p": [
+						80.0,
+						-90.0
+					]
+				},
+				{
+					"id": "2013",
+					"p": [
+						80.0,
+						-30.0
+					]
+				},
+				{
+					"id": "2014",
+					"p": [
+						80.0,
+						10.0
+					]
+				},
+				{
+					"id": "2015",
+					"p": [
+						80.0,
+						50.0
+					]
+				},
+				{
+					"id": "2016",
+					"p": [
+						80.0,
+						110.0
+					]
+				},
+				{
+					"id": "2017",
+					"p": [
+						80.0,
+						170.0
+					]
+				},
+				{
+					"id": "2018",
+					"p": [
+						140.0,
+						-170.0
+					]
+				},
+				{
+					"id": "2019",
+					"p": [
+						140.0,
+						-90.0
+					]
+				},
+				{
+					"id": "201A",
+					"p": [
+						140.0,
+						-30.0
+					]
+				},
+				{
+					"id": "201B",
+					"p": [
+						140.0,
+						10.0
+					]
+				},
+				{
+					"id": "201C",
+					"p": [
+						140.0,
+						50.0
+					]
+				},
+				{
+					"id": "201D",
+					"p": [
+						140.0,
+						110.0
+					]
+				},
+				{
+					"id": "201E",
+					"p": [
+						140.0,
+						170.0
+					]
+				},
+				{
+					"id": "201F",
+					"p": [
+						170.0,
+						-90.0
+					]
+				},
+				{
+					"id": "2020",
+					"p": [
+						170.0,
+						-30.0
+					]
+				},
+				{
+					"id": "2021",
+					"p": [
+						170.0,
+						10.0
+					]
+				},
+				{
+					"id": "2022",
+					"p": [
+						170.0,
+						50.0
+					]
+				},
+				{
+					"id": "2023",
+					"p": [
+						170.0,
+						110.0
+					]
+				}
+			],
+			"roads": [
+				{
+					"id": "2024",
+					"a": "2001",
+					"b": "2002",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2000
+				},
+				{
+					"id": "2025",
+					"a": "2002",
+					"b": "2003",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2001
+				},
+				{
+					"id": "2026",
+					"a": "2003",
+					"b": "2004",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2002
+				},
+				{
+					"id": "2027",
+					"a": "2004",
+					"b": "2005",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2003
+				},
+				{
+					"id": "2028",
+					"a": "2006",
+					"b": "2003",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						0,
+						1
+					],
+					"marks": true,
+					"seed": 2004
+				},
+				{
+					"id": "2029",
+					"a": "2002",
+					"b": "2007",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2005
+				},
+				{
+					"id": "202A",
+					"a": "2007",
+					"b": "200A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2006
+				},
+				{
+					"id": "202B",
+					"a": "2004",
+					"b": "2009",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2007
+				},
+				{
+					"id": "202C",
+					"a": "2009",
+					"b": "200B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2008
+				},
+				{
+					"id": "202D",
+					"a": "2007",
+					"b": "2008",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2009
+				},
+				{
+					"id": "202E",
+					"a": "2008",
+					"b": "2009",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2010
+				},
+				{
+					"id": "202F",
+					"a": "2003",
+					"b": "2008",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2011
+				},
+				{
+					"id": "2030",
+					"a": "200D",
+					"b": "200E",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2012
+				},
+				{
+					"id": "2031",
+					"a": "200E",
+					"b": "200A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2013
+				},
+				{
+					"id": "2032",
+					"a": "200A",
+					"b": "200C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2014
+				},
+				{
+					"id": "2033",
+					"a": "200C",
+					"b": "200B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2015
+				},
+				{
+					"id": "2034",
+					"a": "200B",
+					"b": "200F",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2016
+				},
+				{
+					"id": "2035",
+					"a": "200F",
+					"b": "2010",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2017
+				},
+				{
+					"id": "2036",
+					"a": "2011",
+					"b": "2012",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2018
+				},
+				{
+					"id": "2037",
+					"a": "2012",
+					"b": "2013",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2019
+				},
+				{
+					"id": "2038",
+					"a": "2013",
+					"b": "2014",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2020
+				},
+				{
+					"id": "2039",
+					"a": "2014",
+					"b": "2015",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2021
+				},
+				{
+					"id": "203A",
+					"a": "2015",
+					"b": "2016",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2022
+				},
+				{
+					"id": "203B",
+					"a": "2016",
+					"b": "2017",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2023
+				},
+				{
+					"id": "203C",
+					"a": "2018",
+					"b": "2019",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2024
+				},
+				{
+					"id": "203D",
+					"a": "2019",
+					"b": "201A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2025
+				},
+				{
+					"id": "203E",
+					"a": "201A",
+					"b": "201B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2026
+				},
+				{
+					"id": "203F",
+					"a": "201B",
+					"b": "201C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2027
+				},
+				{
+					"id": "2040",
+					"a": "201C",
+					"b": "201D",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2028
+				},
+				{
+					"id": "2041",
+					"a": "201D",
+					"b": "201E",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2029
+				},
+				{
+					"id": "2042",
+					"a": "200E",
+					"b": "2012",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2030
+				},
+				{
+					"id": "2043",
+					"a": "2012",
+					"b": "2019",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2031
+				},
+				{
+					"id": "2044",
+					"a": "2019",
+					"b": "201F",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2032
+				},
+				{
+					"id": "2045",
+					"a": "200A",
+					"b": "2013",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2033
+				},
+				{
+					"id": "2046",
+					"a": "2013",
+					"b": "201A",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2034
+				},
+				{
+					"id": "2047",
+					"a": "201A",
+					"b": "2020",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2035
+				},
+				{
+					"id": "2048",
+					"a": "200C",
+					"b": "2014",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2036
+				},
+				{
+					"id": "2049",
+					"a": "2014",
+					"b": "201B",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2037
+				},
+				{
+					"id": "204A",
+					"a": "201B",
+					"b": "2021",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 16.0,
+					"lanes": [
+						2,
+						2
+					],
+					"walk": [
+						7.0,
+						7.0
+					],
+					"lamps": 22.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2038
+				},
+				{
+					"id": "204B",
+					"a": "200B",
+					"b": "2015",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2039
+				},
+				{
+					"id": "204C",
+					"a": "2015",
+					"b": "201C",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2040
+				},
+				{
+					"id": "204D",
+					"a": "201C",
+					"b": "2022",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2041
+				},
+				{
+					"id": "204E",
+					"a": "200F",
+					"b": "2016",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2042
+				},
+				{
+					"id": "204F",
+					"a": "2016",
+					"b": "201D",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2043
+				},
+				{
+					"id": "2050",
+					"a": "201D",
+					"b": "2023",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2044
+				},
+				{
+					"id": "2051",
+					"a": "200A",
+					"b": "2012",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2045
+				},
+				{
+					"id": "2052",
+					"a": "200B",
+					"b": "2016",
+					"pts": [],
+					"sharp": [],
+					"preset": "street",
+					"w": 9.0,
+					"lanes": [
+						1,
+						1
+					],
+					"walk": [
+						5.5,
+						5.5
+					],
+					"lamps": 30.0,
+					"cross": [
+						1,
+						1
+					],
+					"marks": true,
+					"seed": 2046
+				}
+			],
+			"houses": [
+				{
+					"id": "2053",
+					"p": [
+						98.0,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 28824,
+					"anchor": {}
+				},
+				{
+					"id": "2054",
+					"p": [
+						109.0,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 43863,
+					"anchor": {}
+				},
+				{
+					"id": "2055",
+					"p": [
+						121.0,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 93917,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2056",
+					"p": [
+						97.0,
+						-74.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 60683,
+					"anchor": {}
+				},
+				{
+					"id": "2057",
+					"p": [
+						109.0,
+						-74.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 19664,
+					"anchor": {}
+				},
+				{
+					"id": "2058",
+					"p": [
+						122.0,
+						-74.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						15.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 64098,
+					"anchor": {}
+				},
+				{
+					"id": "2059",
+					"p": [
+						99.0,
+						-46.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 1203,
+					"anchor": {}
+				},
+				{
+					"id": "205A",
+					"p": [
+						110.5,
+						-46.0
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 91303,
+					"anchor": {}
+				},
+				{
+					"id": "205B",
+					"p": [
+						121.5,
+						-46.0
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						18.0,
+						12.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 82314,
+					"anchor": {}
+				},
+				{
+					"id": "205C",
+					"p": [
+						96.5,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 82559,
+					"anchor": {}
+				},
+				{
+					"id": "205D",
+					"p": [
+						106.5,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						18.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 59466,
+					"anchor": {}
+				},
+				{
+					"id": "205E",
+					"p": [
+						120.0,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 30453,
+					"anchor": {}
+				},
+				{
+					"id": "205F",
+					"p": [
+						97.5,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						18.0,
+						13.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 22670,
+					"anchor": {}
+				},
+				{
+					"id": "2060",
+					"p": [
+						109.0,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						18.0,
+						13.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 95544,
+					"anchor": {}
+				},
+				{
+					"id": "2061",
+					"p": [
+						121.5,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						15.0,
+						13.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 31739,
+					"anchor": {}
+				},
+				{
+					"id": "2062",
+					"p": [
+						98.0,
+						67.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 15935,
+					"anchor": {}
+				},
+				{
+					"id": "2063",
+					"p": [
+						109.0,
+						67.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 91478,
+					"anchor": {}
+				},
+				{
+					"id": "2064",
+					"p": [
+						121.0,
+						67.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 80193,
+					"anchor": {}
+				},
+				{
+					"id": "2065",
+					"p": [
+						97.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 14260,
+					"anchor": {}
+				},
+				{
+					"id": "2066",
+					"p": [
+						109.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 5408,
+					"anchor": {}
+				},
+				{
+					"id": "2067",
+					"p": [
+						122.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 94304,
+					"anchor": {}
+				},
+				{
+					"id": "2068",
+					"p": [
+						99.0,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						16.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 8715,
+					"anchor": {}
+				},
+				{
+					"id": "2069",
+					"p": [
+						110.5,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 95083,
+					"anchor": {}
+				},
+				{
+					"id": "206A",
+					"p": [
+						121.5,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						18.0,
+						16.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 11647,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "206B",
+					"p": [
+						160.0,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 52920,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "206C",
+					"p": [
+						157.0,
+						-74.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 34306,
+					"anchor": {}
+				},
+				{
+					"id": "206D",
+					"p": [
+						165.0,
+						-74.0
+					],
+					"yaw": 0.0,
+					"size": [
+						6.0,
+						21.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 59603,
+					"anchor": {}
+				},
+				{
+					"id": "206E",
+					"p": [
+						160.0,
+						-46.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						21.0,
+						12.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 13325,
+					"anchor": {}
+				},
+				{
+					"id": "206F",
+					"p": [
+						156.5,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 44054,
+					"anchor": {}
+				},
+				{
+					"id": "2070",
+					"p": [
+						164.5,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						7.0,
+						18.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 92834,
+					"anchor": {}
+				},
+				{
+					"id": "2071",
+					"p": [
+						160.0,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						18.0,
+						13.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 32807,
+					"anchor": {}
+				},
+				{
+					"id": "2072",
+					"p": [
+						160.0,
+						67.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 24492,
+					"anchor": {}
+				},
+				{
+					"id": "2073",
+					"p": [
+						157.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 85414,
+					"anchor": {}
+				},
+				{
+					"id": "2074",
+					"p": [
+						165.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						6.0,
+						21.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 73433,
+					"anchor": {}
+				},
+				{
+					"id": "2075",
+					"p": [
+						160.0,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						21.0,
+						16.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 21604,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "2076",
+					"p": [
+						36.5,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 47991,
+					"anchor": {}
+				},
+				{
+					"id": "2077",
+					"p": [
+						46.5,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						11.0,
+						18.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 91923,
+					"anchor": {}
+				},
+				{
+					"id": "2078",
+					"p": [
+						60.0,
+						-107.0
+					],
+					"yaw": 0.0,
+					"size": [
+						16.0,
+						18.0,
+						14.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 25989,
+					"anchor": {}
+				},
+				{
+					"id": "2079",
+					"p": [
+						37.0,
+						-74.5
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						18.0,
+						11.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 45172,
+					"anchor": {}
+				},
+				{
+					"id": "207A",
+					"p": [
+						63.0,
+						-46.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						18.0,
+						12.0
+					],
+					"type": "nudelbar",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 44348,
+					"anchor": {}
+				},
+				{
+					"id": "207B",
+					"p": [
+						37.0,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 23980,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "207C",
+					"p": [
+						49.0,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						14.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 9371,
+					"anchor": {}
+				},
+				{
+					"id": "207D",
+					"p": [
+						62.0,
+						-12.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 42433,
+					"anchor": {}
+				},
+				{
+					"id": "207E",
+					"p": [
+						39.0,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						13.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 81837,
+					"anchor": {},
+					"basement": 1
+				},
+				{
+					"id": "207F",
+					"p": [
+						50.5,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						9.0,
+						15.0,
+						13.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 29447,
+					"anchor": {}
+				},
+				{
+					"id": "2080",
+					"p": [
+						61.5,
+						31.5
+					],
+					"yaw": 0.0,
+					"size": [
+						13.0,
+						18.0,
+						13.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 78548,
+					"anchor": {}
+				},
+				{
+					"id": "2081",
+					"p": [
+						64.0,
+						67.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						15.0,
+						14.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 53430,
+					"anchor": {}
+				},
+				{
+					"id": "2082",
+					"p": [
+						36.0,
+						93.0
+					],
+					"yaw": 0.0,
+					"size": [
+						8.0,
+						18.0,
+						14.0
+					],
+					"type": "arkade",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 17715,
+					"anchor": {}
+				},
+				{
+					"id": "2083",
+					"p": [
+						38.0,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						12.0,
+						18.0,
+						16.0
+					],
+					"type": "armoury",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 5623,
+					"anchor": {}
+				},
+				{
+					"id": "2084",
+					"p": [
+						49.0,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						10.0,
+						15.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 47189,
+					"anchor": {}
+				},
+				{
+					"id": "2085",
+					"p": [
+						61.0,
+						128.0
+					],
+					"yaw": 0.0,
+					"size": [
+						14.0,
+						21.0,
+						16.0
+					],
+					"type": "pfandhaus",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 85872,
+					"anchor": {}
+				},
+				{
+					"id": "2086",
+					"p": [
+						-20.0,
+						-62.0
+					],
+					"yaw": 0.0,
+					"size": [
+						60.0,
+						12.0,
+						36.0
+					],
+					"type": "",
+					"door": {
+						"side": 0,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "regierung",
+					"seed": 18795,
+					"anchor": {}
+				},
+				{
+					"id": "2087",
+					"p": [
+						-20.0,
+						80.0
+					],
+					"yaw": 0.0,
+					"size": [
+						58.0,
+						39.0,
+						34.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "regierung",
+					"seed": 61676,
+					"anchor": {}
+				},
+				{
+					"id": "2088",
+					"p": [
+						-76.0,
+						-70.0
+					],
+					"yaw": 0.0,
+					"size": [
+						50.0,
+						45.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "zentrum",
+					"seed": 58610,
+					"anchor": {}
+				},
+				{
+					"id": "2089",
+					"p": [
+						-77.0,
+						82.0
+					],
+					"yaw": 0.0,
+					"size": [
+						22.0,
+						6.0,
+						12.0
+					],
+					"type": "",
+					"door": {
+						"side": 3,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "tempel",
+					"seed": 78443,
+					"anchor": {}
+				},
+				{
+					"id": "208A",
+					"p": [
+						-55.0,
+						140.0
+					],
+					"yaw": 0.0,
+					"size": [
+						24.0,
+						9.0,
+						18.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "regierung",
+					"seed": 49163,
+					"anchor": {}
+				},
+				{
+					"id": "208B",
+					"p": [
+						-8.0,
+						145.0
+					],
+					"yaw": 0.0,
+					"size": [
+						26.0,
+						12.0,
+						16.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "regierung",
+					"seed": 14969,
+					"anchor": {}
+				},
+				{
+					"id": "208C",
+					"p": [
+						-40.0,
+						-140.0
+					],
+					"yaw": 0.0,
+					"size": [
+						30.0,
+						54.0,
+						30.0
+					],
+					"type": "",
+					"door": {
+						"side": 2,
+						"off": 0.0
+					},
+					"roof": "auto",
+					"faction": "",
+					"district": "regierung",
+					"seed": 62378,
+					"anchor": {}
+				}
+			],
+			"faces": [
+				{
+					"id": "208D",
+					"at": [
+						-20.0,
+						10.0
+					],
+					"fill": "paved"
+				},
+				{
+					"id": "208E",
+					"at": [
+						-30.0,
+						-120.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "208F",
+					"at": [
+						50.0,
+						-60.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2090",
+					"at": [
+						50.0,
+						80.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2091",
+					"at": [
+						-179.0,
+						-179.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2092",
+					"at": [
+						-179.0,
+						-143.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2093",
+					"at": [
+						-179.0,
+						-107.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2094",
+					"at": [
+						-179.0,
+						-71.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2095",
+					"at": [
+						-179.0,
+						-35.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2096",
+					"at": [
+						-167.0,
+						-179.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2097",
+					"at": [
+						-167.0,
+						-143.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2098",
+					"at": [
+						-167.0,
+						-107.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "2099",
+					"at": [
+						-167.0,
+						-71.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "209A",
+					"at": [
+						-167.0,
+						-35.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "209B",
+					"at": [
+						-155.0,
+						-179.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "209C",
+					"at": [
+						-155.0,
+						-143.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "209D",
+					"at": [
+						-155.0,
+						-107.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "209E",
+					"at": [
+						-155.0,
+						-71.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "209F",
+					"at": [
+						-155.0,
+						-35.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A0",
+					"at": [
+						-143.0,
+						-179.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A1",
+					"at": [
+						-143.0,
+						-143.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A2",
+					"at": [
+						-143.0,
+						-107.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A3",
+					"at": [
+						-143.0,
+						-71.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A4",
+					"at": [
+						-143.0,
+						-35.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A5",
+					"at": [
+						-131.0,
+						-179.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A6",
+					"at": [
+						-131.0,
+						-143.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A7",
+					"at": [
+						-131.0,
+						-107.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A8",
+					"at": [
+						-131.0,
+						-71.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20A9",
+					"at": [
+						-131.0,
+						-35.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20AA",
+					"at": [
+						-179.0,
+						32.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20AB",
+					"at": [
+						-179.0,
+						68.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20AC",
+					"at": [
+						-179.0,
+						104.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20AD",
+					"at": [
+						-179.0,
+						140.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20AE",
+					"at": [
+						-179.0,
+						176.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20AF",
+					"at": [
+						-167.0,
+						56.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B0",
+					"at": [
+						-167.0,
+						92.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B1",
+					"at": [
+						-167.0,
+						128.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B2",
+					"at": [
+						-167.0,
+						164.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B3",
+					"at": [
+						-155.0,
+						44.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B4",
+					"at": [
+						-155.0,
+						80.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B5",
+					"at": [
+						-155.0,
+						116.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B6",
+					"at": [
+						-155.0,
+						152.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B7",
+					"at": [
+						-143.0,
+						32.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B8",
+					"at": [
+						-143.0,
+						68.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20B9",
+					"at": [
+						-143.0,
+						104.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20BA",
+					"at": [
+						-143.0,
+						140.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20BB",
+					"at": [
+						-143.0,
+						176.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20BC",
+					"at": [
+						-131.0,
+						56.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20BD",
+					"at": [
+						-131.0,
+						92.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20BE",
+					"at": [
+						-131.0,
+						128.0
+					],
+					"fill": "ground"
+				},
+				{
+					"id": "20BF",
+					"at": [
+						-131.0,
+						164.0
+					],
+					"fill": "ground"
+				}
+			],
+			"lots": [],
+			"landmarks": [],
+			"plazas": [],
+			"skywalks": [],
+			"tunnels": [
+				{
+					"id": "20DC",
+					"a": {
+						"house": "206A",
+						"level": -1
+					},
+					"b": {
+						"house": "2075",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "20DD",
+					"a": {
+						"house": "2055",
+						"level": -1
+					},
+					"b": {
+						"house": "206B",
+						"level": -1
+					},
+					"pts": []
+				},
+				{
+					"id": "20DE",
+					"a": {
+						"house": "207B",
+						"level": -1
+					},
+					"b": {
+						"house": "207E",
+						"level": -1
+					},
+					"pts": []
+				}
+			],
+			"bridges": [
+				{
+					"id": "20E0",
+					"a": {
+						"house": "208A",
+						"level": 2
+					},
+					"b": {
+						"house": "208B",
+						"level": 2
+					},
+					"pts": []
+				},
+				{
+					"id": "20E1",
+					"a": {
+						"house": "2072",
+						"level": 3
+					},
+					"b": {
+						"house": "2073",
+						"level": 3
+					},
+					"pts": []
+				}
+			],
+			"entrances": [
+				{
+					"id": "20DF",
+					"kind": "cellar",
+					"p": [
+						126.5,
+						116.4
+					],
+					"yaw": 3.1416,
+					"to": {
+						"house": "206A",
+						"level": -1
+					}
+				}
+			],
+			"districts": {
+				"cell": 11,
+				"size": 90,
+				"encoding": "u8-deflate-b64",
+				"keys": [
+					"zentrum",
+					"finanz",
+					"vergnuegen",
+					"regierung",
+					"industrie",
+					"sport",
+					"slums",
+					"tempel",
+					"wohnen"
+				],
+				"data": ""
+			},
+			"road_v": 2
+		}
+	},
+	"world": {
+		"civilians": 1.0,
+		"traffic": 1.0,
+		"police": true,
+		"life_seed": 803273,
+		"auto_hq": false,
+		"dusk": 0.85,
+		"scenes": [
+			{
+				"kind": "food_stall",
+				"pos": [
+					40.0,
+					-14.0
+				],
+				"yaw": 180.0
+			},
+			{
+				"kind": "food_stall",
+				"pos": [
+					110.0,
+					34.0
+				],
+				"yaw": 0.0
+			},
+			{
+				"kind": "preacher",
+				"pos": [
+					30.0,
+					2.0
+				],
+				"yaw": 270.0
+			},
+			{
+				"kind": "argument",
+				"pos": [
+					110.0,
+					-86.0
+				],
+				"yaw": 0.0
+			},
+			{
+				"kind": "boombox",
+				"pos": [
+					110.0,
+					106.0
+				],
+				"yaw": 180.0
+			}
+		]
+	},
+	"squad": [
+		{
+			"pos": [
+				-92.4,
+				0.1,
+				150.0
+			],
+			"level": 0,
+			"yaw": 180.0,
+			"weapons": [
+				"minigun",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-90.8,
+				0.1,
+				150.0
+			],
+			"level": 0,
+			"yaw": 180.0,
+			"weapons": [
+				"pulse_laser",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-89.2,
+				0.1,
+				150.0
+			],
+			"level": 0,
+			"yaw": 180.0,
+			"weapons": [
+				"long_range_rifle",
+				"uzi"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		},
+		{
+			"pos": [
+				-87.6,
+				0.1,
+				150.0
+			],
+			"level": 0,
+			"yaw": 180.0,
+			"weapons": [
+				"persuadertron_2",
+				"uzi",
+				"medikit"
+			],
+			"disguise": "",
+			"disguise_unit": "",
+			"disguise_seconds": 0.0
+		}
+	],
+	"units": [
+		{
+			"id": "6B2F",
+			"kind": "person",
+			"role": "priest",
+			"weapon": "",
+			"pos": [
+				-87.0,
+				0.1,
+				144.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 22.0,
+			"health": 2.5,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [],
+			"breaks": false
+		},
+		{
+			"id": "0A17",
+			"kind": "person",
+			"role": "doctor",
+			"weapon": "",
+			"pos": [
+				-12.0,
+				0.1,
+				6.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 22.0,
+			"health": 2.5,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [],
+			"breaks": false
+		},
+		{
+			"id": "20E2",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "uzi",
+			"pos": [
+				-7.8,
+				0.1,
+				4.0
+			],
+			"level": 0,
+			"yaw": 323.4801636978724,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20E3",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "uzi",
+			"pos": [
+				-11.1,
+				0.1,
+				5.91
+			],
+			"level": 0,
+			"yaw": 111.9327968980103,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20E4",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "uzi",
+			"pos": [
+				-11.1,
+				0.1,
+				2.09
+			],
+			"level": 0,
+			"yaw": 147.365397262538,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 24.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "B5A1",
+			"kind": "person",
+			"role": "civilian",
+			"weapon": "uzi",
+			"pos": [
+				-26.0,
+				0.1,
+				16.0
+			],
+			"level": 0,
+			"yaw": 0.0,
+			"team": "neutral",
+			"behavior": "guard",
+			"alert": 22.0,
+			"health": 1.0,
+			"spawn": "start",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": [],
+			"breaks": false
+		},
+		{
+			"id": "20E5",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "uzi",
+			"pos": [
+				162.2,
+				0.1,
+				-150.0
+			],
+			"level": 0,
+			"yaw": 110.80378230273318,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20E6",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "minigun",
+			"pos": [
+				160.0,
+				0.1,
+				-147.8
+			],
+			"level": 0,
+			"yaw": 258.4827636796317,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20E7",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "flamer",
+			"pos": [
+				157.8,
+				0.1,
+				-150.0
+			],
+			"level": 0,
+			"yaw": 18.58108403227748,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20E8",
+			"kind": "person",
+			"role": "zealot",
+			"weapon": "uzi",
+			"pos": [
+				160.0,
+				0.1,
+				-152.2
+			],
+			"level": 0,
+			"yaw": 185.12506176588252,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20E9",
+			"kind": "person",
+			"role": "punk",
+			"weapon": "uzi",
+			"pos": [
+				162.2,
+				0.1,
+				150.0
+			],
+			"level": 0,
+			"yaw": 67.61279611636368,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20EA",
+			"kind": "person",
+			"role": "punk",
+			"weapon": "launcher",
+			"pos": [
+				160.0,
+				0.1,
+				152.2
+			],
+			"level": 0,
+			"yaw": 130.85393989983433,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20EB",
+			"kind": "person",
+			"role": "punk",
+			"weapon": "uzi",
+			"pos": [
+				157.8,
+				0.1,
+				150.0
+			],
+			"level": 0,
+			"yaw": 227.51189624818434,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		},
+		{
+			"id": "20EC",
+			"kind": "person",
+			"role": "punk",
+			"weapon": "launcher",
+			"pos": [
+				160.0,
+				0.1,
+				147.8
+			],
+			"level": 0,
+			"yaw": 40.042405315400096,
+			"team": "hostile",
+			"behavior": "guard",
+			"alert": 45.0,
+			"health": 1.0,
+			"spawn": "script",
+			"patrol": {
+				"mode": "loop",
+				"run": false,
+				"points": []
+			},
+			"access": []
+		}
+	],
+	"items": [],
+	"zones": [
+		{
+			"id": "20ED",
+			"name": "EXCHANGE POINT",
+			"pos": [
+				-20.0,
+				0.1,
+				10.0
+			],
+			"level": 0,
+			"radius": 7.0
+		},
+		{
+			"id": "20EE",
+			"name": "EXTRACT",
+			"pos": [
+				-90.0,
+				0.1,
+				-150.0
+			],
+			"level": 0,
+			"radius": 8.0
+		}
+	],
+	"cutscenes": [
+		{
+			"id": "20F0",
+			"name": "INTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						-20.0,
+						0.1,
+						10.0
+					],
+					"zoom": 40.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 6.0,
+					"text": "ANALYST: Plaza is quiet. Too quiet. Their snipers are up – ours too.",
+					"follow": "",
+					"audio": "res://missions/audio/ec18_the_prisoner_exchange/intro_01.mp3",
+					"audio_volume": 0.0,
+					"audio_wait": true
+				}
+			]
+		},
+		{
+			"id": "20F8",
+			"name": "OUTRO",
+			"letterbox": true,
+			"music": "",
+			"music_volume": 0.0,
+			"shots": [
+				{
+					"pos": [
+						-90.0,
+						0.1,
+						-150.0
+					],
+					"zoom": 20.0,
+					"yaw": 35.0,
+					"pitch": 50.0,
+					"move": 2.0,
+					"hold": 11.2,
+					"text": "DR. ANTON WEISS: Your machine fired that shot, young man. Nobody pulled the trigger. That is what we built. That is what the Codex was meant to stop.",
+					"follow": "",
+					"audio": "",
+					"audio_volume": 0.0,
+					"audio_wait": false
+				}
+			]
+		}
+	],
+	"objectives": [
+		{
+			"id": "20F2",
+			"text": "BRING DEACON 6B2F TO THE EXCHANGE POINT",
+			"mode": "all",
+			"when": [
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "6B2F",
+					"zone": "20ED"
+				}
+			]
+		},
+		{
+			"id": "20F3",
+			"text": "TAKE DR. WEISS",
+			"mode": "all",
+			"when": [
+				{
+					"if": "persuaded",
+					"not": false,
+					"unit": "0A17"
+				}
+			]
+		},
+		{
+			"id": "20F4",
+			"text": "GET WEISS TO EXTRACT",
+			"mode": "all",
+			"when": [
+				{
+					"if": "in_zone",
+					"not": false,
+					"who": "0A17",
+					"zone": "20EE"
+				}
+			]
+		}
+	],
+	"fail": [
+		{
+			"if": "agents_dead",
+			"not": false
+		}
+	],
+	"rules": [
+		{
+			"id": "20F1",
+			"name": "INTRO",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "start",
+					"not": false
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "20F0"
+				}
+			]
+		},
+		{
+			"id": "20F5",
+			"name": "EXCHANGE",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "20F2"
+				}
+			],
+			"do": [
+				{
+					"do": "spawn",
+					"units": [
+						"0A17",
+						"20E2",
+						"20E3",
+						"20E4"
+					],
+					"objects": [],
+					"items": [],
+					"effect": "none"
+				},
+				{
+					"do": "wait",
+					"seconds": 3.0
+				},
+				{
+					"do": "remove",
+					"units": [
+						"6B2F",
+						"20E2",
+						"20E3",
+						"20E4"
+					],
+					"objects": [],
+					"items": [],
+					"effect": "flash"
+				},
+				{
+					"do": "message",
+					"text": "DEACON 6B2F: Tell your Director that God keeps better records than EuroCorp."
+				}
+			]
+		},
+		{
+			"id": "20F6",
+			"name": "FIRST SHOT",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "20F3"
+				}
+			],
+			"do": [
+				{
+					"do": "wait",
+					"seconds": 3.0
+				},
+				{
+					"do": "kill",
+					"units": [
+						"B5A1"
+					]
+				},
+				{
+					"do": "spawn",
+					"units": [
+						"20E5",
+						"20E6",
+						"20E7",
+						"20E8",
+						"20E9",
+						"20EA",
+						"20EB",
+						"20EC"
+					],
+					"objects": [],
+					"items": [],
+					"effect": "flash"
+				},
+				{
+					"do": "move",
+					"unit": "20E5",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20E6",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20E7",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20E8",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20E9",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20EA",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20EB",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "move",
+					"unit": "20EC",
+					"zone": "20EE",
+					"run": true
+				},
+				{
+					"do": "message",
+					"text": "ANALYST: Shots fired! Not ours! The first shot came from a bystander – UTOPIA-guided. His implant received a command from an automated threat model. Nobody signed it."
+				},
+				{
+					"do": "sound",
+					"file": "res://missions/audio/ec18_the_prisoner_exchange/radio_02.mp3",
+					"where": "everywhere",
+					"zone": "",
+					"object": "",
+					"volume": 0.0,
+					"wait": false
+				}
+			]
+		},
+		{
+			"id": "20F7",
+			"name": "WEISS DEAD",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "0A17"
+				}
+			],
+			"do": [
+				{
+					"do": "fail",
+					"text": "DR. WEISS IS DEAD"
+				}
+			]
+		},
+		{
+			"id": "20F9",
+			"name": "VICTORY",
+			"once": true,
+			"mode": "all",
+			"enabled": true,
+			"when": [
+				{
+					"if": "objective",
+					"not": false,
+					"objective": "20F4"
+				}
+			],
+			"do": [
+				{
+					"do": "cutscene",
+					"cutscene": "20F8"
+				},
+				{
+					"do": "win",
+					"text": "MISSION COMPLETE"
+				}
+			]
+		},
+		{
+			"id": "F100",
+			"name": "DEACON LOST",
+			"when": [
+				{
+					"if": "dead",
+					"not": false,
+					"unit": "6B2F"
+				},
+				{
+					"if": "objective",
+					"not": true,
+					"objective": "20F2"
+				}
+			],
+			"do": [
+				{
+					"do": "fail",
+					"text": "THE DEACON DIED BEFORE THE EXCHANGE · KEEP HIM SAFE UNTIL THE PLAZA"
+				}
+			],
+			"enabled": true,
+			"mode": "all",
+			"once": true
+		}
+	],
+	"brief": {
+		"codename": "OPERATION FAIR TRADE",
+		"sender": "EUROCORP COMMAND",
+		"location": "CAIRO · QASR AL-NIL PLAZA",
+		"time": "06:00 LOCAL",
+		"threat": "auto",
+		"music": "",
+		"music_volume": 0.0,
+		"voice": "res://missions/audio/ec18_the_prisoner_exchange/briefing.mp3",
+		"voice_volume": 0.0,
+		"show": {
+			"objectives": true,
+			"defeat": true,
+			"enemies": true,
+			"squad": true,
+			"map": true,
+			"targets": true
+		},
+		"pages": [],
+		"dossiers": [
+			{
+				"id": "20EF",
+				"thing": "6B2F",
+				"title": "DEACON 6B2F",
+				"text": "Nephew of the High Priest. Our prisoner for 31 days.",
+				"image": ""
+			}
+		],
+		"markers": [],
+		"map": {
+			"auto": true,
+			"center": [
+				0.0,
+				0.0
+			],
+			"size": 240.0
+		},
+		"armoury": {
+			"choose": true,
+			"weapons": [],
+			"max": 4,
+			"escort_gear": "persuadertron_2"
+		}
+	},
+	"reward": {
+		"credits": -1,
+		"replay_percent": 25,
+		"weapons": [],
+		"penalties": {
+			"civilian_killed": 250,
+			"civilian_hurt": 50,
+			"building": 600,
+			"property": 100
+		}
+	},
+	"editor": {
+		"camera": {
+			"pivot": [
+				-90.0,
+				0.0,
+				150.0
+			],
+			"yaw": 0.0,
+			"pitch": 55.0,
+			"distance": 170.0
+		}
+	}
+}
