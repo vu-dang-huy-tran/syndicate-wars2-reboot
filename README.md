@@ -2,66 +2,67 @@
   <img src="assets/ui/syndicate_icon.png" alt="" width="90">
 </p>
 <h1 align="center">Syndicate Wars 2 · Reboot</h1>
-<p align="center"><strong>Vier Agenten. Zwei Kampagnen. Wem gehört die Stadt?</strong></p>
+<p align="center"><strong>Four agents. Two campaigns. Who owns the city?</strong></p>
 <p align="center">
-  <a href="https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot/releases/latest/download/SyndicateWars2-Windows-x64.zip"><strong>↓ Windows x64 herunterladen</strong></a>
-  &nbsp; · &nbsp; <a href="#spielaufnahmen">Spielaufnahmen</a>
-  &nbsp; · &nbsp; <a href="#erster-einsatz">Erster Einsatz</a>
-  &nbsp; · &nbsp; <a href="#entwicklung">Entwicklung</a>
+  <a href="https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot/releases/latest/download/SyndicateWars2-Windows-x64.zip"><strong>↓ Download for Windows x64</strong></a>
+  &nbsp; · &nbsp; <a href="#gameplay">Gameplay</a>
+  &nbsp; · &nbsp; <a href="#first-mission">First mission</a>
+  &nbsp; · &nbsp; <a href="#build-from-source">Build from source</a>
+  &nbsp; · &nbsp; <a href="README.de.md">Deutsch</a>
 </p>
 
-[![New York bei Nacht. Der EuroCorp-Trupp zieht im Regen an den Leuchtreklamen von Sektor 17 vorbei.](docs/media/sector-17.png)](docs/media/nyc.mp4)
+[![A four-agent EuroCorp squad on a rain-soaked street in New York's Sector 17. Play the New York clip.](docs/media/sector-17.png)](docs/media/nyc.mp4)
 
-**New York, Sektor 17.** Dr. Elias Voss hat das Labor mit seiner Forschung verlassen. EuroCorp will beides zurück. Zwischen deinem Trupp und der letzten bekannten Adresse liegen eine belebte Kreuzung und die Wachen am Versteck. Wie du Voss zur Rückkehr bewegst, ist deine Entscheidung.
+**New York, Sector 17.** Dr. Elias Voss walked out of a EuroCorp lab with classified research. The company wants both back. His safehouse is across town, the streets are crowded, and there are guards at the door. You have four agents and a Persuadertron. How do you get him out?
 
-In diesem inoffiziellen Fanprojekt steuerst du vier Agenten in isometrischer Echtzeit. Spiele **20 Aufträge für EuroCorp** oder wechsle zur **Church of the New Epoch** und erlebe weitere **20 Missionen** aus ihrer Perspektive.
+**Syndicate Wars 2 · Reboot** is an unofficial fan project built around real-time, isometric squad tactics. Take on **20 missions for EuroCorp** or lead the **Church of the New Epoch** through its own **20-mission campaign**.
 
-## Spielaufnahmen
+## Gameplay
 
-| Tokio · The Mole | Seoul · The Blackout |
+| Tokyo · The Mole | Seoul · The Blackout |
 |:---:|:---:|
-| [![Ein EuroCorp-Trupp überquert die Straße und schaltet auf Röntgensicht.](docs/media/tokyo.gif)](docs/media/tokyo.mp4) | [![Die vier Agenten der Church ziehen vom Krankenhaus durch den Hanbit District.](docs/media/seoul.gif)](docs/media/seoul.mp4) |
-| Drei Kuriere in Shinjuku. Wechsle zwischen Straßenansicht, Röntgenbild und Sichtkegeln. | Warte auf den Stromausfall oder rekrutiere den Techniker. Bring mindestens vier Menschen in Sicherheit. |
-| [▶ Tokio · 12 Sekunden](docs/media/tokyo.mp4) | [▶ Seoul · 12 Sekunden](docs/media/seoul.mp4) |
+| [![EuroCorp agents cross a street in Shinjuku as the view switches to X-ray.](docs/media/tokyo.gif)](docs/media/tokyo.mp4) | [![Four Church agents leave the hospital and move through the Hanbit District.](docs/media/seoul.gif)](docs/media/seoul.mp4) |
+| Find three couriers in Shinjuku. Switch to X-ray to pick out people, then check the sight lines before crossing. | Wait for the blackout or recruit the technician. Either way, get at least four people to the shelter. |
+| [▶ Watch Tokyo · 12s](docs/media/tokyo.mp4) | [▶ Watch Seoul · 12s](docs/media/seoul.mp4) |
 
-[▶ New York · 12 Sekunden](docs/media/nyc.mp4) &nbsp; · &nbsp; Alle drei Clips stammen aus dem Windows-Build. Die Aufnahme steuert Kamera und Trupp automatisch. Die MP4-Dateien zeigen das komplette Spielbild in 720p bei 30 Bildern pro Sekunde, ohne Ton.
+[▶ Watch New York · 12s](docs/media/nyc.mp4) &nbsp; · &nbsp; All three clips show the Windows build at 720p and 30 fps. A capture script directs the squad and camera. The clips have no audio.
 
-## Erster Einsatz
+## First mission
 
-1. [Windows-ZIP herunterladen](https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot/releases/latest/download/SyndicateWars2-Windows-x64.zip), vollständig entpacken und **SyndicateWars2.exe** öffnen. Lass die gleichnamige PCK-Datei im selben Ordner. Godot ist im Spiel enthalten.
-2. Lege ein Profil an. Wähle **Campaign → EuroCorp → Welcome to EuroCorp**.
-3. Sieh dir im Briefing die nummerierten Ziele an und wähle **Accept Mission**. Beim ersten Start bereitet das Spiel die Stadt und ihre Grafikeffekte vor.
+1. [Download the Windows ZIP](https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot/releases/latest/download/SyndicateWars2-Windows-x64.zip), extract the whole folder and launch **SyndicateWars2.exe**. Keep the matching PCK file beside it. The game runs without a separate Godot installation.
+2. Create a profile and choose **Campaign → EuroCorp → Welcome to EuroCorp**.
+3. Check the numbered objectives on the briefing map. Select **Accept Mission** and give the game a moment to build the city.
 
-| [![Hauptmenü mit Hologlobus und Auswahl der Spielmodi](docs/media/command.png)](docs/media/command.png) | [![Briefing für die erste Mission mit taktischer Karte und markiertem Versteck](screenshots/graphics_review/menu_briefing_1280x720.png)](screenshots/graphics_review/menu_briefing_1280x720.png) |
+| [![The command screen with a holographic globe and game modes.](docs/media/command.png)](docs/media/command.png) | [![The first mission briefing with the safehouse marked on a tactical map.](screenshots/graphics_review/menu_briefing_1280x720.png)](screenshots/graphics_review/menu_briefing_1280x720.png) |
 |:---:|:---:|
-| **Einsatzzentrale** · Fraktion und Spielmodus | **Briefing** · Versteck, Wachen und Fluchtpunkt |
-| [![Sichtkegel an der Kreuzung in Shinjuku](docs/media/shinjuku.png)](docs/media/shinjuku.png) | [![Die Church im nächtlichen Hanbit District](docs/media/blackout.png)](docs/media/blackout.png) |
-| **EuroCorp** · Shinjuku Market, Tokio | **Church** · Hanbit District, Seoul |
+| **Command** · Pick a faction and game mode | **Briefing** · Locate the safehouse and extraction point |
+| [![Sight cones at the Shinjuku crossing.](docs/media/shinjuku.png)](docs/media/shinjuku.png) | [![The Church squad in the Hanbit District at night.](docs/media/blackout.png)](docs/media/blackout.png) |
+| **EuroCorp** · Shinjuku Market, Tokyo | **Church** · Hanbit District, Seoul |
 
-### Steuerung
+### Controls
 
-| Aktion | Eingabe |
+| Action | Input |
 |---|---|
-| Gehen oder rennen | Linksklick oder Doppelklick auf die Straße |
-| Agent auswählen | Agentenfeld oben anklicken, mit **Umschalt** weitere hinzufügen |
-| Kamera drehen und zoomen | **Q** / **E** und Mausrad |
-| Röntgensicht oder Sichtkegel | **X** / **I** oder die Schalter über der Minikarte |
-| Grafik während des Spiels anpassen | **F10** |
-| Video aufnehmen | **F12** mit dem im Windows-Paket enthaltenen FFmpeg |
+| Walk or run | Click a street to walk. Double-click to run. |
+| Select agents | Click an agent panel at the top. Hold **Shift** to add another agent. |
+| Rotate and zoom | **Q** / **E** and the mouse wheel |
+| Toggle X-ray or vision cones | **X** / **I**, or use the controls above the minimap |
+| Adjust graphics in game | **F10** |
+| Record video | **F12** using FFmpeg, included in the Windows ZIP |
 
-Das Spielmenü ist englisch. Für Profile und Einstellungen verwendet die Windows-Version `%APPDATA%\Godot\app_userdata\SyndicateWars2`.
+The Windows build stores profiles and settings in `%APPDATA%\Godot\app_userdata\SyndicateWars2`.
 
-### Weitere Spielmodi
+### Other ways to play
 
-- **Free Roam** lässt dich die Stadt mit deiner Fraktion erkunden und Aufträge annehmen.
-- **VS PC** bietet Partien gegen bis zu drei Computerteams.
-- **Multiplayer** unterstützt Koop und Versus. Unter **Host** richtest du die Sitzung ein. Unter **Join** tragen Mitspieler die angezeigte Adresse und den Port ein.
-- **Onslaught** schickt auf Drop Yard immer neue Wellen gegen dein Team.
-- Im **Editor** baust du eigene Missionen. Die [Editoranleitung](docs/EDITOR_ANLEITUNG_CLAUDE.md) beschreibt die Werkzeuge.
+- **Free Roam** — Explore the city with your faction and take jobs as you go.
+- **VS PC** — Choose a map and face up to three computer-controlled teams.
+- **Multiplayer** — Play co-op or versus. Choose **Host** to set up a session. Other players choose **Join** and enter the host's address and port.
+- **Onslaught** — Hold out against successive waves on Drop Yard.
+- **Editor** — Build missions with custom maps, objectives and events.
 
-## Entwicklung
+## Build from source
 
-Getestet unter Windows mit **Godot 4.8 beta 2**, GDScript und Vulkan Forward+. Für den Export brauchst du die zur Engine-Version passenden Exportvorlagen.
+The Windows release was built with **Godot 4.8 beta 2**, GDScript and the Vulkan Forward+ renderer. With the Godot console executable available as `godot` in your PATH, run the following in PowerShell.
 
 ```powershell
 git clone https://github.com/vu-dang-huy-tran/syndicate-wars2-reboot.git
@@ -71,9 +72,9 @@ godot --path .
 ```
 
 <details>
-<summary><strong>Windows-Export und Tests</strong></summary>
+<summary><strong>Windows export and automated tests</strong></summary>
 
-Die folgenden Befehle setzen Godot im Suchpfad voraus. Der Export übernimmt die Rohmodelle und Texturen für die Laufzeit über das [Export-Plugin](addons/pack_runtime/plugin.gd). Für die optionale Aufnahmefunktion findet das [FFmpeg-Plugin](addons/sw2_ffmpeg_export/ffmpeg_export.gd) eine lokale Installation oder den Pfad aus `SW2_FFMPEG`.
+Install the export templates matching your Godot version. Keep both project plugins enabled. The [runtime asset plugin](addons/pack_runtime/plugin.gd) packs the original meshes and textures the game reads directly. The [recording plugin](addons/sw2_ffmpeg_export/ffmpeg_export.gd) looks for a local FFmpeg installation or the executable specified by `SW2_FFMPEG`.
 
 ```powershell
 New-Item -ItemType Directory -Force Release/SyndicateWars2-Windows-x64
@@ -83,8 +84,8 @@ godot --headless --path . --script res://tools/bench/campaign_triggers.gd
 godot --headless --path . --script res://tools/bench/campaign_audit.gd
 ```
 
-Die Kampagnenprüfung testet Missionsdaten, Freischaltungen und Navigation. Der Regeltest simuliert 48 Siegwege. Ein vollständiger manueller Durchlauf aller Missionen und ein Mehrspielertest auf mehreren Rechnern stehen für diesen Build noch aus.
+The campaign audit checks mission data, unlocks and navigation. The trigger tests simulate 48 routes to victory. Full manual campaign playthroughs and multiplayer sessions across separate PCs remain unverified for this build.
 
-[Kampagnen und Balance](docs/KAMPAGNEN_BALANCE_2026-12-16.md) · [Grafik und Bedienbarkeit](docs/GRAFIKPRUEFUNG_2026-12-16.md) · [Emblem](docs/EMBLEM.md)
+Further reading in German includes the [mission format](docs/EDITOR_ANLEITUNG_CLAUDE.md), [campaign balance](docs/KAMPAGNEN_BALANCE_2026-12-16.md), [graphics tests](docs/GRAFIKPRUEFUNG_2026-12-16.md) and [emblem design](docs/EMBLEM.md).
 
 </details>
