@@ -10,6 +10,10 @@
   &nbsp; · &nbsp; <a href="#entwicklung">Entwicklung</a>
   &nbsp; · &nbsp; <a href="README.md">English</a>
 </p>
+<p align="center">
+  <a href="https://buymeacoffee.com/misterui"><strong>☕ Spendier mir einen Kaffee</strong></a>
+  &nbsp;·&nbsp; Unterstütze die Entwicklung von Syndicate Wars 2
+</p>
 
 [![New York bei Nacht. Der EuroCorp-Trupp zieht im Regen an den Leuchtreklamen von Sektor 17 vorbei.](docs/media/sector-17.png)](docs/media/nyc.mp4)
 

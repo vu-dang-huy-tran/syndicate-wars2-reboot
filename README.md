@@ -10,6 +10,10 @@
   &nbsp; · &nbsp; <a href="#build-from-source">Build from source</a>
   &nbsp; · &nbsp; <a href="README.de.md">Deutsch</a>
 </p>
+<p align="center">
+  <a href="https://buymeacoffee.com/misterui"><strong>☕ Buy me a coffee</strong></a>
+  &nbsp;·&nbsp; Support development of Syndicate Wars 2
+</p>
 
 [![A four-agent EuroCorp squad on a rain-soaked street in New York's Sector 17. Play the New York clip.](docs/media/sector-17.png)](docs/media/nyc.mp4)
 
